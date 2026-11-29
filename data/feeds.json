@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:11:55Z",
+  "generated_at": "2026-11-29T14:10:23Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,58 @@
       "status": "ok",
       "items": [
         {
+          "title": "Surviving the AI-built prototype — Part 1: how to triage chaos when the boss vibe codes",
+          "url": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca",
+          "date": "2026-11-29",
+          "author": "Kosala Liyanage",
+          "tags": [
+            "vibe-coding",
+            "ui",
+            "ux",
+            "ux-design",
+            "ai"
+          ]
+        },
+        {
+          "title": "Vibe-Coded Apps Didn’t Lower the Bar. They Just Arrived After It Was Already Low.",
+          "url": "https://medium.com/design-bootcamp/vibe-coded-apps-didnt-lower-the-bar-they-just-arrived-after-it-was-already-low-df5799059ac6",
+          "date": "2026-11-28",
+          "author": "1 Pouria Dev",
+          "tags": [
+            "artificial-intelligence",
+            "product-management",
+            "vibe-coding",
+            "ux",
+            "software-engineering"
+          ]
+        },
+        {
+          "title": "Beyond Prompting: AI Concepts Every Product Designer Should Understand",
+          "url": "https://medium.com/design-bootcamp/beyond-prompting-ai-concepts-every-product-designer-should-understand-47bb57e9f914",
+          "date": "2026-11-28",
+          "author": "Tejj",
+          "tags": [
+            "ux",
+            "machine-learning",
+            "ai",
+            "design",
+            "product-management"
+          ]
+        },
+        {
+          "title": "How agents can maintain your design system",
+          "url": "https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d",
+          "date": "2026-11-28",
+          "author": "Vlad Milyavsky",
+          "tags": [
+            "productivity",
+            "artificial-intelligence",
+            "ai-agent",
+            "product-design",
+            "design-systems"
+          ]
+        },
+        {
           "title": "The Not-So-Simple World of B2B Product Management",
           "url": "https://medium.com/design-bootcamp/the-not-so-simple-world-of-b2b-product-management-cf7865966166",
           "date": "2026-11-28",
@@ -352,56 +404,6 @@
             "product-management",
             "product-sense",
             "product"
-          ]
-        },
-        {
-          "title": "AI Product Design vs. Product Design with AI",
-          "url": "https://medium.com/design-bootcamp/ai-product-design-vs-product-design-with-ai-82b4d7837235",
-          "date": "2026-11-27",
-          "author": "Parthavi Patel",
-          "tags": [
-            "product-design",
-            "ui",
-            "design",
-            "ai",
-            "ux"
-          ]
-        },
-        {
-          "title": "Define success before the test, not after",
-          "url": "https://medium.com/design-bootcamp/define-success-before-the-test-not-after-49c0ff7cca4b",
-          "date": "2026-11-27",
-          "author": "Jérémy Lorent",
-          "tags": [
-            "ux-design",
-            "usability-testing",
-            "ux-research"
-          ]
-        },
-        {
-          "title": "Is it still necessary to think?",
-          "url": "https://medium.com/design-bootcamp/is-it-still-necessary-to-think-f9aa0c09ffbb",
-          "date": "2026-11-27",
-          "author": "Dàniel Dalia",
-          "tags": [
-            "ux-design",
-            "artificial-intelligence",
-            "future-of-work",
-            "ux-research",
-            "innovation"
-          ]
-        },
-        {
-          "title": "Is Dribbble Pro Worth It in 2027? I Sent 43 Proposals and Won No Projects",
-          "url": "https://medium.com/design-bootcamp/is-dribbble-pro-worth-it-in-2027-i-sent-43-proposals-and-won-no-projects-347013a3012f",
-          "date": "2026-11-27",
-          "author": "Muhammad Usama Qaisar",
-          "tags": [
-            "dribbble",
-            "ui-design",
-            "ux-design",
-            "freelancing",
-            "design"
           ]
         }
       ]
@@ -491,6 +493,20 @@
       "status": "ok",
       "items": [
         {
+          "title": "Coding is solved—now what do we do? | Simon Willison",
+          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+          "date": "2026-11-29",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
+          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+          "date": "2026-11-28",
+          "author": "Kiyani",
+          "tags": []
+        },
+        {
           "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
           "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
           "date": "2026-11-25",
@@ -544,20 +560,6 @@
           "url": "https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo",
           "date": "2026-11-16",
           "author": "Claire Vo",
-          "tags": []
-        },
-        {
-          "title": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
-          "url": "https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most",
-          "date": "2026-11-15",
-          "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "🧠 Community Wisdom: When you become the bottleneck for your AI agents, the PULL framework for PMs, product growth vs. growth marketing, boosting feedback response rates, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-when-you-become",
-          "date": "2026-11-14",
-          "author": "Kiyani",
           "tags": []
         }
       ]
