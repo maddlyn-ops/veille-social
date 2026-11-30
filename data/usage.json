@@ -1,9 +1,9 @@
 {
   "months": {
     "2026-11": {
-      "instagram": 2071,
-      "hashtags": 440,
-      "runs": 16,
+      "instagram": 2321,
+      "hashtags": 595,
+      "runs": 17,
       "days": {
         "2026-11-15": {
           "instagram": 291,
@@ -78,6 +78,11 @@
         "2026-11-29": {
           "instagram": 0,
           "hashtags": 0,
+          "runs": 1
+        },
+        "2026-11-30": {
+          "instagram": 250,
+          "hashtags": 155,
           "runs": 1
         }
       }

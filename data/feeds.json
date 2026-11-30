@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:10:23Z",
+  "generated_at": "2026-11-30T17:21:33Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,121 @@
       "status": "ok",
       "items": [
         {
+          "title": "What AI is doing to us, How to write skills, Are we building better things",
+          "url": "https://medium.com/design-bootcamp/what-ai-is-doing-to-us-how-to-write-skills-are-we-building-better-things-281c44d65fca",
+          "date": "2026-11-30",
+          "author": "UX Collective Editors",
+          "tags": [
+            "ux-design",
+            "user-experience",
+            "product-management",
+            "ai",
+            "ui"
+          ]
+        },
+        {
+          "title": "MCP Is Not Just a Developer Technology. It’s a UX Opportunity",
+          "url": "https://medium.com/design-bootcamp/mcp-is-not-just-a-developer-technology-its-a-ux-opportunity-8a12a5c6e96b",
+          "date": "2026-11-30",
+          "author": "Suresh John Senegarapu",
+          "tags": [
+            "user-research",
+            "user-experience",
+            "ux",
+            "mcp-server",
+            "enterprise-architecture"
+          ]
+        },
+        {
+          "title": "The Nudge Half-Life: What Two Diabetes Trials Teach About Habit Apps",
+          "url": "https://medium.com/design-bootcamp/the-nudge-half-life-what-two-diabetes-trials-teach-about-habit-apps-3367f06d890e",
+          "date": "2026-11-30",
+          "author": "Sam Liberty",
+          "tags": [
+            "psychology",
+            "design",
+            "technology",
+            "health",
+            "science"
+          ]
+        },
+        {
+          "title": "What is a grant in your product?",
+          "url": "https://medium.com/design-bootcamp/what-is-a-grant-in-your-product-7899fab003bf",
+          "date": "2026-11-30",
+          "author": "Derek Niedringhaus",
+          "tags": [
+            "artificial-intelligence",
+            "ai-agent",
+            "product-design",
+            "ux-design",
+            "design-systems"
+          ]
+        },
+        {
+          "title": "If You Want to Win This Startup Game...",
+          "url": "https://medium.com/design-bootcamp/if-you-want-to-win-this-startup-game-0dc23b58719f",
+          "date": "2026-11-30",
+          "author": "John St. Aïmond Banson",
+          "tags": [
+            "technology",
+            "startup-lessons",
+            "entrepreneurship",
+            "startup",
+            "founders"
+          ]
+        },
+        {
+          "title": "Just because you can, doesn’t mean you should",
+          "url": "https://medium.com/design-bootcamp/just-because-you-can-doesnt-mean-you-should-b7bfff4dfaa8",
+          "date": "2026-11-30",
+          "author": "Petr Novak",
+          "tags": [
+            "building-ai",
+            "ai",
+            "design"
+          ]
+        },
+        {
+          "title": "Are Virtual Assistant Jobs Gone With Claude Duet?",
+          "url": "https://medium.com/design-bootcamp/are-virtual-assistant-jobs-gone-with-claude-duet-814d42e61437",
+          "date": "2026-11-29",
+          "author": "Muhammad Usama Qaisar",
+          "tags": [
+            "artificial-intelligence",
+            "virtual-assistant",
+            "freelancing",
+            "automation",
+            "claude-duet"
+          ]
+        },
+        {
+          "title": "Creare",
+          "url": "https://medium.com/design-bootcamp/creare-e9dd874fce26",
+          "date": "2026-11-29",
+          "author": "Philipp Oehrlein",
+          "tags": [
+            "leadership",
+            "product-management",
+            "creativity",
+            "artificial-intelligence",
+            "design"
+          ]
+        },
+        {
+          "title": "5 new ChatGPT features worth trying in 2026",
+          "url": "https://medium.com/design-bootcamp/new-chatgpt-features-worth-trying-2026-b9bc1350d8be",
+          "date": "2026-11-29",
+          "author": "Herajeng Gustiayu",
+          "tags": [
+            "productivity",
+            "user-experience",
+            "chatgpt",
+            "technology",
+            "artificial-intelligence"
+          ]
+        },
+        {
           "title": "Surviving the AI-built prototype — Part 1: how to triage chaos when the boss vibe codes",
           "url": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca",
           "date": "2026-11-29",
@@ -294,116 +409,6 @@
             "ux",
             "ux-design",
             "ai"
-          ]
-        },
-        {
-          "title": "Vibe-Coded Apps Didn’t Lower the Bar. They Just Arrived After It Was Already Low.",
-          "url": "https://medium.com/design-bootcamp/vibe-coded-apps-didnt-lower-the-bar-they-just-arrived-after-it-was-already-low-df5799059ac6",
-          "date": "2026-11-28",
-          "author": "1 Pouria Dev",
-          "tags": [
-            "artificial-intelligence",
-            "product-management",
-            "vibe-coding",
-            "ux",
-            "software-engineering"
-          ]
-        },
-        {
-          "title": "Beyond Prompting: AI Concepts Every Product Designer Should Understand",
-          "url": "https://medium.com/design-bootcamp/beyond-prompting-ai-concepts-every-product-designer-should-understand-47bb57e9f914",
-          "date": "2026-11-28",
-          "author": "Tejj",
-          "tags": [
-            "ux",
-            "machine-learning",
-            "ai",
-            "design",
-            "product-management"
-          ]
-        },
-        {
-          "title": "How agents can maintain your design system",
-          "url": "https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d",
-          "date": "2026-11-28",
-          "author": "Vlad Milyavsky",
-          "tags": [
-            "productivity",
-            "artificial-intelligence",
-            "ai-agent",
-            "product-design",
-            "design-systems"
-          ]
-        },
-        {
-          "title": "The Not-So-Simple World of B2B Product Management",
-          "url": "https://medium.com/design-bootcamp/the-not-so-simple-world-of-b2b-product-management-cf7865966166",
-          "date": "2026-11-28",
-          "author": "Seyifunmi Olafioye",
-          "tags": [
-            "product-management",
-            "b2b"
-          ]
-        },
-        {
-          "title": "6 Things Product Managers Should Know About Customer Retention",
-          "url": "https://medium.com/design-bootcamp/6-things-product-managers-should-know-about-customer-retention-f32f8af9c05e",
-          "date": "2026-11-28",
-          "author": "Seyifunmi Olafioye",
-          "tags": [
-            "product-management",
-            "customer-retention"
-          ]
-        },
-        {
-          "title": "Health infographics: how to make them appealing and accessible",
-          "url": "https://medium.com/design-bootcamp/health-infographics-how-to-make-them-appealing-and-accessible-4da352b7be7b",
-          "date": "2026-11-28",
-          "author": "Cynthia Marinakos",
-          "tags": [
-            "accessibility",
-            "ux",
-            "communication-skills",
-            "ux-design",
-            "web-accessibility"
-          ]
-        },
-        {
-          "title": "Risk Exposure, AI and Bounded Rationality for Decision Making",
-          "url": "https://medium.com/design-bootcamp/risk-exposure-ai-and-bounded-rationality-for-decision-making-bcbf2ad997cf",
-          "date": "2026-11-28",
-          "author": "Casandra Cain",
-          "tags": [
-            "artificial-intelligence",
-            "forecasting",
-            "decision-making",
-            "risk-management",
-            "competitive-advantage"
-          ]
-        },
-        {
-          "title": "Design is blooming because of AI. Here’s how I’m trying not to disappear in it.",
-          "url": "https://medium.com/design-bootcamp/design-is-blooming-because-of-ai-heres-how-i-m-trying-not-to-disappear-in-it-63e792d40ec1",
-          "date": "2026-11-28",
-          "author": "Nishank Kumbhalwar",
-          "tags": [
-            "ai",
-            "personal-growth",
-            "ux",
-            "design-thinking",
-            "design"
-          ]
-        },
-        {
-          "title": "The AI Product Sense Shift Every PM Needs to Make Now",
-          "url": "https://medium.com/design-bootcamp/the-ai-product-sense-shift-every-pm-needs-to-make-now-c45531e069f4",
-          "date": "2026-11-28",
-          "author": "Harshit Goyal",
-          "tags": [
-            "ai",
-            "product-management",
-            "product-sense",
-            "product"
           ]
         }
       ]
@@ -493,6 +498,20 @@
       "status": "ok",
       "items": [
         {
+          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+          "date": "2026-11-30",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
+          "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+          "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+          "date": "2026-11-30",
+          "author": "Claire Vo",
+          "tags": []
+        },
+        {
           "title": "Coding is solved—now what do we do? | Simon Willison",
           "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
           "date": "2026-11-29",
@@ -546,20 +565,6 @@
           "url": "https://www.lennysnewsletter.com/p/35-premium-tools-free-for-a-yearnow",
           "date": "2026-11-17",
           "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "🎙️ How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight",
-          "date": "2026-11-16",
-          "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "How I fight token fraud as a solo founder",
-          "url": "https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo",
-          "date": "2026-11-16",
-          "author": "Claire Vo",
           "tags": []
         }
       ]
