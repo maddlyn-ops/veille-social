@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:45:10Z",
+  "generated_at": "2026-12-03T04:53:24Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,128 +284,131 @@
       "status": "ok",
       "items": [
         {
-          "title": "How Toy Story changed movie and animation history",
-          "url": "https://medium.com/design-bootcamp/how-toy-story-changed-movie-and-animation-history-a4fb725f7c53",
-          "date": "2026-12-01",
-          "author": "KartMade",
+          "title": "Case Study: Building trust into Africa’s startup marketplace.",
+          "url": "https://medium.com/design-bootcamp/case-study-building-trust-into-africas-startup-marketplace-409b0a3b703e",
+          "date": "2026-12-02",
+          "author": "Temi Owoade",
           "tags": [
-            "technology",
-            "software-development",
+            "case-study",
             "design",
-            "animation",
-            "movies"
-          ]
-        },
-        {
-          "title": "What Makes Motion Feel Right",
-          "url": "https://medium.com/design-bootcamp/what-makes-motion-feel-right-7786837bb8ae",
-          "date": "2026-12-01",
-          "author": "Bermet",
-          "tags": [
-            "art",
             "ux-design",
-            "motion-design",
-            "design",
-            "ux"
+            "product-design"
           ]
         },
         {
-          "title": "Designers adopted AI. The enterprise is still paying to catch up",
-          "url": "https://medium.com/design-bootcamp/designers-adopted-ai-the-enterprise-is-still-paying-to-catch-up-1f7fb59e4745",
-          "date": "2026-12-01",
-          "author": "Vlad Milyavsky",
+          "title": "Software forgot that people get tired",
+          "url": "https://medium.com/design-bootcamp/software-forgot-that-people-get-tired-4509b23b32ec",
+          "date": "2026-12-02",
+          "author": "Ojasvika (Oz)",
           "tags": [
-            "ep",
-            "product-management",
-            "design",
+            "cognitive-load",
             "ux",
-            "ai"
+            "design-thinking",
+            "productivity",
+            "product-design"
           ]
         },
         {
-          "title": "Building Products as a Team of One",
-          "url": "https://medium.com/design-bootcamp/building-products-as-a-team-of-one-765709a7897c",
-          "date": "2026-12-01",
-          "author": "Gin Ouyang",
-          "tags": [
-            "ai",
-            "product-design",
-            "design"
-          ]
-        },
-        {
-          "title": "AI, Make Me Famous on Instagram",
-          "url": "https://medium.com/design-bootcamp/ai-make-me-famous-on-instagram-1738411dea8c",
-          "date": "2026-12-01",
-          "author": "Hayanan",
-          "tags": [
-            "technology",
-            "artificial-intelligence",
-            "social-media",
-            "marketing",
-            "instagram"
-          ]
-        },
-        {
-          "title": "The 5-Step Process I Use to Get Awwwards-Style Motion From Claude",
-          "url": "https://medium.com/design-bootcamp/the-5-step-process-i-use-to-get-awwwards-style-motion-from-claude-87951d2a88f8",
-          "date": "2026-12-01",
+          "title": "The Redesign Was Flawless. Activation Didn’t Move.",
+          "url": "https://medium.com/design-bootcamp/the-redesign-was-flawless-activation-didnt-move-30da21126d18",
+          "date": "2026-12-02",
           "author": "Rishi Sharma",
           "tags": [
-            "coding",
+            "ux-design",
+            "product",
             "design",
-            "claude",
-            "vibe-coding",
-            "claude-code"
-          ]
-        },
-        {
-          "title": "The field trip is the expensive part",
-          "url": "https://medium.com/design-bootcamp/the-field-trip-is-the-expensive-part-a6d33a50c3a9",
-          "date": "2026-12-01",
-          "author": "Gaya Kim",
-          "tags": [
-            "edutech",
-            "user-experience",
-            "design",
-            "education",
-            "ai"
-          ]
-        },
-        {
-          "title": "Human-in-the-Loop (HITL)",
-          "url": "https://medium.com/design-bootcamp/human-in-the-loop-hitl-09b66c7a61e3",
-          "date": "2026-12-01",
-          "author": "Parthavi Patel",
-          "tags": [
-            "ux",
-            "ai",
             "product-design",
-            "agentic-ai",
+            "product-management"
+          ]
+        },
+        {
+          "title": "I built an open-source AI testing agent that uses your product like a real user",
+          "url": "https://medium.com/design-bootcamp/i-built-an-open-source-ai-testing-agent-that-uses-your-product-like-a-real-user-4f21d8d838d2",
+          "date": "2026-12-02",
+          "author": "Parhum Khoshbakht",
+          "tags": [
+            "product-management",
+            "open-source",
+            "qa-testing",
+            "artificial-intelligence",
+            "software-testing"
+          ]
+        },
+        {
+          "title": "The UX Skills That Quietly Changed Between 2025 and 2026",
+          "url": "https://medium.com/design-bootcamp/the-ux-skills-that-quietly-changed-between-2025-and-2026-d4110404c63b",
+          "date": "2026-12-02",
+          "author": "Mounika Konidala",
+          "tags": [
+            "year-in-review",
+            "design-thinking",
+            "ux-design",
+            "careers",
             "ai-design"
           ]
         },
         {
-          "title": "I Thought the Checkout Needed a Redesign. Then I Watched Users.",
-          "url": "https://medium.com/design-bootcamp/i-thought-the-checkout-needed-a-redesign-then-i-watched-users-99a603e398ff",
-          "date": "2026-12-01",
-          "author": "Fatma Ismail",
+          "title": "From AI-Augmented to AI-Native: Rethinking the Future of UX and Product Teams",
+          "url": "https://medium.com/design-bootcamp/from-ai-augmented-to-ai-native-rethinking-the-future-of-ux-and-product-teams-804623d2df4f",
+          "date": "2026-12-02",
+          "author": "Mounika Konidala",
           "tags": [
-            "product-thinking",
-            "ecommerce",
-            "product-design",
-            "product-management",
-            "ux-design"
+            "design-leadership",
+            "ai-strategy",
+            "artificial-intelligence",
+            "ux-design",
+            "product-management"
           ]
         },
         {
-          "title": "What I changed after building a SaaS carousel generator",
-          "url": "https://medium.com/design-bootcamp/what-i-changed-after-building-a-saas-carousel-generator-ac1e70074a28",
-          "date": "2026-12-01",
-          "author": "jacob perks",
+          "title": "Do design systems still earn their place when UI costs almost nothing to build?",
+          "url": "https://medium.com/design-bootcamp/do-design-systems-still-earn-their-place-when-ui-costs-almost-nothing-to-build-dfe024762ee6",
+          "date": "2026-12-02",
+          "author": "Jan",
           "tags": [
-            "saas",
-            "design"
+            "product-design",
+            "artificial-intelligence",
+            "design-systems",
+            "design-process"
+          ]
+        },
+        {
+          "title": "AI-Assisted Design Insights: Patient Portal",
+          "url": "https://medium.com/design-bootcamp/ai-assisted-design-insights-patient-portal-42e9e2bac883",
+          "date": "2026-12-02",
+          "author": "Noman Siddiqui",
+          "tags": [
+            "ai-design",
+            "ux",
+            "openai-codex",
+            "genai",
+            "claude"
+          ]
+        },
+        {
+          "title": "Spotify Wrapped is the only surveillance anyone screenshots and shares",
+          "url": "https://medium.com/design-bootcamp/spotify-wrapped-is-the-only-surveillance-anyone-screenshots-and-shares-1571fd2dadac",
+          "date": "2026-12-02",
+          "author": "Alex Murphy",
+          "tags": [
+            "customer-experience",
+            "data-science",
+            "spotify",
+            "business-strategy",
+            "marketing"
+          ]
+        },
+        {
+          "title": "Design, AI and Feedback Loops",
+          "url": "https://medium.com/design-bootcamp/design-ai-and-feedback-loops-ee6fa31c0798",
+          "date": "2026-12-02",
+          "author": "stefan klocek",
+          "tags": [
+            "ep",
+            "ux-design",
+            "design",
+            "ai",
+            "artificial-intelligence"
           ]
         }
       ]
