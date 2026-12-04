@@ -1,94 +1,58 @@
-# Relevé social du 2026-12-03T04:53:21Z
+# Relevé social du 2026-12-04T06:18:08Z
 
-Comptes relevés : 32 sur 32
+Comptes relevés : 7 sur 32
 
 ## Comptes
 
-- tiktok @marcelodesignx : ok, médiane 2626 views sur 10 posts
-- tiktok @daramint : ok, médiane 3099 views sur 10 posts
-- tiktok @hana_siya5 : ok, médiane 2925 views sur 10 posts
-- tiktok @bri_bossy : ok, médiane 10109 views sur 10 posts
-- tiktok @innermudd : ok, médiane 2936 views sur 10 posts
-- tiktok @tabeadesign : ok, médiane 1302 views sur 10 posts
-- tiktok @itsdesignely : ok, médiane 1076 views sur 10 posts
-- instagram @0xloucash : ok, médiane 1281 likes sur 10 posts
-- instagram @juicelab.uiux : ok, médiane 186 likes sur 10 posts
-- instagram @khushidotjpeg : ok, médiane 290 likes sur 10 posts
-- instagram @meshtimes : ok, médiane 4084 likes sur 10 posts
-- instagram @the.bohdana : ok, médiane 296 likes sur 9 posts
-- instagram @heigijeong : ok, médiane 1224 likes sur 10 posts
-- instagram @maggieindata : ok, médiane 171 likes sur 8 posts
-- instagram @asia.does.uxui : ok, médiane 280 likes sur 10 posts
-- instagram @sandracreatess : ok, médiane 1352 likes sur 9 posts
-- instagram @ellydoesdesign : ok, médiane 187 likes sur 10 posts
-- instagram @audreycaprianni : ok, médiane 252 likes sur 10 posts
-- instagram @marina_uiux : ok, médiane 1989 likes sur 10 posts
-- instagram @askcatgpt : ok, médiane 2539 likes sur 10 posts
-- instagram @thedesignely : ok, médiane 2420 likes sur 10 posts
-- instagram @uiby.anuj : ok, médiane 2868 likes sur 10 posts
-- instagram @bachynskyi_ui : ok, médiane 672 likes sur 10 posts
-- instagram @soojintech : ok, médiane 386 likes sur 10 posts
-- instagram @ceciliakimdesign : ok, médiane 128 likes sur 10 posts
-- instagram @carol.yaps : ok, médiane 16430 likes sur 9 posts
-- instagram @design4me__ : ok, médiane 1032 likes sur 10 posts
-- instagram @productplaybook_ : ok, médiane 250 likes sur 9 posts
-- instagram @ux.wheee : ok, médiane 1116 likes sur 10 posts
-- instagram @product.manager.guide : ok, médiane 44 likes sur 10 posts
-- instagram @monikaintech : ok, médiane 14 likes sur 10 posts
-- instagram @kproductmanager : ok, médiane 490 likes sur 10 posts
+- tiktok @marcelodesignx : ok, médiane 4076 views sur 10 posts
+- tiktok @daramint : ok, médiane 3112 views sur 10 posts
+- tiktok @hana_siya5 : ok, médiane 2958 views sur 10 posts
+- tiktok @bri_bossy : ok, médiane 10310 views sur 10 posts
+- tiktok @innermudd : ok, médiane 3070 views sur 10 posts
+- tiktok @tabeadesign : ok, médiane 1330 views sur 10 posts
+- tiktok @itsdesignely : ok, médiane 1136 views sur 10 posts
+- instagram @0xloucash : ERREUR, Bright Data: délai dépassé
+- instagram @juicelab.uiux : ERREUR, Bright Data: délai dépassé
+- instagram @khushidotjpeg : ERREUR, Bright Data: délai dépassé
+- instagram @meshtimes : ERREUR, Bright Data: délai dépassé
+- instagram @the.bohdana : ERREUR, Bright Data: délai dépassé
+- instagram @heigijeong : ERREUR, Bright Data: délai dépassé
+- instagram @maggieindata : ERREUR, Bright Data: délai dépassé
+- instagram @asia.does.uxui : ERREUR, Bright Data: délai dépassé
+- instagram @sandracreatess : ERREUR, Bright Data: délai dépassé
+- instagram @ellydoesdesign : ERREUR, Bright Data: délai dépassé
+- instagram @audreycaprianni : ERREUR, Bright Data: délai dépassé
+- instagram @marina_uiux : ERREUR, Bright Data: délai dépassé
+- instagram @askcatgpt : ERREUR, Bright Data: délai dépassé
+- instagram @thedesignely : ERREUR, Bright Data: délai dépassé
+- instagram @uiby.anuj : ERREUR, Bright Data: délai dépassé
+- instagram @bachynskyi_ui : ERREUR, Bright Data: délai dépassé
+- instagram @soojintech : ERREUR, Bright Data: délai dépassé
+- instagram @ceciliakimdesign : ERREUR, Bright Data: délai dépassé
+- instagram @carol.yaps : ERREUR, Bright Data: délai dépassé
+- instagram @design4me__ : ERREUR, Bright Data: délai dépassé
+- instagram @productplaybook_ : ERREUR, Bright Data: délai dépassé
+- instagram @ux.wheee : ERREUR, Bright Data: délai dépassé
+- instagram @product.manager.guide : ERREUR, Bright Data: délai dépassé
+- instagram @monikaintech : ERREUR, Bright Data: délai dépassé
+- instagram @kproductmanager : ERREUR, Bright Data: délai dépassé
 
 ## Posts au moins 2 fois au-dessus de la médiane de leur compte (90 derniers jours)
 
-- 2026-12-01 | tiktok @marcelodesignx | ratio 11.81 | vues 31000 | likes 1706 | commentaires 29 | partages 69 | https://www.tiktok.com/@marcelodesignx/video/7714459511175515410 | Wait for it 💀 Who wins? #Claude #webdesign #websites #webdesigner #figma
-- 2026-12-01 | tiktok @bri_bossy | ratio 3.38 | vues 34200 | likes 7780 | commentaires 88 | partages 368 | https://www.tiktok.com/@bri_bossy/video/7714369356142038311 | On crée une marque de makeup connecté ensemble ? 🤭♥️
-- 2026-11-29 | tiktok @marcelodesignx | ratio 2.62 | vues 6868 | likes 339 | commentaires 10 | partages 15 | https://www.tiktok.com/@marcelodesignx/video/7713381746925964562 | Wait for ti! POV: You built a Website that feels like a Movie. #webdesign #webdesigner #uiux #uiux
-- 2026-11-29 | instagram @juicelab.uiux | ratio 2.16 | vues None | likes 400 | commentaires 32 | partages None | https://www.instagram.com/p/DgU7Cg0kg4U | Learning should be more than watching lessons. It should build real-world skills. Introducing Studyfy, an online learning platform designed to make education e…
-- 2026-11-29 | instagram @askcatgpt | ratio 6.76 | vues None | likes 17160 | commentaires 49 | partages None | https://www.instagram.com/reel/DgVrBJEz9Qu | I cannot be the only one who does this
-- 2026-11-28 | instagram @audreycaprianni | ratio 2.49 | vues None | likes 628 | commentaires 15 | partages None | https://www.instagram.com/reel/DgSPX65RTjm | fighting decision paralysis as an ambitious person with *many* hobbies 🤭
-- 2026-11-26 | instagram @sandracreatess | ratio 3.51 | vues None | likes 4750 | commentaires 17 | partages None | https://www.instagram.com/p/DgMqCY7NbhK | Send this to your boss💅
-- 2026-11-26 | instagram @soojintech | ratio 12.46 | vues None | likes 4805 | commentaires 96 | partages None | https://www.instagram.com/reel/DgNm-LiBlnS | I might be the first person on Earth to try Japanese curry cooked by a robot. Meet Alfredo, a robot my friends are “cooking up” 🔥 Thanksgiving looks a bit diff…
-- 2026-11-25 | tiktok @marcelodesignx | ratio 2.55 | vues 6682 | likes 427 | commentaires 6 | partages 44 | https://www.tiktok.com/@marcelodesignx/video/7712250220117363986 | Wait for it 🔥🔥 and save it for later Make your Website look expensive with this Trick #webdesign #websites #webdesigner #figma #blowthisup
-- 2026-11-25 | instagram @the.bohdana | ratio 3.55 | vues None | likes 1052 | commentaires 582 | partages None | https://www.instagram.com/reel/DgK9Ek5RrE2 | comment CHECKLIST to get free portfolio checklist in your DMs✨✌️ #productdesign #portfolio
-- 2026-11-25 | instagram @kproductmanager | ratio 2.28 | vues None | likes 1116 | commentaires 23 | partages None | https://www.instagram.com/reel/DgJhBPvhO_g | My job searching strategy
-- 2026-11-24 | instagram @ellydoesdesign | ratio 11.34 | vues None | likes 2121 | commentaires 209 | partages None | https://www.instagram.com/reel/DgIqjzUu3dX | If u want to have your website redesigned for free, comment REDESIGN and I’ll send you the submission form. It’s funny how you can put two seemingly unrelated …
-- 2026-11-23 | instagram @bachynskyi_ui | ratio 7.4 | vues None | likes 4971 | commentaires 2688 | partages None | https://www.instagram.com/reel/DgFaSDeOWzD | Drop “WOW” and I’ll send you the links! A little UI inspiration for your next project.
-- 2026-11-22 | tiktok @innermudd | ratio 2.18 | vues 6405 | likes 347 | commentaires 1 | partages 9 | https://www.tiktok.com/@innermudd/video/7711056295075319041 | A few Apple ecosystem features that make my daily workflow so much easier. From shooting videos to managing my workspace, these little things make a bigger dif…
-- 2026-11-21 | tiktok @hana_siya5 | ratio 4.0 | vues 11700 | likes 925 | commentaires 2 | partages 113 | https://www.tiktok.com/@hana_siya5/video/7710711581264432402 | #github#UIUXDesign #skills #fypシ #DesignResources
-- 2026-11-20 | tiktok @innermudd | ratio 13.39 | vues 39300 | likes 2086 | commentaires 2 | partages 211 | https://www.tiktok.com/@innermudd/video/7710318153980448052 | MacBook running slow, lagging, or getting hot? It might be because of apps running in the background without you even noticing. Check your Login Items and use …
-- 2026-11-20 | instagram @product.manager.guide | ratio 2.02 | vues None | likes 89 | commentaires 2 | partages None | https://www.instagram.com/reel/Df-LXJZxG_G | Success is not linear, don’t lose your focus. If you’re an ambitious person who is aspired to reach your goals, I’d love to learn what motivates you and what g…
-- 2026-11-20 | instagram @kproductmanager | ratio 2.08 | vues None | likes 1017 | commentaires 6 | partages None | https://www.instagram.com/p/Df-t_l9lXRO | that went by quick
-- 2026-11-19 | instagram @design4me__ | ratio 2.0 | vues None | likes 2068 | commentaires 1288 | partages None | https://www.instagram.com/reel/Df6z6lEIaM1 | i think i’m entering my weird web tools era these are 4 tools i’ve been coming back to lately super simple, but way more fun than they have any right to be dro…
-- 2026-11-18 | tiktok @tabeadesign | ratio 3.29 | vues 4287 | likes 518 | commentaires 11 | partages 27 | https://www.tiktok.com/@tabeadesign/video/7709445647916600608 | I feel like I haven’t shown off my new website enough so here we go 🥹🤏🏻 truly so obsessed with how my website turned out and I love how it feels!! made in @rea…
-- 2026-11-18 | instagram @asia.does.uxui | ratio 8.81 | vues None | likes 2462 | commentaires 143 | partages None | https://www.instagram.com/reel/Df4yOHKq0SH | I built this whole 3D scene in @figma with the new feature - 3D transform Every cube here is made of 6 flat frames, turned and pushed into 3D space, then anima…
-- 2026-11-17 | tiktok @bri_bossy | ratio 2.69 | vues 27200 | likes 3806 | commentaires 41 | partages 389 | https://www.tiktok.com/@bri_bossy/video/7709117723388808480 | On s’équipe bien pour éviter les bug en prod 🫡
-- 2026-11-17 | tiktok @innermudd | ratio 97.9 | vues 287400 | likes 20100 | commentaires 50 | partages 864 | https://www.tiktok.com/@innermudd/video/7709208263354633478 | few simple settings to give your Mac a whole new look. Which one is your favorite? Try them yourself! #MacBook #MacTips #MacOS #AppleSetup #Mac
-- 2026-11-17 | instagram @ellydoesdesign | ratio 2.86 | vues None | likes 534 | commentaires 248 | partages None | https://www.instagram.com/reel/Df3AYajuZEz | Comment USE and I’ll send all the links straight to your DMs ⬇️📲✨
-- 2026-11-17 | instagram @productplaybook_ | ratio 4.07 | vues None | likes 1018 | commentaires 53 | partages None | https://www.instagram.com/reel/Df29ArNT0pw | Microsoft’s new AI model ❌doesn’t write answers. ✅It makes decisions. 𝗘𝘅𝗮𝗺𝗽𝗹𝗲𝘀 💬 Social media post with inappropriate content: ✅ 𝗛𝗶𝗱𝗲 ❌ Show 📦 Photo of a crush…
-- 2026-11-17 | instagram @product.manager.guide | ratio 2.3 | vues None | likes 101 | commentaires 2 | partages None | https://www.instagram.com/reel/Df2eNRBRuN9 | Breaking into Product shouldn’t cost you thousands of euros—especially when AI has completely changed what hiring managers actually look for. 💸 Save this befor…
-- 2026-11-16 | instagram @sandracreatess | ratio 4.11 | vues None | likes 5562 | commentaires 17 | partages None | https://www.instagram.com/p/Dfy6g7cNAg8 | Approach at your own risk. Happy Mondaayyy :))))
-- 2026-11-16 | instagram @marina_uiux | ratio 2.53 | vues None | likes 5042 | commentaires 49 | partages None | https://www.instagram.com/reel/Df0bI42oEPc | Interactive website for @ersharium WIP ✨
-- 2026-11-16 | instagram @askcatgpt | ratio 8.47 | vues None | likes 21501 | commentaires 756 | partages None | https://www.instagram.com/reel/DfyWDpZiqUt | @wsj @catlabs
-- 2026-11-13 | instagram @thedesignely | ratio 2.41 | vues None | likes 5824 | commentaires 283 | partages None | https://www.instagram.com/reel/Dfrc4Iethao | Okay, Figma is getting a little too powerful now 👀 3D transforms are finally here! Rotate designs across X, Y and Z axes, play with perspective and depth, and …
-- 2026-11-13 | instagram @design4me__ | ratio 3.83 | vues None | likes 3957 | commentaires 1595 | partages None | https://www.instagram.com/reel/DfrcRHsIS3_ | 🚨 free website templates alert! found some really good ones that honestly have no business being free. whether you’re working on your own website or just wanna…
-- 2026-11-12 | instagram @askcatgpt | ratio 3.69 | vues None | likes 9378 | commentaires 203 | partages None | https://www.instagram.com/reel/Dfp_I12BZ_Z | TLDR Claude live editing my UI with me is absolutely bananas… This stuff used to take days guys. DAYS. And WORSE: u had to ASK SOMEBODY ELSE TO HELP YOU 🔪🔪🔪 No…
-- 2026-11-12 | instagram @ceciliakimdesign | ratio 2.27 | vues None | likes 290 | commentaires 10 | partages None | https://www.instagram.com/reel/Dfp6X0DSG3l | launching my first app ✶ part 5 ✶ pricing psychology Part 5 of launching Nessie in 10 days 🦕 I priced Nessie way under the big budgeting apps for a few reasons…
-- 2026-11-11 | instagram @meshtimes | ratio 9.77 | vues None | likes 39898 | commentaires 6992 | partages None | https://www.instagram.com/reel/DfnEUR7toXd | the doors are open!! 🎄 this year’s advent calendar is live ♡ i can’t believe we’re on year 3 already 🥹 in 2024, it started as a little figma template. in 2025,…
-- 2026-11-10 | instagram @khushidotjpeg | ratio 2.86 | vues None | likes 828 | commentaires 9 | partages None | https://www.instagram.com/reel/Dfjqm_ZOtCb | easy figma gradients pt.1 🎨 the simple way to make a gradient that doesn’t look default. no plugins, no fancy tricks, just the basics done properly. pt.2 is co…
-- 2026-11-10 | instagram @ux.wheee | ratio 5.68 | vues None | likes 6333 | commentaires 57 | partages None | https://www.instagram.com/p/DfjbV9uCAn6 | didn’t realise this until I started putting this post together, but it was exactly 100 days of unemployment (nov 2025 till feb 2026) . . . [layoff, unemploymen…
-- 2026-11-06 | instagram @juicelab.uiux | ratio 9.88 | vues None | likes 1832 | commentaires 51 | partages None | https://www.instagram.com/p/DfZqckAmd0e | Money management should feel effortless, not overwhelming. 💳 Introducing a modern finance dashboard concept designed to make every transaction, card, and finan…
-- 2026-11-06 | instagram @ux.wheee | ratio 2.39 | vues None | likes 2666 | commentaires 42 | partages None | https://www.instagram.com/p/DfZKtCdiHJ3 | side quests are also a way to distract everyone from kalesh(but i can’t guarantee okay)
-- 2026-11-03 | instagram @ellydoesdesign | ratio 8.34 | vues None | likes 1559 | commentaires 733 | partages None | https://www.instagram.com/reel/DfS6GeJSUIj | Comment WEB and I’ll dm u the links 🔗✨
-- 2026-11-03 | instagram @productplaybook_ | ratio 3.53 | vues None | likes 882 | commentaires 22 | partages None | https://www.instagram.com/reel/DfQswhmxkAb | interview questions I got for Research Product Manager (aka Applied AI Product Manager) roles! why spend time making a prototype if the hiring manager didn’t e…
-- 2026-11-02 | tiktok @tabeadesign | ratio 2.6 | vues 3387 | likes 438 | commentaires 4 | partages 14 | https://www.tiktok.com/@tabeadesign/video/7703555636994247958 | design a pilates brand with me ⭐️ a bts of the design process for one of my client projects.. so obsessed with how it turned out what do you think?? 💗 #brandin…
-- 2026-10-30 | instagram @monikaintech | ratio 4.07 | vues None | likes 57 | commentaires 5 | partages None | https://www.instagram.com/p/DfHtDiZDBel | In school, I was sure I would always be mediocre. Today, I went back to my old school and told the eighth graders about it. I was never the top student, and I …
-- 2026-10-22 | instagram @bachynskyi_ui | ratio 6.67 | vues None | likes 4485 | commentaires 3021 | partages None | https://www.instagram.com/reel/DezKlo6OXak | Drop “Wow” for the links and save this for inspiration 👀
-- 2026-10-19 | tiktok @bri_bossy | ratio 5.2 | vues 52600 | likes 8425 | commentaires 167 | partages 551 | https://www.tiktok.com/@bri_bossy/video/7698409257598848289 | Le jeu s’appelle YAP J’ai créé un jeu pour m’aider à m’améliorer en anglais ! Et franchement il est beaucoup trop cool 🌟♥️
-- 2026-10-17 | tiktok @daramint | ratio 12.62 | vues 39100 | likes 5020 | commentaires 40 | partages 127 | https://www.tiktok.com/@daramint/video/7697587941928881440 | A Full Day of Work As A UX/UI Designer 👩‍💻🎧 It’s been a while since my last #dayinmylife vlog! @anua_global #uxdesigner #9to5 #wfhvlog #pdrncream
-- 2026-10-02 | tiktok @hana_siya5 | ratio 3.59 | vues 10500 | likes 661 | commentaires 4 | partages 134 | https://www.tiktok.com/@hana_siya5/video/7692116078805142792 | #fyp #foryou #foryoupage #viral #uiuxdesign
-- 2026-09-28 | tiktok @hana_siya5 | ratio 2.64 | vues 7736 | likes 466 | commentaires 5 | partages 75 | https://www.tiktok.com/@hana_siya5/video/7690656669797190930 | Figma is evolving from a design tool into an entire creative workspace @figma #Figma2026 #explore #UIDesign #UXDesign #aitrend
-- 2026-09-21 | instagram @marina_uiux | ratio 34.8 | vues None | likes 69219 | commentaires 595 | partages None | https://www.instagram.com/reel/Ddj4YmwsnQn | Recap - some projects I’ve experimented with this summer ✨
-- 2026-09-10 | instagram @carol.yaps | ratio 3.29 | vues None | likes 54065 | commentaires 18549 | partages None | https://www.instagram.com/reel/DdIEGaEsvmm | the tutorial is here!! comment “READ” for the full guide to build this yourself <3 Ty y’all for the patience while I pulled the guide together and also for bea…
-- 2026-09-08 | instagram @soojintech | ratio 139.54 | vues None | likes 53793 | commentaires 20621 | partages None | https://www.instagram.com/reel/DdCvFdHsnj1 | Learning AI can feel overwhelming. So I built an advent calendar where you can learn 9 fundamental AI concepts: RAG, inference, embeddings, context windows, to…
+- 2026-12-02 | tiktok @innermudd | ratio 4.23 | vues 13000 | likes 919 | commentaires 4 | partages 52 | https://www.tiktok.com/@innermudd/video/7714748353996770566 | New to MacBook? These shortcuts will make your daily workflow a little faster. Save this for later! 💻 #MacBookTips #MacBoo #MacTips #MacOS #ProductivityTips
+- 2026-12-01 | tiktok @marcelodesignx | ratio 9.74 | vues 39700 | likes 2250 | commentaires 37 | partages 102 | https://www.tiktok.com/@marcelodesignx/video/7714459511175515410 | Wait for it 💀 Who wins? #Claude #webdesign #websites #webdesigner #figma
+- 2026-12-01 | tiktok @bri_bossy | ratio 3.91 | vues 40300 | likes 9535 | commentaires 99 | partages 471 | https://www.tiktok.com/@bri_bossy/video/7714369356142038311 | On crée une marque de makeup connecté ensemble ? 🤭♥️
+- 2026-11-22 | tiktok @innermudd | ratio 2.16 | vues 6634 | likes 358 | commentaires 1 | partages 9 | https://www.tiktok.com/@innermudd/video/7711056295075319041 | A few Apple ecosystem features that make my daily workflow so much easier. From shooting videos to managing my workspace, these little things make a bigger dif…
+- 2026-11-21 | tiktok @hana_siya5 | ratio 4.23 | vues 12500 | likes 1004 | commentaires 2 | partages 124 | https://www.tiktok.com/@hana_siya5/video/7710711581264432402 | #github#UIUXDesign #skills #fypシ #DesignResources
+- 2026-11-20 | tiktok @innermudd | ratio 13.55 | vues 41600 | likes 2213 | commentaires 2 | partages 216 | https://www.tiktok.com/@innermudd/video/7710318153980448052 | MacBook running slow, lagging, or getting hot? It might be because of apps running in the background without you even noticing. Check your Login Items and use …
+- 2026-11-18 | tiktok @tabeadesign | ratio 3.33 | vues 4434 | likes 524 | commentaires 11 | partages 28 | https://www.tiktok.com/@tabeadesign/video/7709445647916600608 | I feel like I haven’t shown off my new website enough so here we go 🥹🤏🏻 truly so obsessed with how my website turned out and I love how it feels!! made in @rea…
+- 2026-11-17 | tiktok @bri_bossy | ratio 2.66 | vues 27400 | likes 3832 | commentaires 41 | partages 389 | https://www.tiktok.com/@bri_bossy/video/7709117723388808480 | On s’équipe bien pour éviter les bug en prod 🫡
+- 2026-11-17 | tiktok @innermudd | ratio 99.32 | vues 304900 | likes 21400 | commentaires 51 | partages 913 | https://www.tiktok.com/@innermudd/video/7709208263354633478 | few simple settings to give your Mac a whole new look. Which one is your favorite? Try them yourself! #MacBook #MacTips #MacOS #AppleSetup #Mac
+- 2026-11-02 | tiktok @tabeadesign | ratio 2.56 | vues 3406 | likes 439 | commentaires 4 | partages 14 | https://www.tiktok.com/@tabeadesign/video/7703555636994247958 | design a pilates brand with me ⭐️ a bts of the design process for one of my client projects.. so obsessed with how it turned out what do you think?? 💗 #brandin…
+- 2026-10-19 | tiktok @bri_bossy | ratio 5.11 | vues 52700 | likes 8449 | commentaires 167 | partages 552 | https://www.tiktok.com/@bri_bossy/video/7698409257598848289 | Le jeu s’appelle YAP J’ai créé un jeu pour m’aider à m’améliorer en anglais ! Et franchement il est beaucoup trop cool 🌟♥️
+- 2026-10-17 | tiktok @daramint | ratio 12.63 | vues 39300 | likes 5053 | commentaires 40 | partages 128 | https://www.tiktok.com/@daramint/video/7697587941928881440 | A Full Day of Work As A UX/UI Designer 👩‍💻🎧 It’s been a while since my last #dayinmylife vlog! @anua_global #uxdesigner #9to5 #wfhvlog #pdrncream
+- 2026-10-02 | tiktok @hana_siya5 | ratio 3.58 | vues 10600 | likes 661 | commentaires 4 | partages 134 | https://www.tiktok.com/@hana_siya5/video/7692116078805142792 | #fyp #foryou #foryoupage #viral #uiuxdesign
+- 2026-09-28 | tiktok @hana_siya5 | ratio 2.62 | vues 7752 | likes 466 | commentaires 5 | partages 75 | https://www.tiktok.com/@hana_siya5/video/7690656669797190930 | Figma is evolving from a design tool into an entire creative workspace @figma #Figma2026 #explore #UIDesign #UXDesign #aitrend
 
 ## Hashtags et mots-clés TikTok (relevé hebdomadaire)
 
@@ -215,23 +179,24 @@ Relevé du 2026-11-30T17:21:31Z.
     - 2026-11-20 | What Makes a UX Case Study Unforgettable? 7 Elements | par Dolly Borade Solanki | https://medium.com/@dollyborade07/what-makes-a-ux-case-study-unforgettable-7-elements-a740b277c3bc | ui-ux-design, ui-ux, ux-design, ux, ui-ux-case-study
     - 2026-11-14 | 7-Point UX Portfolio Formula I’d Use To Get Noticed by Global Product Companies | par Dolly Borade Solanki | https://medium.com/@dollyborade07/7-point-ux-portfolio-formula-id-use-to-get-noticed-by-global-product-companies-71824ab51b7b | ux-research, ux, ux-design, ai, ui-ux-design
     - 2026-11-05 | What I’d Stop Showing in My UX Design Portfolio(And What I’d Show Instead) | par Dolly Borade Solanki | https://medium.com/@dollyborade07/what-id-stop-showing-in-my-ux-design-portfolio-and-what-i-d-show-instead-d847b3bcf7f7 | ux, ui-ux, ux-research, ux-design, ui-ux-design
-- Medium : Michal Malewicz (source medium) : 5 articles récents
+- Medium : Michal Malewicz (source medium) : 6 articles récents
+    - 2026-12-03 | Your bank, your bitcoin, your messages are not safe anymore. | par Michal Malewicz | https://michalmalewicz.medium.com/your-bank-your-bitcoin-your-messages-are-not-safe-anymore-df72214bfc81 | artificial-intelligence, cryptocurrency, future, technology, finance
     - 2026-11-30 | We now ASK our clients to AI generate their website first themselves and… | par Michal Malewicz | https://michalmalewicz.medium.com/we-now-ask-our-clients-to-ai-generate-their-website-first-themselves-and-d922366a04e7 | web-development, design, ux, ui, ux-design
     - 2026-11-25 | SaaS is dead. Time for SoaM. Anthropic just killed most apps. | par Michal Malewicz | https://michalmalewicz.medium.com/saas-is-dead-time-for-soam-anthropic-just-killed-most-apps-e80d1ff1e4b0 | technology, ai, startup, design, web-development
     - 2026-11-22 | These slop patterns kill your client trust online in 2026/2027. | par Michal Malewicz | https://michalmalewicz.medium.com/these-slop-patterns-kill-your-client-trust-online-in-2026-2027-77afac23fe8a | ux-design, design, ux, ui, artificial-intelligence
     - 2026-11-20 | The only way to get rich on Anthropic IPO right now | par Michal Malewicz | https://michalmalewicz.medium.com/the-only-way-to-get-rich-on-anthropic-ipo-right-now-e1b475ed67fb | artificial-intelligence, ai, finance, investing, technology
     - 2026-11-14 | Vibe Coding vs Vice City. GTA 6 vs Anthropic. | par Michal Malewicz | https://michalmalewicz.medium.com/november-19th-brings-the-biggest-threat-for-ai-ever-c823ce5bdbb4 | ai, finance, marketing, artificial-intelligence, technology
 - Medium : Bootcamp (source medium) : 10 articles récents
-    - 2026-12-02 | Case Study: Building trust into Africa’s startup marketplace. | par Temi Owoade | https://medium.com/design-bootcamp/case-study-building-trust-into-africas-startup-marketplace-409b0a3b703e | case-study, design, ux-design, product-design
-    - 2026-12-02 | Software forgot that people get tired | par Ojasvika (Oz) | https://medium.com/design-bootcamp/software-forgot-that-people-get-tired-4509b23b32ec | cognitive-load, ux, design-thinking, productivity, product-design
-    - 2026-12-02 | The Redesign Was Flawless. Activation Didn’t Move. | par Rishi Sharma | https://medium.com/design-bootcamp/the-redesign-was-flawless-activation-didnt-move-30da21126d18 | ux-design, product, design, product-design, product-management
-    - 2026-12-02 | I built an open-source AI testing agent that uses your product like a real user | par Parhum Khoshbakht | https://medium.com/design-bootcamp/i-built-an-open-source-ai-testing-agent-that-uses-your-product-like-a-real-user-4f21d8d838d2 | product-management, open-source, qa-testing, artificial-intelligence, software-testing
-    - 2026-12-02 | The UX Skills That Quietly Changed Between 2025 and 2026 | par Mounika Konidala | https://medium.com/design-bootcamp/the-ux-skills-that-quietly-changed-between-2025-and-2026-d4110404c63b | year-in-review, design-thinking, ux-design, careers, ai-design
-    - 2026-12-02 | From AI-Augmented to AI-Native: Rethinking the Future of UX and Product Teams | par Mounika Konidala | https://medium.com/design-bootcamp/from-ai-augmented-to-ai-native-rethinking-the-future-of-ux-and-product-teams-804623d2df4f | design-leadership, ai-strategy, artificial-intelligence, ux-design, product-management
-    - 2026-12-02 | Do design systems still earn their place when UI costs almost nothing to build? | par Jan | https://medium.com/design-bootcamp/do-design-systems-still-earn-their-place-when-ui-costs-almost-nothing-to-build-dfe024762ee6 | product-design, artificial-intelligence, design-systems, design-process
-    - 2026-12-02 | AI-Assisted Design Insights: Patient Portal | par Noman Siddiqui | https://medium.com/design-bootcamp/ai-assisted-design-insights-patient-portal-42e9e2bac883 | ai-design, ux, openai-codex, genai, claude
-    - 2026-12-02 | Spotify Wrapped is the only surveillance anyone screenshots and shares | par Alex Murphy | https://medium.com/design-bootcamp/spotify-wrapped-is-the-only-surveillance-anyone-screenshots-and-shares-1571fd2dadac | customer-experience, data-science, spotify, business-strategy, marketing
-    - 2026-12-02 | Design, AI and Feedback Loops | par stefan klocek | https://medium.com/design-bootcamp/design-ai-and-feedback-loops-ee6fa31c0798 | ep, ux-design, design, ai, artificial-intelligence
+    - 2026-12-04 | Design and engineering beyond the handoff | par Todor Rusanov | https://medium.com/design-bootcamp/product-success-through-better-design-engineering-collaboration-8c976b6ec1f6 | ux-design, product-design, product-development, collaboration, product-team
+    - 2026-12-04 | Why I’m moving my design system out of Figma | par valentino baptista | https://medium.com/design-bootcamp/why-im-moving-my-design-system-out-of-figma-a64f886aee68 | ai, ai-agent, figma, design-systems, product-design
+    - 2026-12-04 | AIX #1: The UX Base | par Supreeth Kashyap | https://medium.com/design-bootcamp/aix-1-the-ux-base-170423ca4cb7 | product-management, ai-agent, ux, ai, ux-design
+    - 2026-12-03 | What design systems never wrote down | par Sen Lin | https://medium.com/design-bootcamp/what-design-systems-never-wrote-down-dba70cf273f6 | artificial-intelligence, design, technology, productivity, ux
+    - 2026-12-03 | The grave we dug ourselves | par Silvia Barroso | https://medium.com/design-bootcamp/the-grave-we-dug-ourselves-by-silvia-barroso-34cd86421579 | ux-design, design, artificial-intelligence, product-management, ux
+    - 2026-12-03 | The Snake and the Eagle: Two Ways to See Your Data | par Mala Deep | https://medium.com/design-bootcamp/the-snake-and-the-eagle-two-ways-to-see-your-data-69cb005858df | healthcare, health-informatics, data-visualization, data-science, data-analytics
+    - 2026-12-03 | Six Ways to See Your Data | par Mala Deep | https://medium.com/design-bootcamp/six-ways-to-see-your-data-629aa868acc5 | health-informatics, data-science, healthcare, data-analytics, data-visualization
+    - 2026-12-03 | What I Went Looking for in San Francisco (and What I Brought Back) | par Joel Gutierrez | https://medium.com/design-bootcamp/what-i-went-looking-for-in-san-francisco-and-what-i-brought-back-2940f85e97a5 | conference, product-management, artificial-intelligence, ai-agent, generative-ai
+    - 2026-12-03 | The price of authenticity | par Merilin Ekzarkova | https://medium.com/design-bootcamp/the-price-of-authenticity-251518d55703 | technology, design, productivity, artificial-intelligence, product-design
+    - 2026-12-03 | The Bookend Rule: what hand-sculpted Arabic cinema lettering taught me about directing AI video | par Ahmedhatem | https://medium.com/design-bootcamp/the-bookend-rule-what-hand-sculpted-arabic-cinema-lettering-taught-me-about-directing-ai-video-8c8f44250a30 | typography, creative-direction, artificial-intelligence, design, filmmaking
 - Romina Kavcic : The Design System Guide (newsletter) (source web) : 2 articles récents
     - 2026-11-23 | Craft first, AI second | par Romina Kavcic | https://learn.thedesignsystem.guide/p/craft-first-ai-second | 
     - 2026-11-06 | How I use AI | par Romina Kavcic | https://learn.thedesignsystem.guide/p/how-i-use-ai | 

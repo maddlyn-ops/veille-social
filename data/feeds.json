@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:53:24Z",
+  "generated_at": "2026-12-04T06:18:10Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -146,6 +146,19 @@
       "status": "ok",
       "items": [
         {
+          "title": "Your bank, your bitcoin, your messages are not safe anymore.",
+          "url": "https://michalmalewicz.medium.com/your-bank-your-bitcoin-your-messages-are-not-safe-anymore-df72214bfc81",
+          "date": "2026-12-03",
+          "author": "Michal Malewicz",
+          "tags": [
+            "artificial-intelligence",
+            "cryptocurrency",
+            "future",
+            "technology",
+            "finance"
+          ]
+        },
+        {
           "title": "We now ASK our clients to AI generate their website first themselves and…",
           "url": "https://michalmalewicz.medium.com/we-now-ask-our-clients-to-ai-generate-their-website-first-themselves-and-d922366a04e7",
           "date": "2026-11-30",
@@ -261,19 +274,6 @@
             "ai",
             "artificial-intelligence"
           ]
-        },
-        {
-          "title": "The future is softwareless.",
-          "url": "https://michalmalewicz.medium.com/today-was-the-most-hilarious-day-in-all-of-indie-hacking-7fab19772cd3",
-          "date": "2026-10-25",
-          "author": "Michal Malewicz",
-          "tags": [
-            "software-development",
-            "design",
-            "artificial-intelligence",
-            "technology",
-            "ai"
-          ]
         }
       ]
     },
@@ -284,131 +284,133 @@
       "status": "ok",
       "items": [
         {
-          "title": "Case Study: Building trust into Africa’s startup marketplace.",
-          "url": "https://medium.com/design-bootcamp/case-study-building-trust-into-africas-startup-marketplace-409b0a3b703e",
-          "date": "2026-12-02",
-          "author": "Temi Owoade",
-          "tags": [
-            "case-study",
-            "design",
-            "ux-design",
-            "product-design"
-          ]
-        },
-        {
-          "title": "Software forgot that people get tired",
-          "url": "https://medium.com/design-bootcamp/software-forgot-that-people-get-tired-4509b23b32ec",
-          "date": "2026-12-02",
-          "author": "Ojasvika (Oz)",
-          "tags": [
-            "cognitive-load",
-            "ux",
-            "design-thinking",
-            "productivity",
-            "product-design"
-          ]
-        },
-        {
-          "title": "The Redesign Was Flawless. Activation Didn’t Move.",
-          "url": "https://medium.com/design-bootcamp/the-redesign-was-flawless-activation-didnt-move-30da21126d18",
-          "date": "2026-12-02",
-          "author": "Rishi Sharma",
+          "title": "Design and engineering beyond the handoff",
+          "url": "https://medium.com/design-bootcamp/product-success-through-better-design-engineering-collaboration-8c976b6ec1f6",
+          "date": "2026-12-04",
+          "author": "Todor Rusanov",
           "tags": [
             "ux-design",
-            "product",
-            "design",
             "product-design",
-            "product-management"
+            "product-development",
+            "collaboration",
+            "product-team"
           ]
         },
         {
-          "title": "I built an open-source AI testing agent that uses your product like a real user",
-          "url": "https://medium.com/design-bootcamp/i-built-an-open-source-ai-testing-agent-that-uses-your-product-like-a-real-user-4f21d8d838d2",
-          "date": "2026-12-02",
-          "author": "Parhum Khoshbakht",
+          "title": "Why I’m moving my design system out of Figma",
+          "url": "https://medium.com/design-bootcamp/why-im-moving-my-design-system-out-of-figma-a64f886aee68",
+          "date": "2026-12-04",
+          "author": "valentino baptista",
+          "tags": [
+            "ai",
+            "ai-agent",
+            "figma",
+            "design-systems",
+            "product-design"
+          ]
+        },
+        {
+          "title": "AIX #1: The UX Base",
+          "url": "https://medium.com/design-bootcamp/aix-1-the-ux-base-170423ca4cb7",
+          "date": "2026-12-04",
+          "author": "Supreeth Kashyap",
           "tags": [
             "product-management",
-            "open-source",
-            "qa-testing",
-            "artificial-intelligence",
-            "software-testing"
-          ]
-        },
-        {
-          "title": "The UX Skills That Quietly Changed Between 2025 and 2026",
-          "url": "https://medium.com/design-bootcamp/the-ux-skills-that-quietly-changed-between-2025-and-2026-d4110404c63b",
-          "date": "2026-12-02",
-          "author": "Mounika Konidala",
-          "tags": [
-            "year-in-review",
-            "design-thinking",
-            "ux-design",
-            "careers",
-            "ai-design"
-          ]
-        },
-        {
-          "title": "From AI-Augmented to AI-Native: Rethinking the Future of UX and Product Teams",
-          "url": "https://medium.com/design-bootcamp/from-ai-augmented-to-ai-native-rethinking-the-future-of-ux-and-product-teams-804623d2df4f",
-          "date": "2026-12-02",
-          "author": "Mounika Konidala",
-          "tags": [
-            "design-leadership",
-            "ai-strategy",
-            "artificial-intelligence",
-            "ux-design",
-            "product-management"
-          ]
-        },
-        {
-          "title": "Do design systems still earn their place when UI costs almost nothing to build?",
-          "url": "https://medium.com/design-bootcamp/do-design-systems-still-earn-their-place-when-ui-costs-almost-nothing-to-build-dfe024762ee6",
-          "date": "2026-12-02",
-          "author": "Jan",
-          "tags": [
-            "product-design",
-            "artificial-intelligence",
-            "design-systems",
-            "design-process"
-          ]
-        },
-        {
-          "title": "AI-Assisted Design Insights: Patient Portal",
-          "url": "https://medium.com/design-bootcamp/ai-assisted-design-insights-patient-portal-42e9e2bac883",
-          "date": "2026-12-02",
-          "author": "Noman Siddiqui",
-          "tags": [
-            "ai-design",
+            "ai-agent",
             "ux",
-            "openai-codex",
-            "genai",
-            "claude"
+            "ai",
+            "ux-design"
           ]
         },
         {
-          "title": "Spotify Wrapped is the only surveillance anyone screenshots and shares",
-          "url": "https://medium.com/design-bootcamp/spotify-wrapped-is-the-only-surveillance-anyone-screenshots-and-shares-1571fd2dadac",
-          "date": "2026-12-02",
-          "author": "Alex Murphy",
+          "title": "What design systems never wrote down",
+          "url": "https://medium.com/design-bootcamp/what-design-systems-never-wrote-down-dba70cf273f6",
+          "date": "2026-12-03",
+          "author": "Sen Lin",
           "tags": [
-            "customer-experience",
-            "data-science",
-            "spotify",
-            "business-strategy",
-            "marketing"
+            "artificial-intelligence",
+            "design",
+            "technology",
+            "productivity",
+            "ux"
           ]
         },
         {
-          "title": "Design, AI and Feedback Loops",
-          "url": "https://medium.com/design-bootcamp/design-ai-and-feedback-loops-ee6fa31c0798",
-          "date": "2026-12-02",
-          "author": "stefan klocek",
+          "title": "The grave we dug ourselves",
+          "url": "https://medium.com/design-bootcamp/the-grave-we-dug-ourselves-by-silvia-barroso-34cd86421579",
+          "date": "2026-12-03",
+          "author": "Silvia Barroso",
           "tags": [
-            "ep",
             "ux-design",
             "design",
-            "ai",
-            "artificial-intelligence"
+            "artificial-intelligence",
+            "product-management",
+            "ux"
+          ]
+        },
+        {
+          "title": "The Snake and the Eagle: Two Ways to See Your Data",
+          "url": "https://medium.com/design-bootcamp/the-snake-and-the-eagle-two-ways-to-see-your-data-69cb005858df",
+          "date": "2026-12-03",
+          "author": "Mala Deep",
+          "tags": [
+            "healthcare",
+            "health-informatics",
+            "data-visualization",
+            "data-science",
+            "data-analytics"
+          ]
+        },
+        {
+          "title": "Six Ways to See Your Data",
+          "url": "https://medium.com/design-bootcamp/six-ways-to-see-your-data-629aa868acc5",
+          "date": "2026-12-03",
+          "author": "Mala Deep",
+          "tags": [
+            "health-informatics",
+            "data-science",
+            "healthcare",
+            "data-analytics",
+            "data-visualization"
+          ]
+        },
+        {
+          "title": "What I Went Looking for in San Francisco (and What I Brought Back)",
+          "url": "https://medium.com/design-bootcamp/what-i-went-looking-for-in-san-francisco-and-what-i-brought-back-2940f85e97a5",
+          "date": "2026-12-03",
+          "author": "Joel Gutierrez",
+          "tags": [
+            "conference",
+            "product-management",
+            "artificial-intelligence",
+            "ai-agent",
+            "generative-ai"
+          ]
+        },
+        {
+          "title": "The price of authenticity",
+          "url": "https://medium.com/design-bootcamp/the-price-of-authenticity-251518d55703",
+          "date": "2026-12-03",
+          "author": "Merilin Ekzarkova",
+          "tags": [
+            "technology",
+            "design",
+            "productivity",
+            "artificial-intelligence",
+            "product-design"
+          ]
+        },
+        {
+          "title": "The Bookend Rule: what hand-sculpted Arabic cinema lettering taught me about directing AI video",
+          "url": "https://medium.com/design-bootcamp/the-bookend-rule-what-hand-sculpted-arabic-cinema-lettering-taught-me-about-directing-ai-video-8c8f44250a30",
+          "date": "2026-12-03",
+          "author": "Ahmedhatem",
+          "tags": [
+            "typography",
+            "creative-direction",
+            "artificial-intelligence",
+            "design",
+            "filmmaking"
           ]
         }
       ]
