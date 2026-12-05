@@ -1,16 +1,16 @@
-# Relevé social du 2026-12-04T06:18:08Z
+# Relevé social du 2026-12-05T14:16:03Z
 
 Comptes relevés : 7 sur 32
 
 ## Comptes
 
-- tiktok @marcelodesignx : ok, médiane 4076 views sur 10 posts
-- tiktok @daramint : ok, médiane 3112 views sur 10 posts
-- tiktok @hana_siya5 : ok, médiane 2958 views sur 10 posts
-- tiktok @bri_bossy : ok, médiane 10310 views sur 10 posts
-- tiktok @innermudd : ok, médiane 3070 views sur 10 posts
-- tiktok @tabeadesign : ok, médiane 1330 views sur 10 posts
-- tiktok @itsdesignely : ok, médiane 1136 views sur 10 posts
+- tiktok @marcelodesignx : ok, médiane 4484 views sur 10 posts
+- tiktok @daramint : ok, médiane 2650 views sur 10 posts
+- tiktok @hana_siya5 : ok, médiane 2986 views sur 10 posts
+- tiktok @bri_bossy : ok, médiane 7284 views sur 10 posts
+- tiktok @innermudd : ok, médiane 3214 views sur 10 posts
+- tiktok @tabeadesign : ok, médiane 1354 views sur 10 posts
+- tiktok @itsdesignely : ok, médiane 1866 views sur 10 posts
 - instagram @0xloucash : ERREUR, Bright Data: délai dépassé
 - instagram @juicelab.uiux : ERREUR, Bright Data: délai dépassé
 - instagram @khushidotjpeg : ERREUR, Bright Data: délai dépassé
@@ -39,20 +39,20 @@ Comptes relevés : 7 sur 32
 
 ## Posts au moins 2 fois au-dessus de la médiane de leur compte (90 derniers jours)
 
-- 2026-12-02 | tiktok @innermudd | ratio 4.23 | vues 13000 | likes 919 | commentaires 4 | partages 52 | https://www.tiktok.com/@innermudd/video/7714748353996770566 | New to MacBook? These shortcuts will make your daily workflow a little faster. Save this for later! 💻 #MacBookTips #MacBoo #MacTips #MacOS #ProductivityTips
-- 2026-12-01 | tiktok @marcelodesignx | ratio 9.74 | vues 39700 | likes 2250 | commentaires 37 | partages 102 | https://www.tiktok.com/@marcelodesignx/video/7714459511175515410 | Wait for it 💀 Who wins? #Claude #webdesign #websites #webdesigner #figma
-- 2026-12-01 | tiktok @bri_bossy | ratio 3.91 | vues 40300 | likes 9535 | commentaires 99 | partages 471 | https://www.tiktok.com/@bri_bossy/video/7714369356142038311 | On crée une marque de makeup connecté ensemble ? 🤭♥️
-- 2026-11-22 | tiktok @innermudd | ratio 2.16 | vues 6634 | likes 358 | commentaires 1 | partages 9 | https://www.tiktok.com/@innermudd/video/7711056295075319041 | A few Apple ecosystem features that make my daily workflow so much easier. From shooting videos to managing my workspace, these little things make a bigger dif…
-- 2026-11-21 | tiktok @hana_siya5 | ratio 4.23 | vues 12500 | likes 1004 | commentaires 2 | partages 124 | https://www.tiktok.com/@hana_siya5/video/7710711581264432402 | #github#UIUXDesign #skills #fypシ #DesignResources
-- 2026-11-20 | tiktok @innermudd | ratio 13.55 | vues 41600 | likes 2213 | commentaires 2 | partages 216 | https://www.tiktok.com/@innermudd/video/7710318153980448052 | MacBook running slow, lagging, or getting hot? It might be because of apps running in the background without you even noticing. Check your Login Items and use …
-- 2026-11-18 | tiktok @tabeadesign | ratio 3.33 | vues 4434 | likes 524 | commentaires 11 | partages 28 | https://www.tiktok.com/@tabeadesign/video/7709445647916600608 | I feel like I haven’t shown off my new website enough so here we go 🥹🤏🏻 truly so obsessed with how my website turned out and I love how it feels!! made in @rea…
-- 2026-11-17 | tiktok @bri_bossy | ratio 2.66 | vues 27400 | likes 3832 | commentaires 41 | partages 389 | https://www.tiktok.com/@bri_bossy/video/7709117723388808480 | On s’équipe bien pour éviter les bug en prod 🫡
-- 2026-11-17 | tiktok @innermudd | ratio 99.32 | vues 304900 | likes 21400 | commentaires 51 | partages 913 | https://www.tiktok.com/@innermudd/video/7709208263354633478 | few simple settings to give your Mac a whole new look. Which one is your favorite? Try them yourself! #MacBook #MacTips #MacOS #AppleSetup #Mac
-- 2026-11-02 | tiktok @tabeadesign | ratio 2.56 | vues 3406 | likes 439 | commentaires 4 | partages 14 | https://www.tiktok.com/@tabeadesign/video/7703555636994247958 | design a pilates brand with me ⭐️ a bts of the design process for one of my client projects.. so obsessed with how it turned out what do you think?? 💗 #brandin…
-- 2026-10-19 | tiktok @bri_bossy | ratio 5.11 | vues 52700 | likes 8449 | commentaires 167 | partages 552 | https://www.tiktok.com/@bri_bossy/video/7698409257598848289 | Le jeu s’appelle YAP J’ai créé un jeu pour m’aider à m’améliorer en anglais ! Et franchement il est beaucoup trop cool 🌟♥️
-- 2026-10-17 | tiktok @daramint | ratio 12.63 | vues 39300 | likes 5053 | commentaires 40 | partages 128 | https://www.tiktok.com/@daramint/video/7697587941928881440 | A Full Day of Work As A UX/UI Designer 👩‍💻🎧 It’s been a while since my last #dayinmylife vlog! @anua_global #uxdesigner #9to5 #wfhvlog #pdrncream
-- 2026-10-02 | tiktok @hana_siya5 | ratio 3.58 | vues 10600 | likes 661 | commentaires 4 | partages 134 | https://www.tiktok.com/@hana_siya5/video/7692116078805142792 | #fyp #foryou #foryoupage #viral #uiuxdesign
-- 2026-09-28 | tiktok @hana_siya5 | ratio 2.62 | vues 7752 | likes 466 | commentaires 5 | partages 75 | https://www.tiktok.com/@hana_siya5/video/7690656669797190930 | Figma is evolving from a design tool into an entire creative workspace @figma #Figma2026 #explore #UIDesign #UXDesign #aitrend
+- 2026-12-05 | tiktok @itsdesignely | ratio 4.16 | vues 7757 | likes 414 | commentaires 3 | partages 8 | https://www.tiktok.com/@itsdesignely/video/7715757310739598614 | Just me and my Figma file. No robots involved 🤝 #figmatutorial #uidesigner
+- 2026-12-02 | tiktok @innermudd | ratio 6.91 | vues 22200 | likes 1573 | commentaires 7 | partages 77 | https://www.tiktok.com/@innermudd/video/7714748353996770566 | New to MacBook? These shortcuts will make your daily workflow a little faster. Save this for later! 💻 #MacBookTips #MacBoo #MacTips #MacOS #ProductivityTips
+- 2026-12-01 | tiktok @marcelodesignx | ratio 9.77 | vues 43800 | likes 2509 | commentaires 47 | partages 119 | https://www.tiktok.com/@marcelodesignx/video/7714459511175515410 | Wait for it 💀 Who wins? #Claude #webdesign #websites #webdesigner #figma
+- 2026-12-01 | tiktok @bri_bossy | ratio 5.71 | vues 41600 | likes 9917 | commentaires 104 | partages 497 | https://www.tiktok.com/@bri_bossy/video/7714369356142038311 | On crée une marque de makeup connecté ensemble ? 🤭♥️
+- 2026-11-22 | tiktok @innermudd | ratio 2.17 | vues 6960 | likes 373 | commentaires 1 | partages 9 | https://www.tiktok.com/@innermudd/video/7711056295075319041 | A few Apple ecosystem features that make my daily workflow so much easier. From shooting videos to managing my workspace, these little things make a bigger dif…
+- 2026-11-21 | tiktok @hana_siya5 | ratio 4.59 | vues 13700 | likes 1108 | commentaires 2 | partages 133 | https://www.tiktok.com/@hana_siya5/video/7710711581264432402 | #github#UIUXDesign #skills #fypシ #DesignResources
+- 2026-11-20 | tiktok @innermudd | ratio 13.72 | vues 44100 | likes 2326 | commentaires 2 | partages 231 | https://www.tiktok.com/@innermudd/video/7710318153980448052 | MacBook running slow, lagging, or getting hot? It might be because of apps running in the background without you even noticing. Check your Login Items and use …
+- 2026-11-18 | tiktok @tabeadesign | ratio 3.38 | vues 4583 | likes 538 | commentaires 12 | partages 29 | https://www.tiktok.com/@tabeadesign/video/7709445647916600608 | I feel like I haven’t shown off my new website enough so here we go 🥹🤏🏻 truly so obsessed with how my website turned out and I love how it feels!! made in @rea…
+- 2026-11-17 | tiktok @bri_bossy | ratio 3.8 | vues 27700 | likes 3890 | commentaires 41 | partages 392 | https://www.tiktok.com/@bri_bossy/video/7709117723388808480 | On s’équipe bien pour éviter les bug en prod 🫡
+- 2026-11-17 | tiktok @innermudd | ratio 100.36 | vues 322600 | likes 22600 | commentaires 51 | partages 965 | https://www.tiktok.com/@innermudd/video/7709208263354633478 | few simple settings to give your Mac a whole new look. Which one is your favorite? Try them yourself! #MacBook #MacTips #MacOS #AppleSetup #Mac
+- 2026-11-06 | tiktok @bri_bossy | ratio 2.43 | vues 17700 | likes 2891 | commentaires 64 | partages 77 | https://www.tiktok.com/@bri_bossy/video/7705187314892410144 | À chaque fois que j’explique le pourquoi j’ai choisis l’informatique en tant que créative personne ne comprend vraiment 🤔
+- 2026-11-02 | tiktok @tabeadesign | ratio 2.53 | vues 3430 | likes 442 | commentaires 4 | partages 14 | https://www.tiktok.com/@tabeadesign/video/7703555636994247958 | design a pilates brand with me ⭐️ a bts of the design process for one of my client projects.. so obsessed with how it turned out what do you think?? 💗 #brandin…
+- 2026-10-02 | tiktok @hana_siya5 | ratio 3.55 | vues 10600 | likes 662 | commentaires 4 | partages 134 | https://www.tiktok.com/@hana_siya5/video/7692116078805142792 | #fyp #foryou #foryoupage #viral #uiuxdesign
+- 2026-09-28 | tiktok @hana_siya5 | ratio 2.6 | vues 7772 | likes 467 | commentaires 5 | partages 75 | https://www.tiktok.com/@hana_siya5/video/7690656669797190930 | Figma is evolving from a design tool into an entire creative workspace @figma #Figma2026 #explore #UIDesign #UXDesign #aitrend
 
 ## Hashtags et mots-clés TikTok (relevé hebdomadaire)
 
@@ -187,17 +187,18 @@ Relevé du 2026-11-30T17:21:31Z.
     - 2026-11-20 | The only way to get rich on Anthropic IPO right now | par Michal Malewicz | https://michalmalewicz.medium.com/the-only-way-to-get-rich-on-anthropic-ipo-right-now-e1b475ed67fb | artificial-intelligence, ai, finance, investing, technology
     - 2026-11-14 | Vibe Coding vs Vice City. GTA 6 vs Anthropic. | par Michal Malewicz | https://michalmalewicz.medium.com/november-19th-brings-the-biggest-threat-for-ai-ever-c823ce5bdbb4 | ai, finance, marketing, artificial-intelligence, technology
 - Medium : Bootcamp (source medium) : 10 articles récents
+    - 2026-12-05 | Why Does Every AI Website Look Purple? 5 Fixes So Yours Doesn’t | par Muhammad Usama Qaisar | https://medium.com/design-bootcamp/why-does-every-ai-website-look-purple-5-fixes-so-yours-doesnt-a60ad778512f | artificial-intelligence, ai, web-design, ux-design, vibe-coding
+    - 2026-12-05 | Consent screens for AI agents | par Padam Sandhu | https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948 | design, ux-design, user-experience, fintech, artificial-intelligence
+    - 2026-12-04 | Creative within the rules | par Lily Duma | https://medium.com/design-bootcamp/creative-within-the-rules-5f6602604261 | creativity, marketing, graphic-design, career-advice, design-systems
+    - 2026-12-04 | Design is dead. For the thirty-seventh time this year. | par Todor Rusanov | https://medium.com/design-bootcamp/design-is-dead-for-the-thirty-seventh-time-this-year-d22747ca021c | ux, product-design-process, ai, product-design, ux-design
+    - 2026-12-04 | A Tiny Google Play UI Difference That Changes How UX Researchers Read User Feedback | par Meghana Gautam | https://medium.com/design-bootcamp/a-tiny-google-play-ui-difference-that-changes-how-ux-researchers-read-user-feedback-e6570959b665 | design-thinking, ux-design, product-design, ux-research, google
+    - 2026-12-04 | Copy That Sounds Like AI Loses Before the Test Even Starts | par Shirley Patrick | https://medium.com/design-bootcamp/copy-that-sounds-like-ai-loses-before-the-test-even-starts-a82d3fe1f04c | ai, marketing, ux
+    - 2026-12-04 | Ssense Cut Studio Jobs and Added Virtual Try-On. Designers Found the Errors. | par Amajuoyi Udochukwu Deborah | https://medium.com/design-bootcamp/ssense-cut-studio-jobs-and-added-virtual-try-on-designers-found-the-errors-a0776d2fb7d2 | ux-design, ecommerce, product-management, product-design, artificial-intelligence
+    - 2026-12-04 | Using AI to Design for AI | par Parthavi Patel | https://medium.com/design-bootcamp/using-ai-to-design-for-ai-a58d7b3f640e | product-design, ux, ux-design, ai, design-systems
     - 2026-12-04 | Design and engineering beyond the handoff | par Todor Rusanov | https://medium.com/design-bootcamp/product-success-through-better-design-engineering-collaboration-8c976b6ec1f6 | ux-design, product-design, product-development, collaboration, product-team
     - 2026-12-04 | Why I’m moving my design system out of Figma | par valentino baptista | https://medium.com/design-bootcamp/why-im-moving-my-design-system-out-of-figma-a64f886aee68 | ai, ai-agent, figma, design-systems, product-design
-    - 2026-12-04 | AIX #1: The UX Base | par Supreeth Kashyap | https://medium.com/design-bootcamp/aix-1-the-ux-base-170423ca4cb7 | product-management, ai-agent, ux, ai, ux-design
-    - 2026-12-03 | What design systems never wrote down | par Sen Lin | https://medium.com/design-bootcamp/what-design-systems-never-wrote-down-dba70cf273f6 | artificial-intelligence, design, technology, productivity, ux
-    - 2026-12-03 | The grave we dug ourselves | par Silvia Barroso | https://medium.com/design-bootcamp/the-grave-we-dug-ourselves-by-silvia-barroso-34cd86421579 | ux-design, design, artificial-intelligence, product-management, ux
-    - 2026-12-03 | The Snake and the Eagle: Two Ways to See Your Data | par Mala Deep | https://medium.com/design-bootcamp/the-snake-and-the-eagle-two-ways-to-see-your-data-69cb005858df | healthcare, health-informatics, data-visualization, data-science, data-analytics
-    - 2026-12-03 | Six Ways to See Your Data | par Mala Deep | https://medium.com/design-bootcamp/six-ways-to-see-your-data-629aa868acc5 | health-informatics, data-science, healthcare, data-analytics, data-visualization
-    - 2026-12-03 | What I Went Looking for in San Francisco (and What I Brought Back) | par Joel Gutierrez | https://medium.com/design-bootcamp/what-i-went-looking-for-in-san-francisco-and-what-i-brought-back-2940f85e97a5 | conference, product-management, artificial-intelligence, ai-agent, generative-ai
-    - 2026-12-03 | The price of authenticity | par Merilin Ekzarkova | https://medium.com/design-bootcamp/the-price-of-authenticity-251518d55703 | technology, design, productivity, artificial-intelligence, product-design
-    - 2026-12-03 | The Bookend Rule: what hand-sculpted Arabic cinema lettering taught me about directing AI video | par Ahmedhatem | https://medium.com/design-bootcamp/the-bookend-rule-what-hand-sculpted-arabic-cinema-lettering-taught-me-about-directing-ai-video-8c8f44250a30 | typography, creative-direction, artificial-intelligence, design, filmmaking
-- Romina Kavcic : The Design System Guide (newsletter) (source web) : 2 articles récents
+- Romina Kavcic : The Design System Guide (newsletter) (source web) : 3 articles récents
+    - 2026-12-04 | Most common questions about agentic design systems | par Romina Kavcic | https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic | 
     - 2026-11-23 | Craft first, AI second | par Romina Kavcic | https://learn.thedesignsystem.guide/p/craft-first-ai-second | 
     - 2026-11-06 | How I use AI | par Romina Kavcic | https://learn.thedesignsystem.guide/p/how-i-use-ai | 
 - Lenny's Newsletter (source lenny) : 10 articles récents

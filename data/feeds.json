@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:18:10Z",
+  "generated_at": "2026-12-05T14:16:06Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,108 @@
       "status": "ok",
       "items": [
         {
+          "title": "Why Does Every AI Website Look Purple? 5 Fixes So Yours Doesn’t",
+          "url": "https://medium.com/design-bootcamp/why-does-every-ai-website-look-purple-5-fixes-so-yours-doesnt-a60ad778512f",
+          "date": "2026-12-05",
+          "author": "Muhammad Usama Qaisar",
+          "tags": [
+            "artificial-intelligence",
+            "ai",
+            "web-design",
+            "ux-design",
+            "vibe-coding"
+          ]
+        },
+        {
+          "title": "Consent screens for AI agents",
+          "url": "https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948",
+          "date": "2026-12-05",
+          "author": "Padam Sandhu",
+          "tags": [
+            "design",
+            "ux-design",
+            "user-experience",
+            "fintech",
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Creative within the rules",
+          "url": "https://medium.com/design-bootcamp/creative-within-the-rules-5f6602604261",
+          "date": "2026-12-04",
+          "author": "Lily Duma",
+          "tags": [
+            "creativity",
+            "marketing",
+            "graphic-design",
+            "career-advice",
+            "design-systems"
+          ]
+        },
+        {
+          "title": "Design is dead. For the thirty-seventh time this year.",
+          "url": "https://medium.com/design-bootcamp/design-is-dead-for-the-thirty-seventh-time-this-year-d22747ca021c",
+          "date": "2026-12-04",
+          "author": "Todor Rusanov",
+          "tags": [
+            "ux",
+            "product-design-process",
+            "ai",
+            "product-design",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "A Tiny Google Play UI Difference That Changes How UX Researchers Read User Feedback",
+          "url": "https://medium.com/design-bootcamp/a-tiny-google-play-ui-difference-that-changes-how-ux-researchers-read-user-feedback-e6570959b665",
+          "date": "2026-12-04",
+          "author": "Meghana Gautam",
+          "tags": [
+            "design-thinking",
+            "ux-design",
+            "product-design",
+            "ux-research",
+            "google"
+          ]
+        },
+        {
+          "title": "Copy That Sounds Like AI Loses Before the Test Even Starts",
+          "url": "https://medium.com/design-bootcamp/copy-that-sounds-like-ai-loses-before-the-test-even-starts-a82d3fe1f04c",
+          "date": "2026-12-04",
+          "author": "Shirley Patrick",
+          "tags": [
+            "ai",
+            "marketing",
+            "ux"
+          ]
+        },
+        {
+          "title": "Ssense Cut Studio Jobs and Added Virtual Try-On. Designers Found the Errors.",
+          "url": "https://medium.com/design-bootcamp/ssense-cut-studio-jobs-and-added-virtual-try-on-designers-found-the-errors-a0776d2fb7d2",
+          "date": "2026-12-04",
+          "author": "Amajuoyi Udochukwu Deborah",
+          "tags": [
+            "ux-design",
+            "ecommerce",
+            "product-management",
+            "product-design",
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Using AI to Design for AI",
+          "url": "https://medium.com/design-bootcamp/using-ai-to-design-for-ai-a58d7b3f640e",
+          "date": "2026-12-04",
+          "author": "Parthavi Patel",
+          "tags": [
+            "product-design",
+            "ux",
+            "ux-design",
+            "ai",
+            "design-systems"
+          ]
+        },
+        {
           "title": "Design and engineering beyond the handoff",
           "url": "https://medium.com/design-bootcamp/product-success-through-better-design-engineering-collaboration-8c976b6ec1f6",
           "date": "2026-12-04",
@@ -308,110 +410,6 @@
             "design-systems",
             "product-design"
           ]
-        },
-        {
-          "title": "AIX #1: The UX Base",
-          "url": "https://medium.com/design-bootcamp/aix-1-the-ux-base-170423ca4cb7",
-          "date": "2026-12-04",
-          "author": "Supreeth Kashyap",
-          "tags": [
-            "product-management",
-            "ai-agent",
-            "ux",
-            "ai",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "What design systems never wrote down",
-          "url": "https://medium.com/design-bootcamp/what-design-systems-never-wrote-down-dba70cf273f6",
-          "date": "2026-12-03",
-          "author": "Sen Lin",
-          "tags": [
-            "artificial-intelligence",
-            "design",
-            "technology",
-            "productivity",
-            "ux"
-          ]
-        },
-        {
-          "title": "The grave we dug ourselves",
-          "url": "https://medium.com/design-bootcamp/the-grave-we-dug-ourselves-by-silvia-barroso-34cd86421579",
-          "date": "2026-12-03",
-          "author": "Silvia Barroso",
-          "tags": [
-            "ux-design",
-            "design",
-            "artificial-intelligence",
-            "product-management",
-            "ux"
-          ]
-        },
-        {
-          "title": "The Snake and the Eagle: Two Ways to See Your Data",
-          "url": "https://medium.com/design-bootcamp/the-snake-and-the-eagle-two-ways-to-see-your-data-69cb005858df",
-          "date": "2026-12-03",
-          "author": "Mala Deep",
-          "tags": [
-            "healthcare",
-            "health-informatics",
-            "data-visualization",
-            "data-science",
-            "data-analytics"
-          ]
-        },
-        {
-          "title": "Six Ways to See Your Data",
-          "url": "https://medium.com/design-bootcamp/six-ways-to-see-your-data-629aa868acc5",
-          "date": "2026-12-03",
-          "author": "Mala Deep",
-          "tags": [
-            "health-informatics",
-            "data-science",
-            "healthcare",
-            "data-analytics",
-            "data-visualization"
-          ]
-        },
-        {
-          "title": "What I Went Looking for in San Francisco (and What I Brought Back)",
-          "url": "https://medium.com/design-bootcamp/what-i-went-looking-for-in-san-francisco-and-what-i-brought-back-2940f85e97a5",
-          "date": "2026-12-03",
-          "author": "Joel Gutierrez",
-          "tags": [
-            "conference",
-            "product-management",
-            "artificial-intelligence",
-            "ai-agent",
-            "generative-ai"
-          ]
-        },
-        {
-          "title": "The price of authenticity",
-          "url": "https://medium.com/design-bootcamp/the-price-of-authenticity-251518d55703",
-          "date": "2026-12-03",
-          "author": "Merilin Ekzarkova",
-          "tags": [
-            "technology",
-            "design",
-            "productivity",
-            "artificial-intelligence",
-            "product-design"
-          ]
-        },
-        {
-          "title": "The Bookend Rule: what hand-sculpted Arabic cinema lettering taught me about directing AI video",
-          "url": "https://medium.com/design-bootcamp/the-bookend-rule-what-hand-sculpted-arabic-cinema-lettering-taught-me-about-directing-ai-video-8c8f44250a30",
-          "date": "2026-12-03",
-          "author": "Ahmedhatem",
-          "tags": [
-            "typography",
-            "creative-direction",
-            "artificial-intelligence",
-            "design",
-            "filmmaking"
-          ]
         }
       ]
     },
@@ -421,6 +419,13 @@
       "url": "https://learn.thedesignsystem.guide/feed",
       "status": "ok",
       "items": [
+        {
+          "title": "Most common questions about agentic design systems",
+          "url": "https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic",
+          "date": "2026-12-04",
+          "author": "Romina Kavcic",
+          "tags": []
+        },
         {
           "title": "Craft first, AI second",
           "url": "https://learn.thedesignsystem.guide/p/craft-first-ai-second",
@@ -481,13 +486,6 @@
           "title": "Design Systems That Document AI",
           "url": "https://learn.thedesignsystem.guide/p/design-systems-that-document-ai",
           "date": "2026-06-01",
-          "author": "Romina Kavcic",
-          "tags": []
-        },
-        {
-          "title": "The Design System Advantage Is Memory",
-          "url": "https://learn.thedesignsystem.guide/p/the-design-system-advantage-is-memory",
-          "date": "2026-05-25",
           "author": "Romina Kavcic",
           "tags": []
         }
