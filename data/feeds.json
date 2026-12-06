@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:16:06Z",
+  "generated_at": "2026-12-06T14:23:08Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,109 @@
       "status": "ok",
       "items": [
         {
+          "title": "Complexity is not a bug",
+          "url": "https://medium.com/design-bootcamp/complexity-is-not-a-bug-41b0b9315bff",
+          "date": "2026-12-06",
+          "author": "Ian Hooper",
+          "tags": [
+            "solarpunk",
+            "co-adaptation",
+            "ux",
+            "adaptive-design"
+          ]
+        },
+        {
+          "title": "YouTube Shorts Gets 200 Billion Views a Day. So Why Are People Still Watching Long Videos?",
+          "url": "https://medium.com/design-bootcamp/everyone-says-short-videos-are-replacing-long-videos-the-data-tells-a-different-story-a850a003754e",
+          "date": "2026-12-06",
+          "author": "Tushar Mishra",
+          "tags": [
+            "youtube",
+            "india",
+            "facebook",
+            "social-media",
+            "consumer-behavior"
+          ]
+        },
+        {
+          "title": "I Built a Moon Tracker. People Came for the Panchang.",
+          "url": "https://medium.com/design-bootcamp/i-built-a-moon-tracker-people-came-for-the-panchang-30f347e721fc",
+          "date": "2026-12-06",
+          "author": "Sivakumar Ravi",
+          "tags": [
+            "product-design",
+            "user-research",
+            "ux-design",
+            "information-architecture",
+            "progressive-web-app"
+          ]
+        },
+        {
+          "title": "One Year Later: What Actually Changed in Design Since I Started This Series",
+          "url": "https://medium.com/design-bootcamp/one-year-later-what-actually-changed-in-design-since-i-started-this-series-af11c84294b7",
+          "date": "2026-12-05",
+          "author": "Ryan Marfone",
+          "tags": [
+            "design-leadership",
+            "ux-design",
+            "product-design",
+            "artificial-intelligence",
+            "future-of-work"
+          ]
+        },
+        {
+          "title": "Why Small Side Projects Die From Adding Features, Not From Missing Them",
+          "url": "https://medium.com/design-bootcamp/why-small-side-projects-die-from-adding-features-not-from-missing-them-4872482f50a0",
+          "date": "2026-12-05",
+          "author": "Chay Palavalasa",
+          "tags": [
+            "design",
+            "ux",
+            "product-design",
+            "startup",
+            "product-management"
+          ]
+        },
+        {
+          "title": "Designing the Harness: When Should Your AI Agent Ask First?",
+          "url": "https://medium.com/design-bootcamp/designing-the-harness-when-should-your-ai-agent-ask-first-9c2c7cf95680",
+          "date": "2026-12-05",
+          "author": "Sachendra Yadav",
+          "tags": [
+            "ai-agent",
+            "ai-risk",
+            "ai-governance",
+            "ai-design",
+            "agentic-ai"
+          ]
+        },
+        {
+          "title": "UI/UX design isn’t going anywhere — Our design process is evolving.",
+          "url": "https://medium.com/design-bootcamp/ui-ux-design-isnt-going-anywhere-our-design-process-is-evolving-26d916ec2387",
+          "date": "2026-12-05",
+          "author": "Pankaj Dargan",
+          "tags": [
+            "ui-ux",
+            "ux-ui-product-designer",
+            "ux-designer",
+            "product-designer-journey",
+            "free-design-learning"
+          ]
+        },
+        {
+          "title": "Should I be an AI meat proxy?",
+          "url": "https://medium.com/design-bootcamp/should-i-be-an-ai-meat-proxy-fa893893a525",
+          "date": "2026-12-05",
+          "author": "Ruud Bos",
+          "tags": [
+            "product-management",
+            "productivity",
+            "critical-thinking",
+            "artificial-intelligence",
+            "future-of-work"
+          ]
+        },
+        {
           "title": "Why Does Every AI Website Look Purple? 5 Fixes So Yours Doesn’t",
           "url": "https://medium.com/design-bootcamp/why-does-every-ai-website-look-purple-5-fixes-so-yours-doesnt-a60ad778512f",
           "date": "2026-12-05",
@@ -307,108 +410,6 @@
             "user-experience",
             "fintech",
             "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Creative within the rules",
-          "url": "https://medium.com/design-bootcamp/creative-within-the-rules-5f6602604261",
-          "date": "2026-12-04",
-          "author": "Lily Duma",
-          "tags": [
-            "creativity",
-            "marketing",
-            "graphic-design",
-            "career-advice",
-            "design-systems"
-          ]
-        },
-        {
-          "title": "Design is dead. For the thirty-seventh time this year.",
-          "url": "https://medium.com/design-bootcamp/design-is-dead-for-the-thirty-seventh-time-this-year-d22747ca021c",
-          "date": "2026-12-04",
-          "author": "Todor Rusanov",
-          "tags": [
-            "ux",
-            "product-design-process",
-            "ai",
-            "product-design",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "A Tiny Google Play UI Difference That Changes How UX Researchers Read User Feedback",
-          "url": "https://medium.com/design-bootcamp/a-tiny-google-play-ui-difference-that-changes-how-ux-researchers-read-user-feedback-e6570959b665",
-          "date": "2026-12-04",
-          "author": "Meghana Gautam",
-          "tags": [
-            "design-thinking",
-            "ux-design",
-            "product-design",
-            "ux-research",
-            "google"
-          ]
-        },
-        {
-          "title": "Copy That Sounds Like AI Loses Before the Test Even Starts",
-          "url": "https://medium.com/design-bootcamp/copy-that-sounds-like-ai-loses-before-the-test-even-starts-a82d3fe1f04c",
-          "date": "2026-12-04",
-          "author": "Shirley Patrick",
-          "tags": [
-            "ai",
-            "marketing",
-            "ux"
-          ]
-        },
-        {
-          "title": "Ssense Cut Studio Jobs and Added Virtual Try-On. Designers Found the Errors.",
-          "url": "https://medium.com/design-bootcamp/ssense-cut-studio-jobs-and-added-virtual-try-on-designers-found-the-errors-a0776d2fb7d2",
-          "date": "2026-12-04",
-          "author": "Amajuoyi Udochukwu Deborah",
-          "tags": [
-            "ux-design",
-            "ecommerce",
-            "product-management",
-            "product-design",
-            "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Using AI to Design for AI",
-          "url": "https://medium.com/design-bootcamp/using-ai-to-design-for-ai-a58d7b3f640e",
-          "date": "2026-12-04",
-          "author": "Parthavi Patel",
-          "tags": [
-            "product-design",
-            "ux",
-            "ux-design",
-            "ai",
-            "design-systems"
-          ]
-        },
-        {
-          "title": "Design and engineering beyond the handoff",
-          "url": "https://medium.com/design-bootcamp/product-success-through-better-design-engineering-collaboration-8c976b6ec1f6",
-          "date": "2026-12-04",
-          "author": "Todor Rusanov",
-          "tags": [
-            "ux-design",
-            "product-design",
-            "product-development",
-            "collaboration",
-            "product-team"
-          ]
-        },
-        {
-          "title": "Why I’m moving my design system out of Figma",
-          "url": "https://medium.com/design-bootcamp/why-im-moving-my-design-system-out-of-figma-a64f886aee68",
-          "date": "2026-12-04",
-          "author": "valentino baptista",
-          "tags": [
-            "ai",
-            "ai-agent",
-            "figma",
-            "design-systems",
-            "product-design"
           ]
         }
       ]
@@ -498,6 +499,20 @@
       "status": "ok",
       "items": [
         {
+          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+          "date": "2026-12-06",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
+          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+          "date": "2026-12-05",
+          "author": "Kiyani",
+          "tags": []
+        },
+        {
           "title": "Be brief. Be brilliant. Be gone.",
           "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
           "date": "2026-12-01",
@@ -551,20 +566,6 @@
           "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
           "date": "2026-11-23",
           "author": "Claire Vo",
-          "tags": []
-        },
-        {
-          "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
-          "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
-          "date": "2026-11-22",
-          "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "🧠 Community Wisdom: Handling context switching with multiple agents, giving feedback on AI-generated designs, getting AI to write less like AI, why PMs don’t share what they’re really working on",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
-          "date": "2026-11-21",
-          "author": "Kiyani",
           "tags": []
         }
       ]
