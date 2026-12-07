@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:23:08Z",
+  "generated_at": "2026-12-07T17:08:48Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,132 +284,131 @@
       "status": "ok",
       "items": [
         {
-          "title": "Complexity is not a bug",
-          "url": "https://medium.com/design-bootcamp/complexity-is-not-a-bug-41b0b9315bff",
-          "date": "2026-12-06",
-          "author": "Ian Hooper",
+          "title": "Generative UI Won’t Kill Your Design System",
+          "url": "https://medium.com/design-bootcamp/generative-ui-wont-kill-your-design-system-ebffc059c43d",
+          "date": "2026-12-07",
+          "author": "Fanny",
           "tags": [
-            "solarpunk",
-            "co-adaptation",
-            "ux",
-            "adaptive-design"
-          ]
-        },
-        {
-          "title": "YouTube Shorts Gets 200 Billion Views a Day. So Why Are People Still Watching Long Videos?",
-          "url": "https://medium.com/design-bootcamp/everyone-says-short-videos-are-replacing-long-videos-the-data-tells-a-different-story-a850a003754e",
-          "date": "2026-12-06",
-          "author": "Tushar Mishra",
-          "tags": [
-            "youtube",
-            "india",
-            "facebook",
-            "social-media",
-            "consumer-behavior"
-          ]
-        },
-        {
-          "title": "I Built a Moon Tracker. People Came for the Panchang.",
-          "url": "https://medium.com/design-bootcamp/i-built-a-moon-tracker-people-came-for-the-panchang-30f347e721fc",
-          "date": "2026-12-06",
-          "author": "Sivakumar Ravi",
-          "tags": [
-            "product-design",
-            "user-research",
-            "ux-design",
-            "information-architecture",
-            "progressive-web-app"
-          ]
-        },
-        {
-          "title": "One Year Later: What Actually Changed in Design Since I Started This Series",
-          "url": "https://medium.com/design-bootcamp/one-year-later-what-actually-changed-in-design-since-i-started-this-series-af11c84294b7",
-          "date": "2026-12-05",
-          "author": "Ryan Marfone",
-          "tags": [
-            "design-leadership",
-            "ux-design",
-            "product-design",
+            "ep",
+            "design-systems",
             "artificial-intelligence",
-            "future-of-work"
+            "product-management",
+            "product-design"
           ]
         },
         {
-          "title": "Why Small Side Projects Die From Adding Features, Not From Missing Them",
-          "url": "https://medium.com/design-bootcamp/why-small-side-projects-die-from-adding-features-not-from-missing-them-4872482f50a0",
-          "date": "2026-12-05",
-          "author": "Chay Palavalasa",
-          "tags": [
-            "design",
-            "ux",
-            "product-design",
-            "startup",
-            "product-management"
-          ]
-        },
-        {
-          "title": "Designing the Harness: When Should Your AI Agent Ask First?",
-          "url": "https://medium.com/design-bootcamp/designing-the-harness-when-should-your-ai-agent-ask-first-9c2c7cf95680",
-          "date": "2026-12-05",
-          "author": "Sachendra Yadav",
+          "title": "Does revoking an agent’s grant stop the work?",
+          "url": "https://medium.com/design-bootcamp/does-revoking-an-agents-grant-stop-the-work-ab088334c037",
+          "date": "2026-12-07",
+          "author": "Derek Niedringhaus",
           "tags": [
             "ai-agent",
-            "ai-risk",
-            "ai-governance",
-            "ai-design",
-            "agentic-ai"
+            "design-systems",
+            "user-experience",
+            "authorization",
+            "product-design"
           ]
         },
         {
-          "title": "UI/UX design isn’t going anywhere — Our design process is evolving.",
-          "url": "https://medium.com/design-bootcamp/ui-ux-design-isnt-going-anywhere-our-design-process-is-evolving-26d916ec2387",
-          "date": "2026-12-05",
-          "author": "Pankaj Dargan",
-          "tags": [
-            "ui-ux",
-            "ux-ui-product-designer",
-            "ux-designer",
-            "product-designer-journey",
-            "free-design-learning"
-          ]
-        },
-        {
-          "title": "Should I be an AI meat proxy?",
-          "url": "https://medium.com/design-bootcamp/should-i-be-an-ai-meat-proxy-fa893893a525",
-          "date": "2026-12-05",
-          "author": "Ruud Bos",
+          "title": "Forward Deployed Design: Product Strategy Is Moving to the Customer",
+          "url": "https://medium.com/design-bootcamp/forward-deployed-design-product-strategy-is-moving-to-the-customer-83a6959d1f20",
+          "date": "2026-12-07",
+          "author": "Amajuoyi Udochukwu Deborah",
           "tags": [
             "product-management",
-            "productivity",
-            "critical-thinking",
-            "artificial-intelligence",
+            "product-strategy",
+            "design-leadership",
+            "ux-design",
+            "product-design"
+          ]
+        },
+        {
+          "title": "The 5 Questions to Ask Before Taking a Design Job (From Someone Who Didn’t)",
+          "url": "https://medium.com/design-bootcamp/the-5-questions-to-ask-before-taking-a-design-job-from-someone-who-didnt-f3026c48075b",
+          "date": "2026-12-07",
+          "author": "Ayushi Sharma",
+          "tags": [
+            "job-interview",
+            "careers",
+            "job-search",
+            "product-design",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "Building Around Mont Blanc",
+          "url": "https://medium.com/design-bootcamp/building-around-mont-blanc-a727ac067528",
+          "date": "2026-12-06",
+          "author": "Arushi Jaiswal",
+          "tags": [
+            "claude",
+            "web-design",
+            "design",
+            "interaction-design",
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Product Hunt Isn’t Ranking Products Anymore. It’s Ranking Networks",
+          "url": "https://medium.com/design-bootcamp/product-hunt-isnt-ranking-products-anymore-it-s-ranking-networks-b0e0a5a8b25b",
+          "date": "2026-12-06",
+          "author": "Wagner Carvalho",
+          "tags": [
+            "networking",
+            "design",
+            "vibe-coding",
+            "product-hunt",
+            "startup"
+          ]
+        },
+        {
+          "title": "The times banned a version number",
+          "url": "https://medium.com/design-bootcamp/the-times-banned-a-version-number-7dc7afd7097e",
+          "date": "2026-12-06",
+          "author": "Gaya Kim",
+          "tags": [
+            "tech",
+            "adobe",
+            "ux",
+            "ai",
             "future-of-work"
           ]
         },
         {
-          "title": "Why Does Every AI Website Look Purple? 5 Fixes So Yours Doesn’t",
-          "url": "https://medium.com/design-bootcamp/why-does-every-ai-website-look-purple-5-fixes-so-yours-doesnt-a60ad778512f",
-          "date": "2026-12-05",
-          "author": "Muhammad Usama Qaisar",
+          "title": "Making games with AI brought back my childhood passion",
+          "url": "https://medium.com/design-bootcamp/ai-gave-me-a-hobby-i-never-thought-was-possible-2d70ea092dc6",
+          "date": "2026-12-06",
+          "author": "Herajeng Gustiayu",
           "tags": [
+            "game-development",
             "artificial-intelligence",
-            "ai",
-            "web-design",
-            "ux-design",
-            "vibe-coding"
+            "game-design",
+            "creativity",
+            "product-design"
           ]
         },
         {
-          "title": "Consent screens for AI agents",
-          "url": "https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948",
-          "date": "2026-12-05",
-          "author": "Padam Sandhu",
+          "title": "The hidden editing tax of fluent AI drafts",
+          "url": "https://medium.com/design-bootcamp/the-hidden-editing-tax-of-fluent-ai-drafts-507390c77c24",
+          "date": "2026-12-06",
+          "author": "Zhiqi Shi",
           "tags": [
-            "design",
+            "ai",
+            "interaction-design",
             "ux-design",
-            "user-experience",
+            "usability",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Service Blueprint: How to Map a Banking Service",
+          "url": "https://medium.com/design-bootcamp/service-blueprint-how-to-map-a-banking-service-db3a3f16cec7",
+          "date": "2026-12-06",
+          "author": "Vadzim Vrubleuski",
+          "tags": [
             "fintech",
-            "artificial-intelligence"
+            "product-management",
+            "ux-design"
           ]
         }
       ]
@@ -499,6 +498,20 @@
       "status": "ok",
       "items": [
         {
+          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+          "date": "2026-12-07",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
+          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+          "date": "2026-12-07",
+          "author": "Claire Vo",
+          "tags": []
+        },
+        {
           "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
           "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
           "date": "2026-12-06",
@@ -551,20 +564,6 @@
           "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
           "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
           "date": "2026-11-25",
-          "author": "Claire Vo",
-          "tags": []
-        },
-        {
-          "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
-          "date": "2026-11-23",
-          "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
-          "url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
-          "date": "2026-11-23",
           "author": "Claire Vo",
           "tags": []
         }
