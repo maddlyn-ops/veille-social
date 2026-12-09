@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:39:01Z",
+  "generated_at": "2026-12-09T18:53:17Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,132 +284,131 @@
       "status": "ok",
       "items": [
         {
-          "title": "Design Is Leaving the Top Table Just as AI Makes It the Difference",
-          "url": "https://medium.com/design-bootcamp/design-is-leaving-the-top-table-just-as-ai-makes-it-the-difference-475d0a3da008",
-          "date": "2026-12-08",
-          "author": "Amajuoyi Udochukwu Deborah",
-          "tags": [
-            "design-leadership",
-            "product-design",
-            "product-strategy",
-            "ux-design",
-            "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Designing disagreement, embracing AI, 2026 design awards",
-          "url": "https://medium.com/design-bootcamp/designing-disagreement-embracing-ai-2026-design-awards-b80fcb231ef6",
-          "date": "2026-12-08",
-          "author": "UX Collective Editors",
-          "tags": [
-            "figma",
-            "ai",
-            "product-management",
-            "user-experience",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Beyond the Coordination of Work",
-          "url": "https://medium.com/design-bootcamp/beyond-the-coordination-of-work-d90843aa29f6",
-          "date": "2026-12-08",
-          "author": "George Ntinolazos",
-          "tags": [
-            "organizational-change",
-            "decision-making",
-            "business-strategy",
-            "artificial-intelligence",
-            "product"
-          ]
-        },
-        {
-          "title": "Designing for the FAA: your users don’t know the rulebook (and that’s okay)",
-          "url": "https://medium.com/design-bootcamp/designing-for-the-faa-your-users-dont-know-the-rulebook-and-that-s-okay-d3f86973a86f",
-          "date": "2026-12-08",
-          "author": "Sampada Phadnis",
-          "tags": [
-            "product-design",
-            "accessibility",
-            "design",
-            "ux",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Rethinking сonnected experiences in TravelTech",
-          "url": "https://medium.com/design-bootcamp/rethinking-connected-experiences-in-traveltech-f410b16aad61",
-          "date": "2026-12-08",
-          "author": "Maria Kalantai",
-          "tags": [
-            "customer-experience",
-            "user-experience",
-            "product-strategy",
-            "product-design",
-            "travel-technology"
-          ]
-        },
-        {
-          "title": "Surviving the AI-Built Prototype — Part 2: Rebuilding UX From the Ground Up",
-          "url": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-2-rebuilding-ux-from-the-ground-up-20a3c52ca6fd",
-          "date": "2026-12-07",
-          "author": "Kosala Liyanage",
-          "tags": [
-            "ux",
-            "ui",
-            "ai",
-            "vibe-coding",
-            "design"
-          ]
-        },
-        {
-          "title": "Using AI to prepare for the real research",
-          "url": "https://medium.com/design-bootcamp/using-ai-to-prepare-for-the-real-research-8f463be2c888",
-          "date": "2026-12-07",
+          "title": "Understanding the 7 characteristics of trustworthy AI",
+          "url": "https://medium.com/design-bootcamp/understanding-the-7-characteristics-of-trustworthy-ai-251ae2d8b9a9",
+          "date": "2026-12-09",
           "author": "Parthavi Patel",
           "tags": [
+            "ui",
             "ux-design",
-            "ux-research",
-            "ux",
             "ai",
+            "ux",
             "product-design"
           ]
         },
         {
-          "title": "I Taught Claude to Disagree With Me",
-          "url": "https://medium.com/design-bootcamp/i-taught-claude-to-disagree-with-me-3998f99fbc89",
-          "date": "2026-12-07",
-          "author": "Shirley Patrick",
+          "title": "How I’d Set Up a Design Workflow From Scratch Today (With and Without AI)",
+          "url": "https://medium.com/design-bootcamp/how-id-set-up-a-design-workflow-from-scratch-today-with-and-without-ai-4fc6ac547842",
+          "date": "2026-12-09",
+          "author": "Ayushi Sharma",
           "tags": [
-            "content-marketing",
-            "claude",
-            "ai",
-            "marketing",
-            "ux"
-          ]
-        },
-        {
-          "title": "A Component Is What You Agree On",
-          "url": "https://medium.com/design-bootcamp/a-component-is-what-you-agree-on-6b574d900d85",
-          "date": "2026-12-07",
-          "author": "Patrick Federi",
-          "tags": [
-            "agentic-workflow",
-            "ux",
-            "agentic-development",
-            "design-system-tips",
-            "design-systems"
-          ]
-        },
-        {
-          "title": "Seven UX/UI Skills Worth Adding in 2027",
-          "url": "https://medium.com/design-bootcamp/seven-ux-ui-skills-worth-adding-in-2027-7e1e4ab317a0",
-          "date": "2026-12-07",
-          "author": "Rishi Sharma",
-          "tags": [
-            "web-design",
             "ux-design",
+            "ai-tools",
+            "design-process",
             "product-design",
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "title": "In the Age of AI, What Is the Role of the Designer?",
+          "url": "https://medium.com/design-bootcamp/in-the-age-of-ai-what-is-the-role-of-the-designer-5b1304d13279",
+          "date": "2026-12-09",
+          "author": "Juliana E. Escaleira, Master in Experience Design",
+          "tags": [
+            "role-of-designer",
+            "designer",
+            "ai",
+            "ux",
+            "ux-designer"
+          ]
+        },
+        {
+          "title": "Ask a Human",
+          "url": "https://medium.com/design-bootcamp/weddask-a-human-458ad6fb7e63",
+          "date": "2026-12-09",
+          "author": "Andrew Boardman",
+          "tags": [
             "design",
+            "creativity",
+            "ai",
+            "careers"
+          ]
+        },
+        {
+          "title": "Beyond the happy path: what designing for cancer patients taught me about product design",
+          "url": "https://medium.com/design-bootcamp/beyond-the-happy-path-what-designing-for-cancer-patients-taught-me-about-product-design-2e46246877a4",
+          "date": "2026-12-09",
+          "author": "Anna Deineka",
+          "tags": [
+            "accessibility",
+            "healthcare",
+            "ux-design",
+            "user-research",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Digital Product Adoption: What It Is, What Gets in the Way and the Signals That Reveal It",
+          "url": "https://medium.com/design-bootcamp/digital-product-adoption-what-it-is-what-gets-in-the-way-and-the-signals-that-reveal-it-e41afb32c7b3",
+          "date": "2026-12-09",
+          "author": "Estefany Duran Fonseca",
+          "tags": [
+            "user-experience-design",
+            "ux-research",
+            "design-strategy",
+            "digital-product-design",
+            "product-adoption"
+          ]
+        },
+        {
+          "title": "Anything Promised Apps Without Code. Now Its Users Have to Move the Code.",
+          "url": "https://medium.com/design-bootcamp/anything-promised-apps-without-code-now-its-users-have-to-move-the-code-8e47ebeab458",
+          "date": "2026-12-09",
+          "author": "Amajuoyi Udochukwu Deborah",
+          "tags": [
+            "startupş",
+            "product-design",
+            "artificial-intelligence",
+            "product-management",
+            "no-code"
+          ]
+        },
+        {
+          "title": "Outperforming LLM research… for now",
+          "url": "https://medium.com/design-bootcamp/outperforming-llm-research-for-now-c435ae55e3a2",
+          "date": "2026-12-09",
+          "author": "Johannes Neumann",
+          "tags": [
+            "adaptability",
+            "llm",
+            "market-research",
+            "qualitative-research",
+            "consulting"
+          ]
+        },
+        {
+          "title": "AI-Generated UI Looks Finished. But Is It Actually Usable?",
+          "url": "https://medium.com/design-bootcamp/ai-generated-ui-looks-finished-but-is-it-actually-usable-4d61e274fbf0",
+          "date": "2026-12-08",
+          "author": "Sahil Lakra",
+          "tags": [
+            "product-design",
+            "artificial-intelligence",
+            "user-experience",
+            "design",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "I Took Regain’s Onboarding from 5 Minutes to Under a Minute. Here’s How I Used AI to Redesign It.",
+          "url": "https://medium.com/design-bootcamp/i-took-regains-onboarding-from-5-minutes-to-under-a-minute-here-s-how-i-used-ai-to-redesign-it-0005d71cf2a2",
+          "date": "2026-12-08",
+          "author": "Vidhyasri Sathasivam",
+          "tags": [
+            "ui",
+            "ux-decision",
+            "product-design",
+            "redesign",
             "ux"
           ]
         }
@@ -500,6 +499,13 @@
       "status": "ok",
       "items": [
         {
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+          "date": "2026-12-09",
+          "author": "Claire Vo",
+          "tags": []
+        },
+        {
           "title": "The management training you never got",
           "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
           "date": "2026-12-08",
@@ -560,13 +566,6 @@
           "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
           "date": "2026-11-29",
           "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
-          "date": "2026-11-28",
-          "author": "Kiyani",
           "tags": []
         }
       ]
