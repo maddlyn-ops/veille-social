@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:53:17Z",
+  "generated_at": "2026-12-10T20:50:13Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,132 +284,131 @@
       "status": "ok",
       "items": [
         {
-          "title": "Understanding the 7 characteristics of trustworthy AI",
-          "url": "https://medium.com/design-bootcamp/understanding-the-7-characteristics-of-trustworthy-ai-251ae2d8b9a9",
-          "date": "2026-12-09",
-          "author": "Parthavi Patel",
+          "title": "The UX Cost of Asking Users to Trust You Too Early",
+          "url": "https://medium.com/design-bootcamp/the-ux-cost-of-asking-users-to-trust-you-too-early-d9180c90ec4f",
+          "date": "2026-12-10",
+          "author": "Chay Palavalasa",
           "tags": [
-            "ui",
-            "ux-design",
-            "ai",
-            "ux",
-            "product-design"
-          ]
-        },
-        {
-          "title": "How I’d Set Up a Design Workflow From Scratch Today (With and Without AI)",
-          "url": "https://medium.com/design-bootcamp/how-id-set-up-a-design-workflow-from-scratch-today-with-and-without-ai-4fc6ac547842",
-          "date": "2026-12-09",
-          "author": "Ayushi Sharma",
-          "tags": [
-            "ux-design",
-            "ai-tools",
-            "design-process",
-            "product-design",
-            "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "In the Age of AI, What Is the Role of the Designer?",
-          "url": "https://medium.com/design-bootcamp/in-the-age-of-ai-what-is-the-role-of-the-designer-5b1304d13279",
-          "date": "2026-12-09",
-          "author": "Juliana E. Escaleira, Master in Experience Design",
-          "tags": [
-            "role-of-designer",
-            "designer",
-            "ai",
-            "ux",
-            "ux-designer"
-          ]
-        },
-        {
-          "title": "Ask a Human",
-          "url": "https://medium.com/design-bootcamp/weddask-a-human-458ad6fb7e63",
-          "date": "2026-12-09",
-          "author": "Andrew Boardman",
-          "tags": [
+            "project-design-services",
             "design",
-            "creativity",
-            "ai",
-            "careers"
-          ]
-        },
-        {
-          "title": "Beyond the happy path: what designing for cancer patients taught me about product design",
-          "url": "https://medium.com/design-bootcamp/beyond-the-happy-path-what-designing-for-cancer-patients-taught-me-about-product-design-2e46246877a4",
-          "date": "2026-12-09",
-          "author": "Anna Deineka",
-          "tags": [
-            "accessibility",
-            "healthcare",
-            "ux-design",
-            "user-research",
-            "product-design"
-          ]
-        },
-        {
-          "title": "Digital Product Adoption: What It Is, What Gets in the Way and the Signals That Reveal It",
-          "url": "https://medium.com/design-bootcamp/digital-product-adoption-what-it-is-what-gets-in-the-way-and-the-signals-that-reveal-it-e41afb32c7b3",
-          "date": "2026-12-09",
-          "author": "Estefany Duran Fonseca",
-          "tags": [
-            "user-experience-design",
-            "ux-research",
-            "design-strategy",
-            "digital-product-design",
-            "product-adoption"
-          ]
-        },
-        {
-          "title": "Anything Promised Apps Without Code. Now Its Users Have to Move the Code.",
-          "url": "https://medium.com/design-bootcamp/anything-promised-apps-without-code-now-its-users-have-to-move-the-code-8e47ebeab458",
-          "date": "2026-12-09",
-          "author": "Amajuoyi Udochukwu Deborah",
-          "tags": [
-            "startupş",
-            "product-design",
-            "artificial-intelligence",
-            "product-management",
-            "no-code"
-          ]
-        },
-        {
-          "title": "Outperforming LLM research… for now",
-          "url": "https://medium.com/design-bootcamp/outperforming-llm-research-for-now-c435ae55e3a2",
-          "date": "2026-12-09",
-          "author": "Johannes Neumann",
-          "tags": [
-            "adaptability",
-            "llm",
-            "market-research",
-            "qualitative-research",
-            "consulting"
-          ]
-        },
-        {
-          "title": "AI-Generated UI Looks Finished. But Is It Actually Usable?",
-          "url": "https://medium.com/design-bootcamp/ai-generated-ui-looks-finished-but-is-it-actually-usable-4d61e274fbf0",
-          "date": "2026-12-08",
-          "author": "Sahil Lakra",
-          "tags": [
-            "product-design",
-            "artificial-intelligence",
+            "startup",
             "user-experience",
-            "design",
             "ux-design"
           ]
         },
         {
-          "title": "I Took Regain’s Onboarding from 5 Minutes to Under a Minute. Here’s How I Used AI to Redesign It.",
-          "url": "https://medium.com/design-bootcamp/i-took-regains-onboarding-from-5-minutes-to-under-a-minute-here-s-how-i-used-ai-to-redesign-it-0005d71cf2a2",
-          "date": "2026-12-08",
-          "author": "Vidhyasri Sathasivam",
+          "title": "Brand Design in the AI Era",
+          "url": "https://medium.com/design-bootcamp/brand-design-in-the-ai-era-73f3df784756",
+          "date": "2026-12-10",
+          "author": "Al Schroeder",
+          "tags": [
+            "branding",
+            "ai",
+            "brand-design",
+            "brand-strategy",
+            "generative-ai-tools"
+          ]
+        },
+        {
+          "title": "Transparent AI Disclosure Is Now a Design Problem (and Soon a Legal One)",
+          "url": "https://medium.com/design-bootcamp/transparent-ai-disclosure-is-now-a-design-problem-and-soon-a-legal-one-23a45d42ebbc",
+          "date": "2026-12-10",
+          "author": "Robert \"Joey\" Werkmeister",
           "tags": [
             "ui",
-            "ux-decision",
-            "product-design",
-            "redesign",
+            "software-development",
+            "design",
+            "ai",
             "ux"
+          ]
+        },
+        {
+          "title": "The Execution-Only Designer Is the One at Risk: Here’s How Not to Be One",
+          "url": "https://medium.com/design-bootcamp/the-execution-only-designer-is-the-one-at-risk-heres-how-not-to-be-one-4201b0e272d1",
+          "date": "2026-12-10",
+          "author": "Robert \"Joey\" Werkmeister",
+          "tags": [
+            "design",
+            "ui",
+            "ai",
+            "ux",
+            "software-development"
+          ]
+        },
+        {
+          "title": "How to build your design portfolio with Claude, Wispr Flow and Lovable",
+          "url": "https://medium.com/design-bootcamp/how-to-build-your-design-portfolio-with-claude-wispr-flow-and-lovable-077e263ccef4",
+          "date": "2026-12-10",
+          "author": "Anshita Srivastava",
+          "tags": [
+            "portfolio",
+            "ai-design",
+            "design",
+            "product-design",
+            "ux-portfolio"
+          ]
+        },
+        {
+          "title": "Your UX Case Study Looks Perfect. That’s the Problem.",
+          "url": "https://medium.com/design-bootcamp/your-ux-case-study-looks-perfect-thats-the-problem-63d843275e1e",
+          "date": "2026-12-10",
+          "author": "Sahil Lakra",
+          "tags": [
+            "product-design",
+            "ux-research",
+            "ai",
+            "ux-case-study",
+            "ux"
+          ]
+        },
+        {
+          "title": "Signals we send without knowing",
+          "url": "https://medium.com/design-bootcamp/signals-we-send-without-knowing-842b3d67b201",
+          "date": "2026-12-10",
+          "author": "Gemma Rubio Rodrigo",
+          "tags": [
+            "leadership",
+            "communication",
+            "business-strategy",
+            "human-behavior",
+            "business"
+          ]
+        },
+        {
+          "title": "Stop asking can AI do this? Ask these 5 questions instead",
+          "url": "https://medium.com/design-bootcamp/stop-asking-can-ai-do-this-ask-these-5-questions-instead-d10be9039058",
+          "date": "2026-12-10",
+          "author": "Vinay Acharya",
+          "tags": [
+            "technology",
+            "leadership",
+            "software-development",
+            "artificial-intelligence",
+            "product-management"
+          ]
+        },
+        {
+          "title": "Which AI Coding Tasks Deserve the Strongest Model, Max Effort and Fast Mode?",
+          "url": "https://medium.com/design-bootcamp/which-ai-coding-tasks-deserve-the-strongest-model-max-effort-and-fast-mode-52333118478e",
+          "date": "2026-12-10",
+          "author": "Ryan Marfone",
+          "tags": [
+            "leadership",
+            "product-management",
+            "software-development",
+            "artificial-intelligence",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "Stop Letting AI Think",
+          "url": "https://medium.com/design-bootcamp/stop-letting-ai-think-db745efe7d6c",
+          "date": "2026-12-10",
+          "author": "Josh Hill",
+          "tags": [
+            "software-engineering",
+            "software-development",
+            "ai"
           ]
         }
       ]
