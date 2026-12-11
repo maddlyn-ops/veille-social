@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:50:13Z",
+  "generated_at": "2026-12-11T21:54:12Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -7,6 +7,19 @@
       "url": "https://medium.com/feed/@dollyborade07",
       "status": "ok",
       "items": [
+        {
+          "title": "I Gave Claude 10 Bad UX Interfaces: Could It Identify the Same Problems as a UX Designer?",
+          "url": "https://medium.com/@dollyborade07/i-gave-claude-10-bad-ux-interfaces-could-it-identify-the-same-problems-as-a-ux-designer-acd88540ce4f",
+          "date": "2026-12-11",
+          "author": "Dolly Borade Solanki",
+          "tags": [
+            "ui-ux-design",
+            "ux-design",
+            "ux",
+            "claude-code",
+            "ux-research"
+          ]
+        },
         {
           "title": "7 Income Streams UI/UX Designers Can Build Beyond a Full-Time Job",
           "url": "https://medium.com/@dollyborade07/7-income-streams-ui-ux-designers-can-build-beyond-a-full-time-job-267c2e9922a3",
@@ -122,19 +135,6 @@
             "ux-design",
             "ux",
             "ui-ux"
-          ]
-        },
-        {
-          "title": "I Cut 12 Hours From My Weekly UX Workflow With AI",
-          "url": "https://medium.com/@dollyborade07/i-cut-12-hours-from-my-weekly-ux-workflow-with-ai-6ce688c5c584",
-          "date": "2026-10-14",
-          "author": "Dolly Borade Solanki",
-          "tags": [
-            "ui-ux",
-            "ai",
-            "ai-ux-design",
-            "ui-ux-design",
-            "ux"
           ]
         }
       ]
@@ -284,6 +284,96 @@
       "status": "ok",
       "items": [
         {
+          "title": "From checker to teammate: what changes when a design team goes AI-native",
+          "url": "https://medium.com/design-bootcamp/from-checker-to-teammate-what-changes-when-a-design-team-goes-ai-native-49f2c8f76f26",
+          "date": "2026-12-11",
+          "author": "Zara Soltani",
+          "tags": [
+            "ai-for-productivity",
+            "ai-native-design",
+            "ai-native",
+            "ai-agent",
+            "ai-workflow-automation"
+          ]
+        },
+        {
+          "title": "The Death of Design Exploration",
+          "url": "https://medium.com/design-bootcamp/the-death-of-design-exploration-66467811332f",
+          "date": "2026-12-11",
+          "author": "Jake Fernandes",
+          "tags": [
+            "product-management",
+            "ux-design",
+            "ux",
+            "ai",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Stop prototyping in Figma: a practical AI workflow for product designers",
+          "url": "https://medium.com/design-bootcamp/stop-prototyping-in-figma-a-practical-ai-workflow-for-product-designers-23ca4e67f92d",
+          "date": "2026-12-11",
+          "author": "Maksym Cherkashyn",
+          "tags": [
+            "prototyping",
+            "ux-research",
+            "design",
+            "figma",
+            "ai"
+          ]
+        },
+        {
+          "title": "How to develop a designer’s eye when building with AI",
+          "url": "https://medium.com/design-bootcamp/ui-design-tips-for-building-with-ai-10794acc6435",
+          "date": "2026-12-11",
+          "author": "Herajeng Gustiayu",
+          "tags": [
+            "web-development",
+            "ui-design",
+            "ux-design",
+            "product-design",
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Unpopular Opinions on UX design",
+          "url": "https://medium.com/design-bootcamp/unpopular-opinions-on-ux-design-59023d7ec108",
+          "date": "2026-12-11",
+          "author": "Claire Pan ‍",
+          "tags": [
+            "career-advice",
+            "product-design",
+            "artificial-intelligence",
+            "ux-design",
+            "ux-research"
+          ]
+        },
+        {
+          "title": "Gestalt: An AI model just beat human designers in a blind vote.",
+          "url": "https://medium.com/design-bootcamp/gestalt-an-ai-model-just-beat-human-designers-in-a-blind-vote-80cafb93a382",
+          "date": "2026-12-11",
+          "author": "fernandocomet",
+          "tags": [
+            "ai",
+            "benchmark",
+            "large-language-models",
+            "design"
+          ]
+        },
+        {
+          "title": "The Design Trends I’d Bet On for 2027 (And the Three I’d Ignore)",
+          "url": "https://medium.com/design-bootcamp/the-design-trends-id-bet-on-for-2027-and-the-three-i-d-ignore-448355fb60ac",
+          "date": "2026-12-11",
+          "author": "Ayushi Sharma",
+          "tags": [
+            "artificial-intelligence",
+            "design",
+            "ux-design",
+            "product-design",
+            "ux"
+          ]
+        },
+        {
           "title": "The UX Cost of Asking Users to Trust You Too Early",
           "url": "https://medium.com/design-bootcamp/the-ux-cost-of-asking-users-to-trust-you-too-early-d9180c90ec4f",
           "date": "2026-12-10",
@@ -320,95 +410,6 @@
             "design",
             "ai",
             "ux"
-          ]
-        },
-        {
-          "title": "The Execution-Only Designer Is the One at Risk: Here’s How Not to Be One",
-          "url": "https://medium.com/design-bootcamp/the-execution-only-designer-is-the-one-at-risk-heres-how-not-to-be-one-4201b0e272d1",
-          "date": "2026-12-10",
-          "author": "Robert \"Joey\" Werkmeister",
-          "tags": [
-            "design",
-            "ui",
-            "ai",
-            "ux",
-            "software-development"
-          ]
-        },
-        {
-          "title": "How to build your design portfolio with Claude, Wispr Flow and Lovable",
-          "url": "https://medium.com/design-bootcamp/how-to-build-your-design-portfolio-with-claude-wispr-flow-and-lovable-077e263ccef4",
-          "date": "2026-12-10",
-          "author": "Anshita Srivastava",
-          "tags": [
-            "portfolio",
-            "ai-design",
-            "design",
-            "product-design",
-            "ux-portfolio"
-          ]
-        },
-        {
-          "title": "Your UX Case Study Looks Perfect. That’s the Problem.",
-          "url": "https://medium.com/design-bootcamp/your-ux-case-study-looks-perfect-thats-the-problem-63d843275e1e",
-          "date": "2026-12-10",
-          "author": "Sahil Lakra",
-          "tags": [
-            "product-design",
-            "ux-research",
-            "ai",
-            "ux-case-study",
-            "ux"
-          ]
-        },
-        {
-          "title": "Signals we send without knowing",
-          "url": "https://medium.com/design-bootcamp/signals-we-send-without-knowing-842b3d67b201",
-          "date": "2026-12-10",
-          "author": "Gemma Rubio Rodrigo",
-          "tags": [
-            "leadership",
-            "communication",
-            "business-strategy",
-            "human-behavior",
-            "business"
-          ]
-        },
-        {
-          "title": "Stop asking can AI do this? Ask these 5 questions instead",
-          "url": "https://medium.com/design-bootcamp/stop-asking-can-ai-do-this-ask-these-5-questions-instead-d10be9039058",
-          "date": "2026-12-10",
-          "author": "Vinay Acharya",
-          "tags": [
-            "technology",
-            "leadership",
-            "software-development",
-            "artificial-intelligence",
-            "product-management"
-          ]
-        },
-        {
-          "title": "Which AI Coding Tasks Deserve the Strongest Model, Max Effort and Fast Mode?",
-          "url": "https://medium.com/design-bootcamp/which-ai-coding-tasks-deserve-the-strongest-model-max-effort-and-fast-mode-52333118478e",
-          "date": "2026-12-10",
-          "author": "Ryan Marfone",
-          "tags": [
-            "leadership",
-            "product-management",
-            "software-development",
-            "artificial-intelligence",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Stop Letting AI Think",
-          "url": "https://medium.com/design-bootcamp/stop-letting-ai-think-db745efe7d6c",
-          "date": "2026-12-10",
-          "author": "Josh Hill",
-          "tags": [
-            "software-engineering",
-            "software-development",
-            "ai"
           ]
         }
       ]
@@ -498,7 +499,14 @@
       "status": "ok",
       "items": [
         {
-          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+          "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+          "date": "2026-12-11",
+          "author": "Claire Vo",
+          "tags": []
+        },
+        {
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
           "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
           "date": "2026-12-09",
           "author": "Claire Vo",
@@ -558,13 +566,6 @@
           "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
           "date": "2026-11-30",
           "author": "Claire Vo",
-          "tags": []
-        },
-        {
-          "title": "Coding is solved—now what do we do? | Simon Willison",
-          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-          "date": "2026-11-29",
-          "author": "Lenny Rachitsky",
           "tags": []
         }
       ]
