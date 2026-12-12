@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:54:12Z",
+  "generated_at": "2026-12-12T20:42:25Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,32 @@
       "status": "ok",
       "items": [
         {
+          "title": "What Is Really Behind Australia’s Cyber Attack Wave?",
+          "url": "https://medium.com/design-bootcamp/what-is-really-behind-australias-cyber-attack-wave-c5d87c844257",
+          "date": "2026-12-12",
+          "author": "anna",
+          "tags": [
+            "data-science",
+            "information-security",
+            "hacking",
+            "australia",
+            "cybersecurity"
+          ]
+        },
+        {
+          "title": "What I’d let go of in design, and what I’d fight for",
+          "url": "https://medium.com/design-bootcamp/what-id-let-go-of-in-design-and-what-i-d-fight-for-0c3694b83d5a",
+          "date": "2026-12-11",
+          "author": "Matt Bailey",
+          "tags": [
+            "leadership",
+            "ux-design",
+            "design",
+            "artificial-intelligence",
+            "design-systems"
+          ]
+        },
+        {
           "title": "From checker to teammate: what changes when a design team goes AI-native",
           "url": "https://medium.com/design-bootcamp/from-checker-to-teammate-what-changes-when-a-design-team-goes-ai-native-49f2c8f76f26",
           "date": "2026-12-11",
@@ -385,32 +411,6 @@
             "user-experience",
             "ux-design"
           ]
-        },
-        {
-          "title": "Brand Design in the AI Era",
-          "url": "https://medium.com/design-bootcamp/brand-design-in-the-ai-era-73f3df784756",
-          "date": "2026-12-10",
-          "author": "Al Schroeder",
-          "tags": [
-            "branding",
-            "ai",
-            "brand-design",
-            "brand-strategy",
-            "generative-ai-tools"
-          ]
-        },
-        {
-          "title": "Transparent AI Disclosure Is Now a Design Problem (and Soon a Legal One)",
-          "url": "https://medium.com/design-bootcamp/transparent-ai-disclosure-is-now-a-design-problem-and-soon-a-legal-one-23a45d42ebbc",
-          "date": "2026-12-10",
-          "author": "Robert \"Joey\" Werkmeister",
-          "tags": [
-            "ui",
-            "software-development",
-            "design",
-            "ai",
-            "ux"
-          ]
         }
       ]
     },
@@ -499,6 +499,13 @@
       "status": "ok",
       "items": [
         {
+          "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+          "date": "2026-12-12",
+          "author": "Kiyani",
+          "tags": []
+        },
+        {
           "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
           "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
           "date": "2026-12-11",
@@ -559,13 +566,6 @@
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
           "date": "2026-11-30",
           "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-          "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-          "date": "2026-11-30",
-          "author": "Claire Vo",
           "tags": []
         }
       ]
