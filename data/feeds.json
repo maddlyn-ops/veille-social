@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:42:25Z",
+  "generated_at": "2026-12-13T19:52:52Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,81 @@
       "status": "ok",
       "items": [
         {
+          "title": "Taste is bullshit.",
+          "url": "https://medium.com/design-bootcamp/taste-is-bullshit-168ab594e334",
+          "date": "2026-12-13",
+          "author": "Leran Admoni",
+          "tags": [
+            "taste",
+            "ai",
+            "design-thinking",
+            "design"
+          ]
+        },
+        {
+          "title": "Case Study: Designing Trust Into Nigeria’s Second-Hand Phone Market",
+          "url": "https://medium.com/design-bootcamp/case-study-designing-trust-into-nigerias-second-hand-phone-market-36edd24e104c",
+          "date": "2026-12-13",
+          "author": "Temi Owoade",
+          "tags": [
+            "ui",
+            "ux",
+            "startup",
+            "case-study",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Define Taste, or Stop Claiming It",
+          "url": "https://medium.com/design-bootcamp/define-taste-or-stop-claiming-it-5d34e5b36642",
+          "date": "2026-12-13",
+          "author": "Minh N. Ly",
+          "tags": [
+            "artificial-intelligence",
+            "design-leadership",
+            "ux-design",
+            "design-thinking",
+            "product-design"
+          ]
+        },
+        {
+          "title": "How can ‘good taste’ become your ultimate competitive advantage?",
+          "url": "https://medium.com/design-bootcamp/how-can-good-taste-become-your-ultimate-competitive-advantage-00ad6831274f",
+          "date": "2026-12-13",
+          "author": "Chris How",
+          "tags": [
+            "design-leadership",
+            "ux-design",
+            "ep",
+            "ux",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Unframing: All-in-One Platforms and the Problem With Clarity",
+          "url": "https://medium.com/design-bootcamp/unframing-all-in-one-platforms-and-the-problem-with-clarity-73029aff0236",
+          "date": "2026-12-13",
+          "author": "Ojone",
+          "tags": [
+            "ui-ux-design",
+            "case-study",
+            "ux"
+          ]
+        },
+        {
+          "title": "Users do not distrust your model. They distrust what happens when it is wrong",
+          "url": "https://medium.com/design-bootcamp/users-do-not-distrust-your-model-they-distrust-what-happens-when-it-is-wrong-5b3c6d105489",
+          "date": "2026-12-13",
+          "author": "Vinay Acharya",
+          "tags": [
+            "technology",
+            "artificial-intelligence",
+            "software-development",
+            "product-management",
+            "leadership"
+          ]
+        },
+        {
           "title": "What Is Really Behind Australia’s Cyber Attack Wave?",
           "url": "https://medium.com/design-bootcamp/what-is-really-behind-australias-cyber-attack-wave-c5d87c844257",
           "date": "2026-12-12",
@@ -333,83 +408,6 @@
             "ux",
             "ai",
             "product-design"
-          ]
-        },
-        {
-          "title": "Stop prototyping in Figma: a practical AI workflow for product designers",
-          "url": "https://medium.com/design-bootcamp/stop-prototyping-in-figma-a-practical-ai-workflow-for-product-designers-23ca4e67f92d",
-          "date": "2026-12-11",
-          "author": "Maksym Cherkashyn",
-          "tags": [
-            "prototyping",
-            "ux-research",
-            "design",
-            "figma",
-            "ai"
-          ]
-        },
-        {
-          "title": "How to develop a designer’s eye when building with AI",
-          "url": "https://medium.com/design-bootcamp/ui-design-tips-for-building-with-ai-10794acc6435",
-          "date": "2026-12-11",
-          "author": "Herajeng Gustiayu",
-          "tags": [
-            "web-development",
-            "ui-design",
-            "ux-design",
-            "product-design",
-            "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Unpopular Opinions on UX design",
-          "url": "https://medium.com/design-bootcamp/unpopular-opinions-on-ux-design-59023d7ec108",
-          "date": "2026-12-11",
-          "author": "Claire Pan ‍",
-          "tags": [
-            "career-advice",
-            "product-design",
-            "artificial-intelligence",
-            "ux-design",
-            "ux-research"
-          ]
-        },
-        {
-          "title": "Gestalt: An AI model just beat human designers in a blind vote.",
-          "url": "https://medium.com/design-bootcamp/gestalt-an-ai-model-just-beat-human-designers-in-a-blind-vote-80cafb93a382",
-          "date": "2026-12-11",
-          "author": "fernandocomet",
-          "tags": [
-            "ai",
-            "benchmark",
-            "large-language-models",
-            "design"
-          ]
-        },
-        {
-          "title": "The Design Trends I’d Bet On for 2027 (And the Three I’d Ignore)",
-          "url": "https://medium.com/design-bootcamp/the-design-trends-id-bet-on-for-2027-and-the-three-i-d-ignore-448355fb60ac",
-          "date": "2026-12-11",
-          "author": "Ayushi Sharma",
-          "tags": [
-            "artificial-intelligence",
-            "design",
-            "ux-design",
-            "product-design",
-            "ux"
-          ]
-        },
-        {
-          "title": "The UX Cost of Asking Users to Trust You Too Early",
-          "url": "https://medium.com/design-bootcamp/the-ux-cost-of-asking-users-to-trust-you-too-early-d9180c90ec4f",
-          "date": "2026-12-10",
-          "author": "Chay Palavalasa",
-          "tags": [
-            "project-design-services",
-            "design",
-            "startup",
-            "user-experience",
-            "ux-design"
           ]
         }
       ]
@@ -499,6 +497,13 @@
       "status": "ok",
       "items": [
         {
+          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+          "date": "2026-12-13",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
           "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
           "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
           "date": "2026-12-12",
@@ -559,13 +564,6 @@
           "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
           "date": "2026-12-01",
           "author": "Yue Zhao",
-          "tags": []
-        },
-        {
-          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-          "date": "2026-11-30",
-          "author": "Lenny Rachitsky",
           "tags": []
         }
       ]
