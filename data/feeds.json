@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:08:37Z",
+  "generated_at": "2026-12-16T15:59:26Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,57 @@
       "status": "ok",
       "items": [
         {
+          "title": "Your default setting is your real AI strategy",
+          "url": "https://medium.com/design-bootcamp/your-default-setting-is-your-real-ai-strategy-0ab8bc5e732a",
+          "date": "2026-12-16",
+          "author": "Vinay Acharya",
+          "tags": [
+            "technology",
+            "product-management",
+            "artificial-intelligence",
+            "software-development",
+            "leadership"
+          ]
+        },
+        {
+          "title": "What would Stephen feel? (A11Y workshop blog)",
+          "url": "https://medium.com/design-bootcamp/what-would-stephen-feel-a11y-workshop-blog-532207516570",
+          "date": "2026-12-16",
+          "author": "Jois Lee",
+          "tags": [
+            "user-research",
+            "accessibility",
+            "a11y",
+            "workshop-facilitation"
+          ]
+        },
+        {
+          "title": "Why the Best Software Feels Slightly Boring on Purpose",
+          "url": "https://medium.com/design-bootcamp/why-the-best-software-feels-slightly-boring-on-purpose-c20f59bc95bc",
+          "date": "2026-12-16",
+          "author": "Chay Palavalasa",
+          "tags": [
+            "startup",
+            "technology",
+            "ux-design",
+            "design",
+            "software"
+          ]
+        },
+        {
+          "title": "A Third of Anthropic’s App Changes Now Merge With No Human Review. First, It Rehearsed.",
+          "url": "https://medium.com/design-bootcamp/a-third-of-anthropics-app-changes-now-merge-with-no-human-review-first-it-rehearsed-33d3a22d005b",
+          "date": "2026-12-16",
+          "author": "Amajuoyi Udochukwu Deborah",
+          "tags": [
+            "product-management",
+            "ux-design",
+            "artificial-intelligence",
+            "product-design",
+            "software-development"
+          ]
+        },
+        {
           "title": "Better tools never gave designers less work",
           "url": "https://medium.com/design-bootcamp/better-tools-never-gave-designers-less-work-f9f2c96ccd0f",
           "date": "2026-12-15",
@@ -357,57 +408,6 @@
             "artificial-intelligence",
             "design",
             "ux-design"
-          ]
-        },
-        {
-          "title": "The Myth of the AI Builder",
-          "url": "https://medium.com/design-bootcamp/the-myth-of-the-ai-builder-a425c2da55bb",
-          "date": "2026-12-15",
-          "author": "fernandocomet",
-          "tags": [
-            "builders",
-            "design",
-            "product-manager",
-            "ai"
-          ]
-        },
-        {
-          "title": "Why Most “Community” Features Inside Apps Feel Completely Empty",
-          "url": "https://medium.com/design-bootcamp/why-most-community-features-inside-apps-feel-completely-empty-506ce33930e5",
-          "date": "2026-12-15",
-          "author": "Chay Palavalasa",
-          "tags": [
-            "ux",
-            "design",
-            "product-management",
-            "user-experience",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Adding Home to Lightroom Mobile",
-          "url": "https://medium.com/design-bootcamp/adding-home-to-lightroom-mobile-47f541b742ed",
-          "date": "2026-12-15",
-          "author": "Jessica Kende",
-          "tags": [
-            "product-design",
-            "ux",
-            "growth-hacking",
-            "user-experience",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Git Glossary in Designer terms",
-          "url": "https://medium.com/design-bootcamp/git-glossary-in-designer-terms-043246e02996",
-          "date": "2026-12-15",
-          "author": "Jessica Kende",
-          "tags": [
-            "ux-designer",
-            "product-design",
-            "ux-design",
-            "design-engineer",
-            "claude-code"
           ]
         }
       ]
