@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:47:41Z",
+  "generated_at": "2026-12-16T01:08:37Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,131 +284,130 @@
       "status": "ok",
       "items": [
         {
-          "title": "When Agents Become Users, Designers, and Co-workers",
-          "url": "https://medium.com/design-bootcamp/when-agents-become-users-designers-and-co-workers-17a5c5032395",
-          "date": "2026-12-14",
-          "author": "Ranjeet Tayi",
+          "title": "Better tools never gave designers less work",
+          "url": "https://medium.com/design-bootcamp/better-tools-never-gave-designers-less-work-f9f2c96ccd0f",
+          "date": "2026-12-15",
+          "author": "Todor Rusanov",
           "tags": [
-            "ai-agents-in-action",
-            "agentic-ux-design",
-            "uxagent",
-            "agenticpdlc",
-            "agents-design"
+            "openai-codex",
+            "ep",
+            "figma",
+            "product-design",
+            "claude-code"
           ]
         },
         {
-          "title": "It looked great. It was also wrong: how to review AI prototypes before they reach users",
-          "url": "https://medium.com/design-bootcamp/it-looked-great-it-was-also-wrong-how-to-review-ai-prototypes-before-they-reach-users-165b39047424",
-          "date": "2026-12-14",
-          "author": "Anna \"Manjuna\" Nikitina",
+          "title": "AI Sounds Sure Even When It’s Wrong. 5 Ways to Design Honest Uncertainty",
+          "url": "https://medium.com/design-bootcamp/ai-sounds-sure-even-when-its-wrong-5-ways-to-design-honest-uncertainty-06b00a92eaa1",
+          "date": "2026-12-15",
+          "author": "Yashita Sharma",
           "tags": [
-            "ux-design",
-            "design-leadership",
-            "prototyping",
+            "product-management",
+            "ai",
+            "ui",
             "product-design",
+            "ux"
+          ]
+        },
+        {
+          "title": "How to Use ChatGPT for Product Research and User Flows (Without Getting Generic AI Answers)",
+          "url": "https://medium.com/design-bootcamp/how-to-use-chatgpt-for-product-research-and-user-flows-without-getting-generic-ai-answers-248f02eace9b",
+          "date": "2026-12-15",
+          "author": "Precious Utobivbi",
+          "tags": [
+            "chatgpt",
+            "ai-product-research",
+            "chatgpt-for-ux-design",
+            "chatgpt-prompt",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "Designing for Two Audiences: Humans and AI Agents",
+          "url": "https://medium.com/design-bootcamp/designing-for-two-audiences-humans-and-ai-agents-6e48b92f185c",
+          "date": "2026-12-15",
+          "author": "Gin Ouyang",
+          "tags": [
+            "ai",
+            "design",
+            "ai-agent"
+          ]
+        },
+        {
+          "title": "Canva Paused Its Biggest AI Launch. That Was the Design Decision.",
+          "url": "https://medium.com/design-bootcamp/canva-paused-its-biggest-ai-launch-that-was-the-design-decision-f6c4fc9aa8d4",
+          "date": "2026-12-15",
+          "author": "Fanny",
+          "tags": [
+            "ai",
+            "ux",
+            "product-design",
+            "ai-agent",
+            "product-management"
+          ]
+        },
+        {
+          "title": "A Model Can Skip the Slop. It Can’t Have Your Taste.",
+          "url": "https://medium.com/design-bootcamp/a-model-can-skip-the-slop-it-cant-have-your-taste-baa7e1d3a3d4",
+          "date": "2026-12-15",
+          "author": "Fanny",
+          "tags": [
+            "product-design",
+            "design-thinking",
+            "artificial-intelligence",
+            "design",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "The Myth of the AI Builder",
+          "url": "https://medium.com/design-bootcamp/the-myth-of-the-ai-builder-a425c2da55bb",
+          "date": "2026-12-15",
+          "author": "fernandocomet",
+          "tags": [
+            "builders",
+            "design",
+            "product-manager",
             "ai"
           ]
         },
         {
-          "title": "It’s beginning to look a lot like UX research",
-          "url": "https://medium.com/design-bootcamp/its-beginning-to-look-a-lot-like-ux-research-6492f227a0ee",
-          "date": "2026-12-14",
-          "author": "Jennifer L. Bowie, Ph.D.",
-          "tags": [
-            "careers",
-            "user-experience",
-            "humor",
-            "ux-research",
-            "christmas"
-          ]
-        },
-        {
-          "title": "How to Make an AI-Generated UI Stop Looking AI-Generated: A 10-Point Checklist",
-          "url": "https://medium.com/design-bootcamp/how-to-make-an-ai-generated-ui-stop-looking-ai-generated-a-10-point-checklist-110308e14e26",
-          "date": "2026-12-14",
-          "author": "Ayushi Sharma",
-          "tags": [
-            "product-design",
-            "ai",
-            "ui-design",
-            "ux-design",
-            "ai-design"
-          ]
-        },
-        {
-          "title": "What does your company know about its own product?",
-          "url": "https://medium.com/design-bootcamp/what-does-your-company-know-about-its-own-product-e8871078bc57",
-          "date": "2026-12-14",
-          "author": "Derek Niedringhaus",
-          "tags": [
-            "product-management",
-            "artificial-intelligence",
-            "design-systems",
-            "software-development",
-            "product-design"
-          ]
-        },
-        {
-          "title": "What a Design Engineer Actually Does Now",
-          "url": "https://medium.com/design-bootcamp/what-a-design-engineer-actually-does-now-40c75faa66f1",
-          "date": "2026-12-14",
-          "author": "Fanny",
-          "tags": [
-            "ep",
-            "product-design",
-            "design-systems",
-            "career-advice",
-            "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "We Built an App for Learning Languages. Some People Thought It Was for Dating.",
-          "url": "https://medium.com/design-bootcamp/we-built-an-app-for-learning-languages-some-people-thought-it-was-for-dating-e388582c628c",
-          "date": "2026-12-14",
-          "author": "Grazia Tarantino",
+          "title": "Why Most “Community” Features Inside Apps Feel Completely Empty",
+          "url": "https://medium.com/design-bootcamp/why-most-community-features-inside-apps-feel-completely-empty-506ce33930e5",
+          "date": "2026-12-15",
+          "author": "Chay Palavalasa",
           "tags": [
             "ux",
-            "work",
-            "teamwork",
-            "ux-design",
-            "ux-writing"
+            "design",
+            "product-management",
+            "user-experience",
+            "ux-design"
           ]
         },
         {
-          "title": "AI Replaced the Designer Who Makes Screens. Not the One Who Writes the Rules.",
-          "url": "https://medium.com/design-bootcamp/ai-replaced-the-designer-who-makes-screens-not-the-one-who-writes-the-rules-9a80682b4f6b",
-          "date": "2026-12-14",
-          "author": "Rishi Sharma",
+          "title": "Adding Home to Lightroom Mobile",
+          "url": "https://medium.com/design-bootcamp/adding-home-to-lightroom-mobile-47f541b742ed",
+          "date": "2026-12-15",
+          "author": "Jessica Kende",
           "tags": [
-            "ai",
             "product-design",
-            "design",
-            "ux-design",
-            "ux"
+            "ux",
+            "growth-hacking",
+            "user-experience",
+            "ux-design"
           ]
         },
         {
-          "title": "Do all AI-generated apps look the same? I measured it",
-          "url": "https://medium.com/design-bootcamp/do-all-ai-generated-apps-look-the-same-i-measured-it-7eecf66c4c02",
-          "date": "2026-12-14",
-          "author": "Mathieu Poli",
+          "title": "Git Glossary in Designer terms",
+          "url": "https://medium.com/design-bootcamp/git-glossary-in-designer-terms-043246e02996",
+          "date": "2026-12-15",
+          "author": "Jessica Kende",
           "tags": [
-            "artificial-intelligence",
-            "llm",
-            "ep",
-            "design",
-            "ux"
-          ]
-        },
-        {
-          "title": "Handing users the key: designing natural-language control for recommendation feeds",
-          "url": "https://medium.com/design-bootcamp/handing-users-the-key-designing-natural-language-control-for-recommendation-feeds-20d792388bd2",
-          "date": "2026-12-14",
-          "author": "YiDuan",
-          "tags": [
-            "artificial-intelligence",
+            "ux-designer",
+            "product-design",
             "ux-design",
-            "recommendation-system"
+            "design-engineer",
+            "claude-code"
           ]
         }
       ]
@@ -498,6 +497,20 @@
       "status": "ok",
       "items": [
         {
+          "title": "I want your feedback",
+          "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+          "date": "2026-12-15",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
+          "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+          "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+          "date": "2026-12-15",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
           "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
           "date": "2026-12-14",
@@ -551,20 +564,6 @@
           "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
           "date": "2026-12-07",
           "author": "Claire Vo",
-          "tags": []
-        },
-        {
-          "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
-          "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
-          "date": "2026-12-06",
-          "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-          "date": "2026-12-05",
-          "author": "Kiyani",
           "tags": []
         }
       ]

@@ -88,9 +88,9 @@
       }
     },
     "2026-12": {
-      "instagram": 1250,
+      "instagram": 1500,
       "hashtags": 338,
-      "runs": 13,
+      "runs": 14,
       "days": {
         "2026-12-01": {
           "instagram": 0,
@@ -155,6 +155,11 @@
         "2026-12-14": {
           "instagram": 250,
           "hashtags": 170,
+          "runs": 1
+        },
+        "2026-12-16": {
+          "instagram": 250,
+          "hashtags": 0,
           "runs": 1
         }
       }
