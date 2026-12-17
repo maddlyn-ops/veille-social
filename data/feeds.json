@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:59:26Z",
+  "generated_at": "2026-12-17T11:38:20Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,130 +284,119 @@
       "status": "ok",
       "items": [
         {
-          "title": "Your default setting is your real AI strategy",
-          "url": "https://medium.com/design-bootcamp/your-default-setting-is-your-real-ai-strategy-0ab8bc5e732a",
-          "date": "2026-12-16",
+          "title": "A model upgrade is a product launch. Treat it like one",
+          "url": "https://medium.com/design-bootcamp/a-model-upgrade-is-a-product-launch-treat-it-like-one-3fc01e9e85f2",
+          "date": "2026-12-17",
           "author": "Vinay Acharya",
-          "tags": [
-            "technology",
-            "product-management",
-            "artificial-intelligence",
-            "software-development",
-            "leadership"
-          ]
+          "tags": []
         },
         {
-          "title": "What would Stephen feel? (A11Y workshop blog)",
-          "url": "https://medium.com/design-bootcamp/what-would-stephen-feel-a11y-workshop-blog-532207516570",
-          "date": "2026-12-16",
-          "author": "Jois Lee",
+          "title": "Why Do We Do the Dishes? The Fridge Is Crowded With Chore Apps, and Almost None of Them Ask",
+          "url": "https://medium.com/design-bootcamp/why-do-we-do-the-dishes-the-fridge-is-crowded-with-chore-apps-and-almost-none-of-them-ask-6a396d29e930",
+          "date": "2026-12-17",
+          "author": "Sam Liberty",
           "tags": [
-            "user-research",
-            "accessibility",
-            "a11y",
-            "workshop-facilitation"
-          ]
-        },
-        {
-          "title": "Why the Best Software Feels Slightly Boring on Purpose",
-          "url": "https://medium.com/design-bootcamp/why-the-best-software-feels-slightly-boring-on-purpose-c20f59bc95bc",
-          "date": "2026-12-16",
-          "author": "Chay Palavalasa",
-          "tags": [
-            "startup",
-            "technology",
-            "ux-design",
+            "psychology",
             "design",
-            "software"
+            "productivity",
+            "parenting",
+            "gamification"
           ]
         },
         {
-          "title": "A Third of Anthropic’s App Changes Now Merge With No Human Review. First, It Rehearsed.",
-          "url": "https://medium.com/design-bootcamp/a-third-of-anthropics-app-changes-now-merge-with-no-human-review-first-it-rehearsed-33d3a22d005b",
-          "date": "2026-12-16",
-          "author": "Amajuoyi Udochukwu Deborah",
+          "title": "Your AI has a personality disorder",
+          "url": "https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2",
+          "date": "2026-12-17",
+          "author": "Mehtab Badwal",
           "tags": [
-            "product-management",
-            "ux-design",
-            "artificial-intelligence",
             "product-design",
-            "software-development"
-          ]
-        },
-        {
-          "title": "Better tools never gave designers less work",
-          "url": "https://medium.com/design-bootcamp/better-tools-never-gave-designers-less-work-f9f2c96ccd0f",
-          "date": "2026-12-15",
-          "author": "Todor Rusanov",
-          "tags": [
-            "openai-codex",
-            "ep",
-            "figma",
-            "product-design",
-            "claude-code"
-          ]
-        },
-        {
-          "title": "AI Sounds Sure Even When It’s Wrong. 5 Ways to Design Honest Uncertainty",
-          "url": "https://medium.com/design-bootcamp/ai-sounds-sure-even-when-its-wrong-5-ways-to-design-honest-uncertainty-06b00a92eaa1",
-          "date": "2026-12-15",
-          "author": "Yashita Sharma",
-          "tags": [
-            "product-management",
-            "ai",
-            "ui",
-            "product-design",
-            "ux"
-          ]
-        },
-        {
-          "title": "How to Use ChatGPT for Product Research and User Flows (Without Getting Generic AI Answers)",
-          "url": "https://medium.com/design-bootcamp/how-to-use-chatgpt-for-product-research-and-user-flows-without-getting-generic-ai-answers-248f02eace9b",
-          "date": "2026-12-15",
-          "author": "Precious Utobivbi",
-          "tags": [
-            "chatgpt",
-            "ai-product-research",
-            "chatgpt-for-ux-design",
-            "chatgpt-prompt",
+            "ai-design",
             "ux-design"
           ]
         },
         {
-          "title": "Designing for Two Audiences: Humans and AI Agents",
-          "url": "https://medium.com/design-bootcamp/designing-for-two-audiences-humans-and-ai-agents-6e48b92f185c",
-          "date": "2026-12-15",
-          "author": "Gin Ouyang",
+          "title": "How to Build a Design Review Agent in Claude Code That Catches the AI Look",
+          "url": "https://medium.com/design-bootcamp/how-to-build-a-design-review-agent-in-claude-code-that-catches-the-ai-look-9a2a802109a3",
+          "date": "2026-12-17",
+          "author": "Ayushi Sharma",
           "tags": [
-            "ai",
-            "design",
-            "ai-agent"
+            "ai-agent",
+            "claude-code",
+            "ux-design",
+            "design-systems",
+            "product-design"
           ]
         },
         {
-          "title": "Canva Paused Its Biggest AI Launch. That Was the Design Decision.",
-          "url": "https://medium.com/design-bootcamp/canva-paused-its-biggest-ai-launch-that-was-the-design-decision-f6c4fc9aa8d4",
-          "date": "2026-12-15",
-          "author": "Fanny",
+          "title": "Curate Your Feed: A UX Concept for Instagram",
+          "url": "https://medium.com/design-bootcamp/curate-your-feed-a-ux-concept-for-instagram-8b3066cdbb88",
+          "date": "2026-12-17",
+          "author": "Vidhyasri Sathasivam",
           "tags": [
-            "ai",
-            "ux",
+            "instagram",
+            "user-experience",
+            "ux-design",
+            "ux-case-study",
+            "product-design"
+          ]
+        },
+        {
+          "title": "One Anthropic Agent Team Asked for Permission 61,435 Times in a Day.",
+          "url": "https://medium.com/design-bootcamp/one-anthropic-agent-team-asked-for-permission-61-435-times-in-a-day-c521f23e2054",
+          "date": "2026-12-17",
+          "author": "Amajuoyi Udochukwu Deborah",
+          "tags": [
+            "artificial-intelligence",
+            "ux-design",
             "product-design",
             "ai-agent",
             "product-management"
           ]
         },
         {
-          "title": "A Model Can Skip the Slop. It Can’t Have Your Taste.",
-          "url": "https://medium.com/design-bootcamp/a-model-can-skip-the-slop-it-cant-have-your-taste-baa7e1d3a3d4",
-          "date": "2026-12-15",
-          "author": "Fanny",
+          "title": "How to Build Disgustingly Good Taste in the AI Era",
+          "url": "https://medium.com/design-bootcamp/how-to-build-disgustingly-good-taste-in-the-ai-era-0f4410cce5cf",
+          "date": "2026-12-16",
+          "author": "Siddhartha Dwivedi",
           "tags": [
-            "product-design",
-            "design-thinking",
-            "artificial-intelligence",
             "design",
+            "product-design",
+            "ai",
+            "intern",
+            "designer"
+          ]
+        },
+        {
+          "title": "Designing the moment an interface says no",
+          "url": "https://medium.com/design-bootcamp/designing-the-moment-an-interface-says-no-48ee9a3ac24a",
+          "date": "2026-12-16",
+          "author": "Rudolph Goldenberg",
+          "tags": []
+        },
+        {
+          "title": "What is a Design Harness?",
+          "url": "https://medium.com/design-bootcamp/what-is-a-design-harness-e9d339a6f38f",
+          "date": "2026-12-16",
+          "author": "Aneetta Davis",
+          "tags": [
+            "ai-harness",
+            "harness-design",
+            "ai-design",
+            "agent-harness",
             "ux-design"
+          ]
+        },
+        {
+          "title": "Zero-open retention: people stop opening the app, not using it",
+          "url": "https://medium.com/design-bootcamp/zero-open-retention-people-stop-opening-the-app-not-using-it-b6cf0e563d50",
+          "date": "2026-12-16",
+          "author": "Dominique Siacci",
+          "tags": [
+            "product-management",
+            "ep",
+            "mobile-app-development",
+            "ai-agent",
+            "product-design"
           ]
         }
       ]
