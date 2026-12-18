@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:38:20Z",
+  "generated_at": "2026-12-18T11:15:31Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -146,6 +146,19 @@
       "status": "ok",
       "items": [
         {
+          "title": "I was in top 1% earners on Medium and then…",
+          "url": "https://michalmalewicz.medium.com/medium-has-stopped-rewarding-effort-265be3b75b4b",
+          "date": "2026-12-18",
+          "author": "Michal Malewicz",
+          "tags": [
+            "creativity",
+            "medium",
+            "ux",
+            "writing",
+            "design"
+          ]
+        },
+        {
           "title": "You left Figma for AI tools. Here’s why you should go back.",
           "url": "https://michalmalewicz.medium.com/you-left-figma-for-ai-tools-heres-why-you-should-go-back-65c73056ef42",
           "date": "2026-12-14",
@@ -261,19 +274,6 @@
             "finance",
             "coding"
           ]
-        },
-        {
-          "title": "Why they stopped believing AI is worth investing in.",
-          "url": "https://michalmalewicz.medium.com/october-29th-was-the-day-investors-stopped-believing-in-ai-1db81e8f7d2e",
-          "date": "2026-10-30",
-          "author": "Michal Malewicz",
-          "tags": [
-            "design",
-            "artificial-intelligence",
-            "stock-market",
-            "finance",
-            "ai"
-          ]
         }
       ]
     },
@@ -284,119 +284,119 @@
       "status": "ok",
       "items": [
         {
-          "title": "A model upgrade is a product launch. Treat it like one",
-          "url": "https://medium.com/design-bootcamp/a-model-upgrade-is-a-product-launch-treat-it-like-one-3fc01e9e85f2",
-          "date": "2026-12-17",
+          "title": "What Should an AI Agent Never Be Allowed to Change?",
+          "url": "https://medium.com/design-bootcamp/what-should-an-ai-agent-never-be-allowed-to-change-5ee24d775082",
+          "date": "2026-12-18",
+          "author": "Azadeh Mohammadi",
+          "tags": [
+            "guardrail",
+            "agents",
+            "security",
+            "ai"
+          ]
+        },
+        {
+          "title": "Ask me anything is not a product strategy",
+          "url": "https://medium.com/design-bootcamp/ask-me-anything-is-not-a-product-strategy-34e71a1187fc",
+          "date": "2026-12-18",
           "author": "Vinay Acharya",
           "tags": []
         },
         {
-          "title": "Why Do We Do the Dishes? The Fridge Is Crowded With Chore Apps, and Almost None of Them Ask",
-          "url": "https://medium.com/design-bootcamp/why-do-we-do-the-dishes-the-fridge-is-crowded-with-chore-apps-and-almost-none-of-them-ask-6a396d29e930",
-          "date": "2026-12-17",
-          "author": "Sam Liberty",
-          "tags": [
-            "psychology",
-            "design",
-            "productivity",
-            "parenting",
-            "gamification"
-          ]
-        },
-        {
-          "title": "Your AI has a personality disorder",
-          "url": "https://medium.com/design-bootcamp/your-ai-has-a-personality-disorder-ac22d04dfae2",
-          "date": "2026-12-17",
-          "author": "Mehtab Badwal",
-          "tags": [
-            "product-design",
-            "ai-design",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "How to Build a Design Review Agent in Claude Code That Catches the AI Look",
-          "url": "https://medium.com/design-bootcamp/how-to-build-a-design-review-agent-in-claude-code-that-catches-the-ai-look-9a2a802109a3",
-          "date": "2026-12-17",
-          "author": "Ayushi Sharma",
-          "tags": [
-            "ai-agent",
-            "claude-code",
-            "ux-design",
-            "design-systems",
-            "product-design"
-          ]
-        },
-        {
-          "title": "Curate Your Feed: A UX Concept for Instagram",
-          "url": "https://medium.com/design-bootcamp/curate-your-feed-a-ux-concept-for-instagram-8b3066cdbb88",
-          "date": "2026-12-17",
-          "author": "Vidhyasri Sathasivam",
-          "tags": [
-            "instagram",
-            "user-experience",
-            "ux-design",
-            "ux-case-study",
-            "product-design"
-          ]
-        },
-        {
-          "title": "One Anthropic Agent Team Asked for Permission 61,435 Times in a Day.",
-          "url": "https://medium.com/design-bootcamp/one-anthropic-agent-team-asked-for-permission-61-435-times-in-a-day-c521f23e2054",
-          "date": "2026-12-17",
+          "title": "Adobe Added a Switch to Turn Generative AI Off in Photoshop and Lightroom. It Starts On.",
+          "url": "https://medium.com/design-bootcamp/adobe-added-a-switch-to-turn-generative-ai-off-in-photoshop-and-lightroom-it-starts-on-8ee9d05d8f5d",
+          "date": "2026-12-18",
           "author": "Amajuoyi Udochukwu Deborah",
           "tags": [
-            "artificial-intelligence",
             "ux-design",
-            "product-design",
-            "ai-agent",
-            "product-management"
+            "artificial-intelligence",
+            "adobe",
+            "product-management",
+            "product-design"
           ]
         },
         {
-          "title": "How to Build Disgustingly Good Taste in the AI Era",
-          "url": "https://medium.com/design-bootcamp/how-to-build-disgustingly-good-taste-in-the-ai-era-0f4410cce5cf",
-          "date": "2026-12-16",
-          "author": "Siddhartha Dwivedi",
+          "title": "Want to test your marriage? Create a startup with your hubs",
+          "url": "https://medium.com/design-bootcamp/want-to-test-your-marriage-create-a-startup-with-your-hubs-e55869903d0d",
+          "date": "2026-12-17",
+          "author": "Irina Motorina",
           "tags": [
-            "design",
-            "product-design",
-            "ai",
-            "intern",
-            "designer"
+            "product-development",
+            "marriage",
+            "startup",
+            "tarot",
+            "entrepreneurship"
           ]
         },
         {
-          "title": "Designing the moment an interface says no",
-          "url": "https://medium.com/design-bootcamp/designing-the-moment-an-interface-says-no-48ee9a3ac24a",
-          "date": "2026-12-16",
-          "author": "Rudolph Goldenberg",
+          "title": "Mistaking intent for commitment",
+          "url": "https://medium.com/design-bootcamp/mistaking-intent-for-commitment-aa52e5ca12f7",
+          "date": "2026-12-17",
+          "author": "Dikshit Kashyap Das",
+          "tags": [
+            "user-testing",
+            "product-design",
+            "design",
+            "ux-research",
+            "ux"
+          ]
+        },
+        {
+          "title": "The risk of being seen",
+          "url": "https://medium.com/design-bootcamp/the-risk-of-being-seen-892882e4c37f",
+          "date": "2026-12-17",
+          "author": "Gemma Rubio Rodrigo",
+          "tags": [
+            "leadership",
+            "business",
+            "communication",
+            "strategy"
+          ]
+        },
+        {
+          "title": "A complete study on Evolution of Internet/Web Communication",
+          "url": "https://medium.com/design-bootcamp/a-complete-study-on-evolution-of-internet-web-communication-c420fb17109e",
+          "date": "2026-12-17",
+          "author": "William Maina",
+          "tags": [
+            "api",
+            "internet",
+            "web-communications",
+            "software-development",
+            "web-development"
+          ]
+        },
+        {
+          "title": "Relationships are Part of the Job",
+          "url": "https://medium.com/design-bootcamp/relationships-are-part-of-the-job-6159c1cdde25",
+          "date": "2026-12-17",
+          "author": "Thomas Wright",
           "tags": []
         },
         {
-          "title": "What is a Design Harness?",
-          "url": "https://medium.com/design-bootcamp/what-is-a-design-harness-e9d339a6f38f",
-          "date": "2026-12-16",
-          "author": "Aneetta Davis",
+          "title": "What If a Form Didn’t Look Like a Form Anymore?",
+          "url": "https://medium.com/design-bootcamp/what-if-a-form-didnt-look-like-a-form-anymore-64a0f7cb1f9e",
+          "date": "2026-12-17",
+          "author": "Faysal Khan (iamfaysal™)",
           "tags": [
-            "ai-harness",
-            "harness-design",
-            "ai-design",
-            "agent-harness",
-            "ux-design"
+            "user-experience",
+            "ux-psychology",
+            "ux-design",
+            "human-centered-design",
+            "user-interface"
           ]
         },
         {
-          "title": "Zero-open retention: people stop opening the app, not using it",
-          "url": "https://medium.com/design-bootcamp/zero-open-retention-people-stop-opening-the-app-not-using-it-b6cf0e563d50",
-          "date": "2026-12-16",
-          "author": "Dominique Siacci",
+          "title": "Agentic UX in 2027: when agents become users, the mandate becomes the interface",
+          "url": "https://medium.com/design-bootcamp/agentic-ux-in-2027-when-agents-become-users-the-mandate-becomes-the-interface-419bebd76fa3",
+          "date": "2026-12-17",
+          "author": "Vlad Milyavsky",
           "tags": [
-            "product-management",
-            "ep",
-            "mobile-app-development",
             "ai-agent",
-            "product-design"
+            "ep",
+            "design",
+            "ux",
+            "ai"
           ]
         }
       ]
