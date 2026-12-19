@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:15:31Z",
+  "generated_at": "2026-12-19T10:42:19Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,119 +284,132 @@
       "status": "ok",
       "items": [
         {
-          "title": "What Should an AI Agent Never Be Allowed to Change?",
-          "url": "https://medium.com/design-bootcamp/what-should-an-ai-agent-never-be-allowed-to-change-5ee24d775082",
+          "title": "Designing within someone else’s design system",
+          "url": "https://medium.com/design-bootcamp/designing-within-someone-elses-design-system-00f631d13a8e",
           "date": "2026-12-18",
-          "author": "Azadeh Mohammadi",
+          "author": "Mila Cann",
           "tags": [
-            "guardrail",
-            "agents",
-            "security",
-            "ai"
-          ]
-        },
-        {
-          "title": "Ask me anything is not a product strategy",
-          "url": "https://medium.com/design-bootcamp/ask-me-anything-is-not-a-product-strategy-34e71a1187fc",
-          "date": "2026-12-18",
-          "author": "Vinay Acharya",
-          "tags": []
-        },
-        {
-          "title": "Adobe Added a Switch to Turn Generative AI Off in Photoshop and Lightroom. It Starts On.",
-          "url": "https://medium.com/design-bootcamp/adobe-added-a-switch-to-turn-generative-ai-off-in-photoshop-and-lightroom-it-starts-on-8ee9d05d8f5d",
-          "date": "2026-12-18",
-          "author": "Amajuoyi Udochukwu Deborah",
-          "tags": [
-            "ux-design",
-            "artificial-intelligence",
-            "adobe",
-            "product-management",
-            "product-design"
-          ]
-        },
-        {
-          "title": "Want to test your marriage? Create a startup with your hubs",
-          "url": "https://medium.com/design-bootcamp/want-to-test-your-marriage-create-a-startup-with-your-hubs-e55869903d0d",
-          "date": "2026-12-17",
-          "author": "Irina Motorina",
-          "tags": [
-            "product-development",
-            "marriage",
-            "startup",
-            "tarot",
-            "entrepreneurship"
-          ]
-        },
-        {
-          "title": "Mistaking intent for commitment",
-          "url": "https://medium.com/design-bootcamp/mistaking-intent-for-commitment-aa52e5ca12f7",
-          "date": "2026-12-17",
-          "author": "Dikshit Kashyap Das",
-          "tags": [
-            "user-testing",
-            "product-design",
             "design",
-            "ux-research",
+            "product-design",
+            "design-systems",
+            "user-experience",
             "ux"
           ]
         },
         {
-          "title": "The risk of being seen",
-          "url": "https://medium.com/design-bootcamp/the-risk-of-being-seen-892882e4c37f",
-          "date": "2026-12-17",
-          "author": "Gemma Rubio Rodrigo",
+          "title": "Figma Make vs Lovable: I Tested Both Free Plans With Real Prompts, Here’s What Actually Costs You",
+          "url": "https://medium.com/design-bootcamp/figma-make-vs-lovable-i-tested-both-free-plans-with-real-prompts-heres-what-actually-costs-you-8f2e0780360f",
+          "date": "2026-12-18",
+          "author": "Muhammad Usama Qaisar",
           "tags": [
-            "leadership",
-            "business",
-            "communication",
-            "strategy"
+            "artificial-intelligence",
+            "lovable",
+            "no-code",
+            "figma-make",
+            "ui-design"
           ]
         },
         {
-          "title": "A complete study on Evolution of Internet/Web Communication",
-          "url": "https://medium.com/design-bootcamp/a-complete-study-on-evolution-of-internet-web-communication-c420fb17109e",
-          "date": "2026-12-17",
-          "author": "William Maina",
+          "title": "Is This a WhatsApp Bug or a Brilliant Product Decision?",
+          "url": "https://medium.com/design-bootcamp/is-this-a-whatsapp-bug-or-a-brilliant-product-decision-d782ab99bd8d",
+          "date": "2026-12-18",
+          "author": "thepressman",
           "tags": [
-            "api",
-            "internet",
-            "web-communications",
-            "software-development",
-            "web-development"
-          ]
-        },
-        {
-          "title": "Relationships are Part of the Job",
-          "url": "https://medium.com/design-bootcamp/relationships-are-part-of-the-job-6159c1cdde25",
-          "date": "2026-12-17",
-          "author": "Thomas Wright",
-          "tags": []
-        },
-        {
-          "title": "What If a Form Didn’t Look Like a Form Anymore?",
-          "url": "https://medium.com/design-bootcamp/what-if-a-form-didnt-look-like-a-form-anymore-64a0f7cb1f9e",
-          "date": "2026-12-17",
-          "author": "Faysal Khan (iamfaysal™)",
-          "tags": [
+            "mobile",
+            "product-design",
             "user-experience",
-            "ux-psychology",
-            "ux-design",
-            "human-centered-design",
-            "user-interface"
+            "ux-design"
           ]
         },
         {
-          "title": "Agentic UX in 2027: when agents become users, the mandate becomes the interface",
-          "url": "https://medium.com/design-bootcamp/agentic-ux-in-2027-when-agents-become-users-the-mandate-becomes-the-interface-419bebd76fa3",
-          "date": "2026-12-17",
-          "author": "Vlad Milyavsky",
+          "title": "People don’t read important content on phones. I redesigned ours anyway.",
+          "url": "https://medium.com/design-bootcamp/people-dont-read-important-content-on-phones-i-redesigned-ours-anyway-9361fc7c8b59",
+          "date": "2026-12-18",
+          "author": "Nidhi Pandya",
+          "tags": [
+            "mobile-development",
+            "product-management",
+            "ux",
+            "leadership",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Thirty-six Medium pieces in twelve months: what writing in public taught me about my product",
+          "url": "https://medium.com/design-bootcamp/thirty-six-medium-pieces-in-twelve-months-what-writing-in-public-taught-me-about-my-product-8ee3c2684e1f",
+          "date": "2026-12-18",
+          "author": "Nidhi Pandya",
+          "tags": [
+            "software-engineering",
+            "startup",
+            "writing",
+            "founders",
+            "careers"
+          ]
+        },
+        {
+          "title": "I Stopped Opening New Chat Tabs Every Morning. Google’s New Gemini Agent Lives in One Place.",
+          "url": "https://medium.com/design-bootcamp/i-stopped-opening-new-chat-tabs-every-morning-googles-new-gemini-agent-lives-in-one-place-9bed0c8a9f5d",
+          "date": "2026-12-18",
+          "author": "Muhammad Usama Qaisar",
           "tags": [
             "ai-agent",
-            "ep",
-            "design",
+            "google",
+            "ai",
+            "artificial-intelligence",
+            "gemini"
+          ]
+        },
+        {
+          "title": "Have yourself a methodologically sound Christmas",
+          "url": "https://medium.com/design-bootcamp/have-yourself-a-methodologically-sound-christmas-f8b6c7b47de5",
+          "date": "2026-12-18",
+          "author": "Jennifer L. Bowie, Ph.D.",
+          "tags": [
+            "humor",
+            "ux-research",
             "ux",
-            "ai"
+            "ux-research-method",
+            "christmas"
+          ]
+        },
+        {
+          "title": "AI: Do we have agency?",
+          "url": "https://medium.com/design-bootcamp/ai-do-we-have-agency-ff507715d8f6",
+          "date": "2026-12-18",
+          "author": "Aliza Rosenfelder",
+          "tags": [
+            "ai",
+            "philosophy",
+            "philosophy-of-science",
+            "psychology",
+            "human-behavior"
+          ]
+        },
+        {
+          "title": "What actually broke my design system, and the 12 checks that catch it",
+          "url": "https://medium.com/design-bootcamp/what-actually-broke-my-design-system-and-the-12-checks-that-catch-it-e986dfc14997",
+          "date": "2026-12-18",
+          "author": "Shubham Chauhan",
+          "tags": [
+            "ai",
+            "design",
+            "ux-design",
+            "design-systems",
+            "product-design"
+          ]
+        },
+        {
+          "title": "What I actually do when I sit with a leader",
+          "url": "https://medium.com/design-bootcamp/what-i-actually-do-when-i-sit-with-a-leader-92bb4f1e96a7",
+          "date": "2026-12-18",
+          "author": "Gemma Rubio Rodrigo",
+          "tags": [
+            "human-behavior",
+            "business-strategy",
+            "business",
+            "communication",
+            "communications-strategy"
           ]
         }
       ]
