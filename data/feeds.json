@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:42:19Z",
+  "generated_at": "2026-12-20T10:48:22Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,83 @@
       "status": "ok",
       "items": [
         {
+          "title": "Your users are correcting your AI for free. You are throwing it away",
+          "url": "https://medium.com/design-bootcamp/your-users-are-correcting-your-ai-for-free-you-are-throwing-it-away-b6476557cc12",
+          "date": "2026-12-20",
+          "author": "Vinay Acharya",
+          "tags": [
+            "leadership",
+            "product-management",
+            "technology",
+            "software-development",
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "title": "The Big Data Ranking Framework",
+          "url": "https://medium.com/design-bootcamp/the-big-data-ranking-framework-8b53a579d5b2",
+          "date": "2026-12-19",
+          "author": "Anshul Prajapati",
+          "tags": [
+            "data-sanitization",
+            "big-data",
+            "user-experience",
+            "sorting-algorithms",
+            "product-development"
+          ]
+        },
+        {
+          "title": "When Everyone Can Build, Taste Is the Whole Game",
+          "url": "https://medium.com/design-bootcamp/when-everyone-can-build-taste-is-the-whole-game-475a270bf9ab",
+          "date": "2026-12-19",
+          "author": "Prelisa Dahal",
+          "tags": [
+            "design",
+            "aixdesign",
+            "taste",
+            "ai-designer"
+          ]
+        },
+        {
+          "title": "ChatGPT Skydive Can Do Anything You Say. Will You Know What to Say?",
+          "url": "https://medium.com/design-bootcamp/chatgpt-skydive-can-do-anything-you-say-will-you-know-what-to-say-4eff1433b9d6",
+          "date": "2026-12-19",
+          "author": "Aliasgar Shaikh",
+          "tags": [
+            "chatgpt",
+            "productivity",
+            "future",
+            "ai",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Your AI feature is priced like software. It costs like a service",
+          "url": "https://medium.com/design-bootcamp/your-ai-feature-is-priced-like-software-it-costs-like-a-service-b0d3579a359a",
+          "date": "2026-12-19",
+          "author": "Vinay Acharya",
+          "tags": [
+            "technology",
+            "software-development",
+            "artificial-intelligence",
+            "product-management",
+            "leadership"
+          ]
+        },
+        {
+          "title": "Is the internet the enemy of progress?",
+          "url": "https://medium.com/design-bootcamp/is-the-internet-the-enemy-of-progress-c5beddad56a2",
+          "date": "2026-12-19",
+          "author": "Kartscrut",
+          "tags": [
+            "artificial-intelligence",
+            "technology",
+            "psychology",
+            "ux",
+            "design"
+          ]
+        },
+        {
           "title": "Designing within someone else’s design system",
           "url": "https://medium.com/design-bootcamp/designing-within-someone-elses-design-system-00f631d13a8e",
           "date": "2026-12-18",
@@ -332,84 +409,6 @@
             "ux",
             "leadership",
             "product-design"
-          ]
-        },
-        {
-          "title": "Thirty-six Medium pieces in twelve months: what writing in public taught me about my product",
-          "url": "https://medium.com/design-bootcamp/thirty-six-medium-pieces-in-twelve-months-what-writing-in-public-taught-me-about-my-product-8ee3c2684e1f",
-          "date": "2026-12-18",
-          "author": "Nidhi Pandya",
-          "tags": [
-            "software-engineering",
-            "startup",
-            "writing",
-            "founders",
-            "careers"
-          ]
-        },
-        {
-          "title": "I Stopped Opening New Chat Tabs Every Morning. Google’s New Gemini Agent Lives in One Place.",
-          "url": "https://medium.com/design-bootcamp/i-stopped-opening-new-chat-tabs-every-morning-googles-new-gemini-agent-lives-in-one-place-9bed0c8a9f5d",
-          "date": "2026-12-18",
-          "author": "Muhammad Usama Qaisar",
-          "tags": [
-            "ai-agent",
-            "google",
-            "ai",
-            "artificial-intelligence",
-            "gemini"
-          ]
-        },
-        {
-          "title": "Have yourself a methodologically sound Christmas",
-          "url": "https://medium.com/design-bootcamp/have-yourself-a-methodologically-sound-christmas-f8b6c7b47de5",
-          "date": "2026-12-18",
-          "author": "Jennifer L. Bowie, Ph.D.",
-          "tags": [
-            "humor",
-            "ux-research",
-            "ux",
-            "ux-research-method",
-            "christmas"
-          ]
-        },
-        {
-          "title": "AI: Do we have agency?",
-          "url": "https://medium.com/design-bootcamp/ai-do-we-have-agency-ff507715d8f6",
-          "date": "2026-12-18",
-          "author": "Aliza Rosenfelder",
-          "tags": [
-            "ai",
-            "philosophy",
-            "philosophy-of-science",
-            "psychology",
-            "human-behavior"
-          ]
-        },
-        {
-          "title": "What actually broke my design system, and the 12 checks that catch it",
-          "url": "https://medium.com/design-bootcamp/what-actually-broke-my-design-system-and-the-12-checks-that-catch-it-e986dfc14997",
-          "date": "2026-12-18",
-          "author": "Shubham Chauhan",
-          "tags": [
-            "ai",
-            "design",
-            "ux-design",
-            "design-systems",
-            "product-design"
-          ]
-        },
-        {
-          "title": "What I actually do when I sit with a leader",
-          "url": "https://medium.com/design-bootcamp/what-i-actually-do-when-i-sit-with-a-leader-92bb4f1e96a7",
-          "date": "2026-12-18",
-          "author": "Gemma Rubio Rodrigo",
-          "tags": [
-            "human-behavior",
-            "business-strategy",
-            "business",
-            "communication",
-            "communications-strategy"
           ]
         }
       ]
@@ -499,6 +498,13 @@
       "status": "ok",
       "items": [
         {
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "date": "2026-12-19",
+          "author": "Kiyani",
+          "tags": []
+        },
+        {
           "title": "I want your feedback",
           "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
           "date": "2026-12-15",
@@ -559,13 +565,6 @@
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
           "date": "2026-12-07",
           "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
-          "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
-          "date": "2026-12-07",
-          "author": "Claire Vo",
           "tags": []
         }
       ]
