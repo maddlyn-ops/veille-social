@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:24:06Z",
+  "generated_at": "2026-12-22T12:38:59Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,133 +284,123 @@
       "status": "ok",
       "items": [
         {
-          "title": "Can AI and Sustainable UX coexist?",
-          "url": "https://medium.com/design-bootcamp/can-ai-and-sustainable-ux-coexist-68b026d9782f",
-          "date": "2026-12-21",
-          "author": "Damien Lutz",
+          "title": "The Luxury Website Is No Longer the Front Door: UX/UI Design Trends for 2027",
+          "url": "https://medium.com/design-bootcamp/the-luxury-website-is-no-longer-the-front-door-ux-ui-design-trends-for-2027-088b7851ebba",
+          "date": "2026-12-22",
+          "author": "Said Yigit Camlica",
           "tags": [
-            "ai-in-ux-design",
-            "ai",
-            "intentional-ai",
-            "sustainable-ux",
-            "ux"
-          ]
-        },
-        {
-          "title": "2026: what AI did to apps",
-          "url": "https://medium.com/design-bootcamp/2026-what-ai-did-to-apps-d828c277ce1e",
-          "date": "2026-12-21",
-          "author": "Mathieu Poli",
-          "tags": [
-            "ep",
-            "ux",
-            "artificial-intelligence",
-            "design",
-            "apps"
-          ]
-        },
-        {
-          "title": "Claude Code for Designers: A Practical Guide to Prototyping Without the Generic AI Look",
-          "url": "https://medium.com/design-bootcamp/claude-code-for-designers-a-practical-guide-to-prototyping-without-the-generic-ai-look-aef9b8fcf7a9",
-          "date": "2026-12-21",
-          "author": "Diganta Debnath",
-          "tags": [
-            "claude-code",
+            "ui-design",
+            "luxury",
             "ux-design",
-            "prototyping",
-            "product-design",
-            "ai-design"
+            "artificial-intelligence",
+            "design-trends"
           ]
         },
         {
-          "title": "The audience writes the strategy",
-          "url": "https://medium.com/design-bootcamp/the-audience-writes-the-strategy-7e7114bbe980",
-          "date": "2026-12-21",
-          "author": "Gemma Rubio Rodrigo",
+          "title": "Building AI-native? Ask what you own besides the model",
+          "url": "https://medium.com/design-bootcamp/building-ai-native-ask-what-you-own-besides-the-model-b2eb8ebb03fc",
+          "date": "2026-12-22",
+          "author": "Hoang Nguyen",
           "tags": [
-            "leadership",
-            "communications-strategy",
-            "business",
             "business-strategy",
-            "communication"
-          ]
-        },
-        {
-          "title": "Human in the loop, GTA VI, Your idea sucks",
-          "url": "https://medium.com/design-bootcamp/human-in-the-loop-gta-vi-your-idea-sucks-1737598a2e7e",
-          "date": "2026-12-21",
-          "author": "UX Collective Editors",
-          "tags": [
+            "ai",
             "product-management",
-            "figma",
-            "ux-design",
-            "prototyping",
-            "vibe-coding"
-          ]
-        },
-        {
-          "title": "From a handwritten list to a home-swap app",
-          "url": "https://medium.com/design-bootcamp/from-a-handwritten-list-to-a-home-swap-app-8402c1c55a14",
-          "date": "2026-12-21",
-          "author": "Hovav Nuriel",
-          "tags": [
-            "artificial-intelligence",
-            "ux-design",
-            "ep",
-            "claude-code",
+            "product-strategy",
             "product-design"
           ]
         },
         {
-          "title": "Your AI is not slow. It is silent while it thinks",
-          "url": "https://medium.com/design-bootcamp/your-ai-is-not-slow-it-is-silent-while-it-thinks-450d64e0763c",
-          "date": "2026-12-21",
-          "author": "Vinay Acharya",
+          "title": "Friday-Tired by Monday: How AI Agents Quietly Erode Design Judgment",
+          "url": "https://medium.com/design-bootcamp/friday-tired-by-monday-how-ai-agents-quietly-erode-design-judgment-039477ad85f7",
+          "date": "2026-12-22",
+          "author": "Kosala Liyanage",
           "tags": [
-            "software-development",
-            "product-management",
-            "artificial-intelligence",
-            "leadership",
-            "technology"
+            "ux",
+            "ui-design",
+            "ai",
+            "design"
           ]
         },
         {
-          "title": "Bridging the Gap: Why Design Needs Apprenticeships",
-          "url": "https://medium.com/design-bootcamp/bridging-the-gap-why-design-needs-apprenticeships-39fcc2a0a1a0",
-          "date": "2026-12-21",
-          "author": "Won J. You",
+          "title": "If AI Does the Junior Work, How Do Juniors Become Seniors?",
+          "url": "https://medium.com/design-bootcamp/if-ai-does-the-junior-work-how-do-juniors-become-seniors-29ede2171d2e",
+          "date": "2026-12-22",
+          "author": "Ayushi Sharma",
           "tags": [
+            "junior-designer",
+            "product-design",
+            "ux-design",
             "design-career",
-            "apprenticeship",
-            "apprenticeship-program",
-            "design-apprenticeship",
-            "ux-design-career"
-          ]
-        },
-        {
-          "title": "The App Store is dead, long live the Agent Store",
-          "url": "https://medium.com/design-bootcamp/the-app-store-is-dead-long-live-the-agent-store-05648d09a19d",
-          "date": "2026-12-21",
-          "author": "Raghav Sarin",
-          "tags": [
-            "artificial-intelligence",
-            "ai-agent",
-            "android",
-            "apple",
             "ai"
           ]
         },
         {
-          "title": "Designing for Connected Experiences",
-          "url": "https://medium.com/design-bootcamp/designing-for-connected-experiences-d2b258c3de05",
+          "title": "I built a 400-question practice app. Then I had to study with it.",
+          "url": "https://medium.com/design-bootcamp/i-built-a-400-question-practice-app-then-i-had-to-study-with-it-72a221a4ce30",
+          "date": "2026-12-22",
+          "author": "Rajesh Kumar",
+          "tags": []
+        },
+        {
+          "title": "Beyond the Asphalt: Designing the Rooted Ecosystem Before Automating Nature",
+          "url": "https://medium.com/design-bootcamp/beyond-the-asphalt-designing-the-rooted-ecosystem-before-automating-nature-1459fe5894f7",
           "date": "2026-12-21",
-          "author": "Won J. You",
+          "author": "Emilio Lizcano Ureta",
           "tags": [
-            "product-design",
-            "iot",
+            "regenerative-design",
+            "design",
+            "technology",
+            "biomimicry",
+            "speculative-design"
+          ]
+        },
+        {
+          "title": "Why Good Interfaces Feel Like a Quiet Room Instead of a Crowded Mall",
+          "url": "https://medium.com/design-bootcamp/why-good-interfaces-feel-like-a-quiet-room-instead-of-a-crowded-mall-a488b5ff5016",
+          "date": "2026-12-21",
+          "author": "Chay Palavalasa",
+          "tags": [
+            "technology",
             "ux-design",
-            "connected-devices",
-            "internet-of-things"
+            "user-experience",
+            "design",
+            "ux"
+          ]
+        },
+        {
+          "title": "What Is DesignOps — and Why Does It Matter?",
+          "url": "https://medium.com/design-bootcamp/what-is-designops-and-why-does-it-matter-8c74fd1b9e85",
+          "date": "2026-12-21",
+          "author": "Kübra",
+          "tags": [
+            "ux",
+            "designops",
+            "design-systems",
+            "product-design"
+          ]
+        },
+        {
+          "title": "AI Isn’t Replacing Designers. It’s Becoming the Guardian of the Design System",
+          "url": "https://medium.com/design-bootcamp/ai-isnt-replacing-designers-it-s-becoming-the-guardian-of-the-design-system-e3a7ca24752d",
+          "date": "2026-12-21",
+          "author": "Kübra",
+          "tags": [
+            "design-systems",
+            "designops",
+            "artificial-intelligence",
+            "design",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Design Debt Builds Up Quietly: DesignOps Lessons from a Fintech Product",
+          "url": "https://medium.com/design-bootcamp/design-debt-builds-up-quietly-designops-lessons-from-a-fintech-product-a53df6b99d01",
+          "date": "2026-12-21",
+          "author": "Kübra",
+          "tags": [
+            "design",
+            "ux",
+            "artificial-intelligence"
           ]
         }
       ]
@@ -500,6 +490,20 @@
       "status": "ok",
       "items": [
         {
+          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+          "date": "2026-12-21",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
+          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+          "date": "2026-12-21",
+          "author": "Claire Vo",
+          "tags": []
+        },
+        {
           "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
           "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
           "date": "2026-12-19",
@@ -553,20 +557,6 @@
           "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
           "date": "2026-12-09",
           "author": "Claire Vo",
-          "tags": []
-        },
-        {
-          "title": "The management training you never got",
-          "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
-          "date": "2026-12-08",
-          "author": "Johnathan Nightingale",
-          "tags": []
-        },
-        {
-          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
-          "date": "2026-12-07",
-          "author": "Lenny Rachitsky",
           "tags": []
         }
       ]
