@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:38:59Z",
+  "generated_at": "2026-12-23T12:13:49Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,123 +284,120 @@
       "status": "ok",
       "items": [
         {
-          "title": "The Luxury Website Is No Longer the Front Door: UX/UI Design Trends for 2027",
-          "url": "https://medium.com/design-bootcamp/the-luxury-website-is-no-longer-the-front-door-ux-ui-design-trends-for-2027-088b7851ebba",
-          "date": "2026-12-22",
-          "author": "Said Yigit Camlica",
+          "title": "Understanding Token efficiency: I ran out of Claude tokens - so I rebuilt how my agents work",
+          "url": "https://medium.com/design-bootcamp/understanding-token-efficiency-i-ran-out-of-claude-tokens-so-i-rebuilt-how-my-agents-work-2b0e561eb73b",
+          "date": "2026-12-23",
+          "author": "Abhirupa Mitra",
           "tags": [
-            "ui-design",
-            "luxury",
-            "ux-design",
             "artificial-intelligence",
-            "design-trends"
-          ]
-        },
-        {
-          "title": "Building AI-native? Ask what you own besides the model",
-          "url": "https://medium.com/design-bootcamp/building-ai-native-ask-what-you-own-besides-the-model-b2eb8ebb03fc",
-          "date": "2026-12-22",
-          "author": "Hoang Nguyen",
-          "tags": [
-            "business-strategy",
-            "ai",
-            "product-management",
-            "product-strategy",
-            "product-design"
-          ]
-        },
-        {
-          "title": "Friday-Tired by Monday: How AI Agents Quietly Erode Design Judgment",
-          "url": "https://medium.com/design-bootcamp/friday-tired-by-monday-how-ai-agents-quietly-erode-design-judgment-039477ad85f7",
-          "date": "2026-12-22",
-          "author": "Kosala Liyanage",
-          "tags": [
-            "ux",
-            "ui-design",
-            "ai",
-            "design"
-          ]
-        },
-        {
-          "title": "If AI Does the Junior Work, How Do Juniors Become Seniors?",
-          "url": "https://medium.com/design-bootcamp/if-ai-does-the-junior-work-how-do-juniors-become-seniors-29ede2171d2e",
-          "date": "2026-12-22",
-          "author": "Ayushi Sharma",
-          "tags": [
-            "junior-designer",
-            "product-design",
-            "ux-design",
-            "design-career",
+            "data-science",
+            "programming",
+            "ai-agent",
             "ai"
           ]
         },
         {
-          "title": "I built a 400-question practice app. Then I had to study with it.",
-          "url": "https://medium.com/design-bootcamp/i-built-a-400-question-practice-app-then-i-had-to-study-with-it-72a221a4ce30",
-          "date": "2026-12-22",
-          "author": "Rajesh Kumar",
+          "title": "The right to make a bad one first",
+          "url": "https://medium.com/design-bootcamp/the-right-to-make-a-bad-one-first-c81031b33dd7",
+          "date": "2026-12-23",
+          "author": "Gaya Kim",
+          "tags": [
+            "curriculum",
+            "ai",
+            "ui",
+            "education",
+            "technology"
+          ]
+        },
+        {
+          "title": "Stupid side project #5, used by 3 people",
+          "url": "https://medium.com/design-bootcamp/stupid-side-project-5-used-by-3-people-c755aaec2ea2",
+          "date": "2026-12-23",
+          "author": "Rob Lafratta",
+          "tags": [
+            "ux",
+            "product-design",
+            "design-thinking",
+            "travel"
+          ]
+        },
+        {
+          "title": "Is AI making people do crazy bad things?",
+          "url": "https://medium.com/design-bootcamp/is-ai-making-people-do-crazy-bad-things-7045b422e014",
+          "date": "2026-12-23",
+          "author": "Joanna Petridi",
+          "tags": [
+            "ethics",
+            "law",
+            "society",
+            "artificial-intelligence",
+            "crime"
+          ]
+        },
+        {
+          "title": "Your AI demo is lying to you",
+          "url": "https://medium.com/design-bootcamp/your-ai-demo-is-lying-to-you-5c019cf60446",
+          "date": "2026-12-23",
+          "author": "Subhanshu Rathi",
           "tags": []
         },
         {
-          "title": "Beyond the Asphalt: Designing the Rooted Ecosystem Before Automating Nature",
-          "url": "https://medium.com/design-bootcamp/beyond-the-asphalt-designing-the-rooted-ecosystem-before-automating-nature-1459fe5894f7",
-          "date": "2026-12-21",
-          "author": "Emilio Lizcano Ureta",
+          "title": "How to Build a Design System for AI in 2027: A Practical Guide Built from a $2.9B",
+          "url": "https://medium.com/design-bootcamp/how-to-build-a-design-system-for-ai-in-2027-a-practical-guide-built-from-a-2-9b-35276780b47f",
+          "date": "2026-12-23",
+          "author": "Diganta Debnath",
           "tags": [
-            "regenerative-design",
-            "design",
-            "technology",
-            "biomimicry",
-            "speculative-design"
+            "figma",
+            "design-systems",
+            "product-design",
+            "ai",
+            "ux-design"
           ]
         },
         {
-          "title": "Why Good Interfaces Feel Like a Quiet Room Instead of a Crowded Mall",
-          "url": "https://medium.com/design-bootcamp/why-good-interfaces-feel-like-a-quiet-room-instead-of-a-crowded-mall-a488b5ff5016",
-          "date": "2026-12-21",
-          "author": "Chay Palavalasa",
+          "title": "Product owner vs. product manager: how to move beyond backlog management",
+          "url": "https://medium.com/design-bootcamp/product-owner-vs-product-manager-how-to-move-beyond-backlog-management-481c292551d8",
+          "date": "2026-12-23",
+          "author": "R Surenkhachatryan",
+          "tags": []
+        },
+        {
+          "title": "I showed two design teams how AI draws. They came back for the reading",
+          "url": "https://medium.com/design-bootcamp/i-showed-two-design-teams-how-ai-draws-they-came-back-for-the-reading-34fc67524eea",
+          "date": "2026-12-23",
+          "author": "Yuri Dyakau",
           "tags": [
-            "technology",
+            "product-design",
+            "artificial-intelligence",
+            "design-systems",
             "ux-design",
-            "user-experience",
-            "design",
-            "ux"
+            "claude-code"
           ]
         },
         {
-          "title": "What Is DesignOps — and Why Does It Matter?",
-          "url": "https://medium.com/design-bootcamp/what-is-designops-and-why-does-it-matter-8c74fd1b9e85",
-          "date": "2026-12-21",
-          "author": "Kübra",
+          "title": "The Most Valuable Thing I Ever Told a Client Was “Let’s Not Add Anything”",
+          "url": "https://medium.com/design-bootcamp/the-most-valuable-thing-i-ever-told-a-client-was-lets-not-add-anything-a09c9cf845cf",
+          "date": "2026-12-23",
+          "author": "Nikita Gorbunov",
           "tags": [
-            "ux",
-            "designops",
-            "design-systems",
-            "product-design"
-          ]
-        },
-        {
-          "title": "AI Isn’t Replacing Designers. It’s Becoming the Guardian of the Design System",
-          "url": "https://medium.com/design-bootcamp/ai-isnt-replacing-designers-it-s-becoming-the-guardian-of-the-design-system-e3a7ca24752d",
-          "date": "2026-12-21",
-          "author": "Kübra",
-          "tags": [
-            "design-systems",
-            "designops",
             "artificial-intelligence",
             "design",
-            "product-design"
+            "branding",
+            "creative-direction",
+            "brand-strategy"
           ]
         },
         {
-          "title": "Design Debt Builds Up Quietly: DesignOps Lessons from a Fintech Product",
-          "url": "https://medium.com/design-bootcamp/design-debt-builds-up-quietly-designops-lessons-from-a-fintech-product-a53df6b99d01",
-          "date": "2026-12-21",
-          "author": "Kübra",
+          "title": "Critical Thinking in AI-Assisted Design: The What and the Why",
+          "url": "https://medium.com/design-bootcamp/critical-thinking-in-ai-assisted-design-the-what-and-the-why-f2b0cd19592c",
+          "date": "2026-12-22",
+          "author": "Estefany Duran Fonseca",
           "tags": [
-            "design",
             "ux",
-            "artificial-intelligence"
+            "product-design",
+            "critical-thinking",
+            "artificial-intelligence",
+            "design-strategy"
           ]
         }
       ]
@@ -411,6 +408,13 @@
       "url": "https://learn.thedesignsystem.guide/feed",
       "status": "ok",
       "items": [
+        {
+          "title": "People worth following",
+          "url": "https://learn.thedesignsystem.guide/p/people-worth-following",
+          "date": "2026-12-22",
+          "author": "Romina Kavcic",
+          "tags": []
+        },
         {
           "title": "Agentic Design System Maturity Framework",
           "url": "https://learn.thedesignsystem.guide/p/agentic-design-system-maturity-framework",
@@ -473,13 +477,6 @@
           "date": "2026-09-08",
           "author": "Romina Kavcic",
           "tags": []
-        },
-        {
-          "title": "50 design token files, one problem: your agents can't read the meaning",
-          "url": "https://learn.thedesignsystem.guide/p/50-design-token-files-one-problem",
-          "date": "2026-06-19",
-          "author": "Romina Kavcic",
-          "tags": []
         }
       ]
     },
@@ -489,6 +486,13 @@
       "url": "https://www.lennysnewsletter.com/feed",
       "status": "ok",
       "items": [
+        {
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "date": "2026-12-22",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
         {
           "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
@@ -549,13 +553,6 @@
           "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
           "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
           "date": "2026-12-11",
-          "author": "Claire Vo",
-          "tags": []
-        },
-        {
-          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
-          "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
-          "date": "2026-12-09",
           "author": "Claire Vo",
           "tags": []
         }
