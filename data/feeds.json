@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T12:13:49Z",
+  "generated_at": "2026-12-24T12:24:28Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -146,6 +146,19 @@
       "status": "ok",
       "items": [
         {
+          "title": "Bye, Medium",
+          "url": "https://michalmalewicz.medium.com/bye-medium-a55ff5513f65",
+          "date": "2026-12-23",
+          "author": "Michal Malewicz",
+          "tags": [
+            "ux",
+            "writing",
+            "design",
+            "ux-design",
+            "ui"
+          ]
+        },
+        {
           "title": "Fear of Becoming Obsolete vs UX Design.",
           "url": "https://michalmalewicz.medium.com/fear-of-becoming-obsolete-vs-ux-design-21d259d4cd0f",
           "date": "2026-12-20",
@@ -261,19 +274,6 @@
             "investing",
             "technology"
           ]
-        },
-        {
-          "title": "Vibe Coding vs Vice City. GTA 6 vs Anthropic.",
-          "url": "https://michalmalewicz.medium.com/november-19th-brings-the-biggest-threat-for-ai-ever-c823ce5bdbb4",
-          "date": "2026-11-14",
-          "author": "Michal Malewicz",
-          "tags": [
-            "ai",
-            "finance",
-            "marketing",
-            "artificial-intelligence",
-            "technology"
-          ]
         }
       ]
     },
@@ -284,120 +284,132 @@
       "status": "ok",
       "items": [
         {
-          "title": "Understanding Token efficiency: I ran out of Claude tokens - so I rebuilt how my agents work",
-          "url": "https://medium.com/design-bootcamp/understanding-token-efficiency-i-ran-out-of-claude-tokens-so-i-rebuilt-how-my-agents-work-2b0e561eb73b",
-          "date": "2026-12-23",
-          "author": "Abhirupa Mitra",
+          "title": "The prompt box is the new blank page",
+          "url": "https://medium.com/design-bootcamp/from-prompt-to-partnership-designing-interactions-for-ai-content-creation-652d6815f524",
+          "date": "2026-12-24",
+          "author": "YiDuan",
           "tags": [
             "artificial-intelligence",
-            "data-science",
-            "programming",
-            "ai-agent",
-            "ai"
-          ]
-        },
-        {
-          "title": "The right to make a bad one first",
-          "url": "https://medium.com/design-bootcamp/the-right-to-make-a-bad-one-first-c81031b33dd7",
-          "date": "2026-12-23",
-          "author": "Gaya Kim",
-          "tags": [
-            "curriculum",
-            "ai",
-            "ui",
-            "education",
-            "technology"
-          ]
-        },
-        {
-          "title": "Stupid side project #5, used by 3 people",
-          "url": "https://medium.com/design-bootcamp/stupid-side-project-5-used-by-3-people-c755aaec2ea2",
-          "date": "2026-12-23",
-          "author": "Rob Lafratta",
-          "tags": [
-            "ux",
+            "generative-ai",
             "product-design",
-            "design-thinking",
-            "travel"
-          ]
-        },
-        {
-          "title": "Is AI making people do crazy bad things?",
-          "url": "https://medium.com/design-bootcamp/is-ai-making-people-do-crazy-bad-things-7045b422e014",
-          "date": "2026-12-23",
-          "author": "Joanna Petridi",
-          "tags": [
-            "ethics",
-            "law",
-            "society",
-            "artificial-intelligence",
-            "crime"
-          ]
-        },
-        {
-          "title": "Your AI demo is lying to you",
-          "url": "https://medium.com/design-bootcamp/your-ai-demo-is-lying-to-you-5c019cf60446",
-          "date": "2026-12-23",
-          "author": "Subhanshu Rathi",
-          "tags": []
-        },
-        {
-          "title": "How to Build a Design System for AI in 2027: A Practical Guide Built from a $2.9B",
-          "url": "https://medium.com/design-bootcamp/how-to-build-a-design-system-for-ai-in-2027-a-practical-guide-built-from-a-2-9b-35276780b47f",
-          "date": "2026-12-23",
-          "author": "Diganta Debnath",
-          "tags": [
-            "figma",
-            "design-systems",
-            "product-design",
-            "ai",
+            "creativity",
             "ux-design"
           ]
         },
         {
-          "title": "Product owner vs. product manager: how to move beyond backlog management",
-          "url": "https://medium.com/design-bootcamp/product-owner-vs-product-manager-how-to-move-beyond-backlog-management-481c292551d8",
+          "title": "Sixteen Tickets, One Head",
+          "url": "https://medium.com/design-bootcamp/sixteen-tickets-one-head-0be5da4a0859",
           "date": "2026-12-23",
-          "author": "R Surenkhachatryan",
-          "tags": []
+          "author": "Patrick Federi",
+          "tags": [
+            "vibe-coding",
+            "software-development",
+            "ai-brain-fry",
+            "agentic-development",
+            "ux"
+          ]
         },
         {
-          "title": "I showed two design teams how AI draws. They came back for the reading",
-          "url": "https://medium.com/design-bootcamp/i-showed-two-design-teams-how-ai-draws-they-came-back-for-the-reading-34fc67524eea",
+          "title": "Your design system should know where it bends",
+          "url": "https://medium.com/design-bootcamp/your-design-system-should-know-where-it-bends-8d19b0eabfbd",
           "date": "2026-12-23",
-          "author": "Yuri Dyakau",
+          "author": "Atharva Chavare",
           "tags": [
-            "product-design",
-            "artificial-intelligence",
             "design-systems",
             "ux-design",
-            "claude-code"
+            "artificial-intelligence",
+            "ui-design",
+            "product-design"
           ]
         },
         {
-          "title": "The Most Valuable Thing I Ever Told a Client Was “Let’s Not Add Anything”",
-          "url": "https://medium.com/design-bootcamp/the-most-valuable-thing-i-ever-told-a-client-was-lets-not-add-anything-a09c9cf845cf",
+          "title": "AI and Ikigai: What the Machine Can’t Take From You",
+          "url": "https://medium.com/design-bootcamp/ai-and-ikigai-what-the-machine-cant-take-from-you-ead431d5a6df",
           "date": "2026-12-23",
-          "author": "Nikita Gorbunov",
+          "author": "fernandocomet",
           "tags": [
+            "jobs",
+            "design",
+            "ai",
+            "developer"
+          ]
+        },
+        {
+          "title": "Claude Duet vs OpenAI Skydive: Who Has to Stay at the Desk?",
+          "url": "https://medium.com/design-bootcamp/claude-duet-vs-openai-skydive-who-has-to-stay-at-the-desk-00818670c0ca",
+          "date": "2026-12-23",
+          "author": "Rishi Sharma",
+          "tags": [
+            "openai",
+            "artificial-intelligence",
+            "claude",
+            "ai-agent",
+            "product-management"
+          ]
+        },
+        {
+          "title": "Can AI fix bad audio without changing the way you sound?",
+          "url": "https://medium.com/design-bootcamp/can-ai-fix-bad-audio-without-changing-the-way-you-sound-afc4a7632403",
+          "date": "2026-12-23",
+          "author": "stivion",
+          "tags": [
+            "filmmaking",
+            "artificial-intelligence",
+            "podcasting",
+            "audio-editing",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "What Happens When We Let AI Grow Wild?",
+          "url": "https://medium.com/design-bootcamp/what-happens-when-we-let-ai-grow-wild-db590bc5495b",
+          "date": "2026-12-23",
+          "author": "Eduardo Feo",
+          "tags": [
+            "ai",
+            "generative-ai-tools",
+            "mozilla",
+            "design",
+            "technology"
+          ]
+        },
+        {
+          "title": "10 Design Predictions for 2027",
+          "url": "https://medium.com/design-bootcamp/10-design-predictions-for-2027-e6d99dffc7a8",
+          "date": "2026-12-23",
+          "author": "Andrew Boardman",
+          "tags": [
+            "ai",
+            "ux-design",
+            "typography",
+            "ux",
+            "design"
+          ]
+        },
+        {
+          "title": "If encryption can be cracked, what about design?",
+          "url": "https://medium.com/design-bootcamp/if-encryption-can-be-cracked-what-about-design-2318cf289345",
+          "date": "2026-12-23",
+          "author": "Ruiqi Zhou",
+          "tags": [
+            "computer-science",
+            "branding",
             "artificial-intelligence",
             "design",
-            "branding",
-            "creative-direction",
-            "brand-strategy"
+            "graphic-design"
           ]
         },
         {
-          "title": "Critical Thinking in AI-Assisted Design: The What and the Why",
-          "url": "https://medium.com/design-bootcamp/critical-thinking-in-ai-assisted-design-the-what-and-the-why-f2b0cd19592c",
-          "date": "2026-12-22",
-          "author": "Estefany Duran Fonseca",
+          "title": "Your AI answer is too long. Reading it is the real cost",
+          "url": "https://medium.com/design-bootcamp/your-ai-answer-is-too-long-reading-it-is-the-real-cost-e4b3786c201c",
+          "date": "2026-12-23",
+          "author": "Vinay Acharya",
           "tags": [
-            "ux",
-            "product-design",
-            "critical-thinking",
+            "technology",
+            "leadership",
             "artificial-intelligence",
-            "design-strategy"
+            "product-management",
+            "software-development"
           ]
         }
       ]
@@ -487,6 +499,13 @@
       "status": "ok",
       "items": [
         {
+          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+          "date": "2026-12-23",
+          "author": "Claire Vo",
+          "tags": []
+        },
+        {
           "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
           "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
           "date": "2026-12-22",
@@ -547,13 +566,6 @@
           "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
           "date": "2026-12-12",
           "author": "Kiyani",
-          "tags": []
-        },
-        {
-          "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
-          "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
-          "date": "2026-12-11",
-          "author": "Claire Vo",
           "tags": []
         }
       ]
