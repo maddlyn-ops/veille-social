@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:24:28Z",
+  "generated_at": "2026-12-25T12:07:37Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,70 @@
       "status": "ok",
       "items": [
         {
+          "title": "AI doesn’t have design taste, and it nearly drove me crazy",
+          "url": "https://medium.com/design-bootcamp/ai-doesnt-have-design-taste-and-it-nearly-drove-me-crazy-10c44232412b",
+          "date": "2026-12-25",
+          "author": "Sean Kwon",
+          "tags": [
+            "ai",
+            "product-design",
+            "design",
+            "ai-agent",
+            "ux"
+          ]
+        },
+        {
+          "title": "How AI Changed What ‘Senior’ Means for Designers",
+          "url": "https://medium.com/design-bootcamp/how-ai-changed-what-senior-means-for-designers-c38ede7f95d3",
+          "date": "2026-12-25",
+          "author": "Ayushi Sharma",
+          "tags": [
+            "product-design",
+            "ai",
+            "product-designer",
+            "design-career",
+            "ux-design-career"
+          ]
+        },
+        {
+          "title": "Beyond Pixels: What Designing Technical Products Really Asks of You",
+          "url": "https://medium.com/design-bootcamp/beyond-pixels-what-designing-technical-products-really-asks-of-you-d284947312f1",
+          "date": "2026-12-25",
+          "author": "Sanjana",
+          "tags": [
+            "ai",
+            "ux-design",
+            "data",
+            "product-design",
+            "technology"
+          ]
+        },
+        {
+          "title": "Everyone came to the AI training. Nobody came back.",
+          "url": "https://medium.com/design-bootcamp/everyone-came-to-the-ai-training-nobody-came-back-1954824ace88",
+          "date": "2026-12-24",
+          "author": "Subhanshu Rathi",
+          "tags": [
+            "generative-ai",
+            "design",
+            "career-lessons",
+            "product-management",
+            "change-management"
+          ]
+        },
+        {
+          "title": "The invisible weight of tradition",
+          "url": "https://medium.com/design-bootcamp/the-invisible-weight-of-tradition-14348b1f3f0d",
+          "date": "2026-12-24",
+          "author": "Gemma Rubio Rodrigo",
+          "tags": [
+            "business",
+            "leadership",
+            "business-strategy",
+            "communication"
+          ]
+        },
+        {
           "title": "The prompt box is the new blank page",
           "url": "https://medium.com/design-bootcamp/from-prompt-to-partnership-designing-interactions-for-ai-content-creation-652d6815f524",
           "date": "2026-12-24",
@@ -345,71 +409,6 @@
             "claude",
             "ai-agent",
             "product-management"
-          ]
-        },
-        {
-          "title": "Can AI fix bad audio without changing the way you sound?",
-          "url": "https://medium.com/design-bootcamp/can-ai-fix-bad-audio-without-changing-the-way-you-sound-afc4a7632403",
-          "date": "2026-12-23",
-          "author": "stivion",
-          "tags": [
-            "filmmaking",
-            "artificial-intelligence",
-            "podcasting",
-            "audio-editing",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "What Happens When We Let AI Grow Wild?",
-          "url": "https://medium.com/design-bootcamp/what-happens-when-we-let-ai-grow-wild-db590bc5495b",
-          "date": "2026-12-23",
-          "author": "Eduardo Feo",
-          "tags": [
-            "ai",
-            "generative-ai-tools",
-            "mozilla",
-            "design",
-            "technology"
-          ]
-        },
-        {
-          "title": "10 Design Predictions for 2027",
-          "url": "https://medium.com/design-bootcamp/10-design-predictions-for-2027-e6d99dffc7a8",
-          "date": "2026-12-23",
-          "author": "Andrew Boardman",
-          "tags": [
-            "ai",
-            "ux-design",
-            "typography",
-            "ux",
-            "design"
-          ]
-        },
-        {
-          "title": "If encryption can be cracked, what about design?",
-          "url": "https://medium.com/design-bootcamp/if-encryption-can-be-cracked-what-about-design-2318cf289345",
-          "date": "2026-12-23",
-          "author": "Ruiqi Zhou",
-          "tags": [
-            "computer-science",
-            "branding",
-            "artificial-intelligence",
-            "design",
-            "graphic-design"
-          ]
-        },
-        {
-          "title": "Your AI answer is too long. Reading it is the real cost",
-          "url": "https://medium.com/design-bootcamp/your-ai-answer-is-too-long-reading-it-is-the-real-cost-e4b3786c201c",
-          "date": "2026-12-23",
-          "author": "Vinay Acharya",
-          "tags": [
-            "technology",
-            "leadership",
-            "artificial-intelligence",
-            "product-management",
-            "software-development"
           ]
         }
       ]
