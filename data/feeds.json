@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:07:37Z",
+  "generated_at": "2026-12-26T11:40:30Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,82 @@
       "status": "ok",
       "items": [
         {
+          "title": "These Headphones Can Hear Words You Never Actually Say",
+          "url": "https://medium.com/design-bootcamp/these-headphones-can-hear-words-you-never-actually-say-456f35eb6c85",
+          "date": "2026-12-26",
+          "author": "Muhammad Usama Qaisar",
+          "tags": [
+            "technology",
+            "artificial-intelligence",
+            "tacit",
+            "headphones",
+            "ai"
+          ]
+        },
+        {
+          "title": "Beyond Words: The craft of being understood in the age of AI",
+          "url": "https://medium.com/design-bootcamp/beyond-words-the-craft-of-being-understood-in-the-age-of-ai-9effd9a9865f",
+          "date": "2026-12-26",
+          "author": "Marcelle van Beusekom",
+          "tags": [
+            "ux",
+            "artificial-intelligence",
+            "design-leadership",
+            "product-management",
+            "design"
+          ]
+        },
+        {
+          "title": "Designing for the day you go off plan",
+          "url": "https://medium.com/design-bootcamp/designing-for-the-day-you-go-off-plan-a2bdcf3e00a5",
+          "date": "2026-12-26",
+          "author": "Elynn",
+          "tags": [
+            "product-design",
+            "meal-planning",
+            "healthy-habits",
+            "ux",
+            "habit-building"
+          ]
+        },
+        {
+          "title": "Your AI remembers the wrong things. Give memory a delete button",
+          "url": "https://medium.com/design-bootcamp/your-ai-remembers-the-wrong-things-give-memory-a-delete-button-f873a320f0b6",
+          "date": "2026-12-25",
+          "author": "Vinay Acharya",
+          "tags": [
+            "technology",
+            "software-development",
+            "artificial-intelligence",
+            "product-management",
+            "leadership"
+          ]
+        },
+        {
+          "title": "I or O: why is a simple switch still confusing?",
+          "url": "https://medium.com/design-bootcamp/i-or-o-why-is-a-simple-switch-still-confusing-19b68aae249d",
+          "date": "2026-12-25",
+          "author": "Shivam Pandya",
+          "tags": [
+            "ux-design",
+            "product-design",
+            "usability"
+          ]
+        },
+        {
+          "title": "Is Product Management Another Corporate Fad?",
+          "url": "https://medium.com/design-bootcamp/is-product-management-another-corporate-fad-bc4df10a2eaf",
+          "date": "2026-12-25",
+          "author": "Gabriyel Wong",
+          "tags": [
+            "startup",
+            "product-management",
+            "software-development",
+            "culture",
+            "leadership"
+          ]
+        },
+        {
           "title": "AI doesn’t have design taste, and it nearly drove me crazy",
           "url": "https://medium.com/design-bootcamp/ai-doesnt-have-design-taste-and-it-nearly-drove-me-crazy-10c44232412b",
           "date": "2026-12-25",
@@ -333,82 +409,6 @@
             "career-lessons",
             "product-management",
             "change-management"
-          ]
-        },
-        {
-          "title": "The invisible weight of tradition",
-          "url": "https://medium.com/design-bootcamp/the-invisible-weight-of-tradition-14348b1f3f0d",
-          "date": "2026-12-24",
-          "author": "Gemma Rubio Rodrigo",
-          "tags": [
-            "business",
-            "leadership",
-            "business-strategy",
-            "communication"
-          ]
-        },
-        {
-          "title": "The prompt box is the new blank page",
-          "url": "https://medium.com/design-bootcamp/from-prompt-to-partnership-designing-interactions-for-ai-content-creation-652d6815f524",
-          "date": "2026-12-24",
-          "author": "YiDuan",
-          "tags": [
-            "artificial-intelligence",
-            "generative-ai",
-            "product-design",
-            "creativity",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Sixteen Tickets, One Head",
-          "url": "https://medium.com/design-bootcamp/sixteen-tickets-one-head-0be5da4a0859",
-          "date": "2026-12-23",
-          "author": "Patrick Federi",
-          "tags": [
-            "vibe-coding",
-            "software-development",
-            "ai-brain-fry",
-            "agentic-development",
-            "ux"
-          ]
-        },
-        {
-          "title": "Your design system should know where it bends",
-          "url": "https://medium.com/design-bootcamp/your-design-system-should-know-where-it-bends-8d19b0eabfbd",
-          "date": "2026-12-23",
-          "author": "Atharva Chavare",
-          "tags": [
-            "design-systems",
-            "ux-design",
-            "artificial-intelligence",
-            "ui-design",
-            "product-design"
-          ]
-        },
-        {
-          "title": "AI and Ikigai: What the Machine Can’t Take From You",
-          "url": "https://medium.com/design-bootcamp/ai-and-ikigai-what-the-machine-cant-take-from-you-ead431d5a6df",
-          "date": "2026-12-23",
-          "author": "fernandocomet",
-          "tags": [
-            "jobs",
-            "design",
-            "ai",
-            "developer"
-          ]
-        },
-        {
-          "title": "Claude Duet vs OpenAI Skydive: Who Has to Stay at the Desk?",
-          "url": "https://medium.com/design-bootcamp/claude-duet-vs-openai-skydive-who-has-to-stay-at-the-desk-00818670c0ca",
-          "date": "2026-12-23",
-          "author": "Rishi Sharma",
-          "tags": [
-            "openai",
-            "artificial-intelligence",
-            "claude",
-            "ai-agent",
-            "product-management"
           ]
         }
       ]
