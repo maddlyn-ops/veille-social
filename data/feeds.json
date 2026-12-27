@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:40:30Z",
+  "generated_at": "2026-12-27T11:44:49Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,65 @@
       "status": "ok",
       "items": [
         {
+          "title": "2026 AI User Testing Tools Review",
+          "url": "https://medium.com/design-bootcamp/2026-ai-user-testing-tools-review-f1405a107ceb",
+          "date": "2026-12-26",
+          "author": "siqi liu",
+          "tags": [
+            "ai-agent",
+            "user-testing",
+            "ux-research",
+            "synthetic-users",
+            "ai-applications"
+          ]
+        },
+        {
+          "title": "The quiet cost of placeholder assets in design reviews",
+          "url": "https://medium.com/design-bootcamp/the-quiet-cost-of-placeholder-assets-in-design-reviews-8ad2f5e122f1",
+          "date": "2026-12-26",
+          "author": "Muzammil Shah",
+          "tags": []
+        },
+        {
+          "title": "How I animated a sleepy little bird from Japan in Rive",
+          "url": "https://medium.com/design-bootcamp/how-i-animated-a-sleepy-little-bird-from-japan-in-rive-4dfa6eda8d4a",
+          "date": "2026-12-26",
+          "author": "Sho | Product Designer",
+          "tags": [
+            "product-design",
+            "animation",
+            "japan",
+            "artificial-intelligence",
+            "ui-design"
+          ]
+        },
+        {
+          "title": "Does the Way We See the World Shape What We Design?",
+          "url": "https://medium.com/design-bootcamp/does-the-way-we-see-the-world-shape-what-we-design-692d0a5919d1",
+          "date": "2026-12-26",
+          "author": "Haidar Qanbar",
+          "tags": [
+            "creativity",
+            "design-thinking",
+            "design-philosophy",
+            "ux-design",
+            "product-design"
+          ]
+        },
+        {
+          "title": "I logged out of Netflix. The link in my email didn’t notice.",
+          "url": "https://medium.com/design-bootcamp/i-logged-out-of-netflix-the-link-in-my-email-didnt-notice-c5cf0826a02f",
+          "date": "2026-12-26",
+          "author": "Harleen Sharma",
+          "tags": [
+            "email-marketing",
+            "user-experience",
+            "ux-design",
+            "netflix",
+            "product-design"
+          ]
+        },
+        {
           "title": "These Headphones Can Hear Words You Never Actually Say",
           "url": "https://medium.com/design-bootcamp/these-headphones-can-hear-words-you-never-actually-say-456f35eb6c85",
           "date": "2026-12-26",
@@ -344,71 +403,6 @@
             "ux-design",
             "product-design",
             "usability"
-          ]
-        },
-        {
-          "title": "Is Product Management Another Corporate Fad?",
-          "url": "https://medium.com/design-bootcamp/is-product-management-another-corporate-fad-bc4df10a2eaf",
-          "date": "2026-12-25",
-          "author": "Gabriyel Wong",
-          "tags": [
-            "startup",
-            "product-management",
-            "software-development",
-            "culture",
-            "leadership"
-          ]
-        },
-        {
-          "title": "AI doesn’t have design taste, and it nearly drove me crazy",
-          "url": "https://medium.com/design-bootcamp/ai-doesnt-have-design-taste-and-it-nearly-drove-me-crazy-10c44232412b",
-          "date": "2026-12-25",
-          "author": "Sean Kwon",
-          "tags": [
-            "ai",
-            "product-design",
-            "design",
-            "ai-agent",
-            "ux"
-          ]
-        },
-        {
-          "title": "How AI Changed What ‘Senior’ Means for Designers",
-          "url": "https://medium.com/design-bootcamp/how-ai-changed-what-senior-means-for-designers-c38ede7f95d3",
-          "date": "2026-12-25",
-          "author": "Ayushi Sharma",
-          "tags": [
-            "product-design",
-            "ai",
-            "product-designer",
-            "design-career",
-            "ux-design-career"
-          ]
-        },
-        {
-          "title": "Beyond Pixels: What Designing Technical Products Really Asks of You",
-          "url": "https://medium.com/design-bootcamp/beyond-pixels-what-designing-technical-products-really-asks-of-you-d284947312f1",
-          "date": "2026-12-25",
-          "author": "Sanjana",
-          "tags": [
-            "ai",
-            "ux-design",
-            "data",
-            "product-design",
-            "technology"
-          ]
-        },
-        {
-          "title": "Everyone came to the AI training. Nobody came back.",
-          "url": "https://medium.com/design-bootcamp/everyone-came-to-the-ai-training-nobody-came-back-1954824ace88",
-          "date": "2026-12-24",
-          "author": "Subhanshu Rathi",
-          "tags": [
-            "generative-ai",
-            "design",
-            "career-lessons",
-            "product-management",
-            "change-management"
           ]
         }
       ]

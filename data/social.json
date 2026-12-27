@@ -1,93 +1,58 @@
 {
-  "generated_at": "2026-12-26T11:40:29Z",
+  "generated_at": "2026-12-27T11:44:47Z",
   "ok": 32,
   "total": 32,
-  "debug_instagram_fields": [
-    "alt_text",
-    "audio",
-    "audio_url",
-    "content_id",
-    "content_type",
-    "date_posted",
-    "description",
-    "discovery_input",
-    "followers",
-    "images",
-    "input",
-    "is_verified",
-    "latest_comments",
-    "likes",
-    "num_comments",
-    "partnership_details",
-    "photos",
-    "photos_number",
-    "pk",
-    "post_content",
-    "post_id",
-    "posts_count",
-    "product_type",
-    "profile_image_link",
-    "profile_url",
-    "shortcode",
-    "thumbnail",
-    "thumbnail_array",
-    "timestamp",
-    "url",
-    "user_posted",
-    "user_posted_id",
-    "videos",
-    "videos_duration"
-  ],
+  "debug_instagram_fields": null,
   "accounts": [
     {
       "platform": "tiktok",
       "handle": "marcelodesignx",
       "metric": "views",
       "status": "ok",
-      "fetched_at": "2026-12-26T11:37:28Z",
-      "median": 4223.0,
+      "fetched_at": "2026-12-27T11:44:05Z",
+      "median": 4394.5,
       "posts": [
         {
           "url": "https://www.tiktok.com/@marcelodesignx/video/7723400150693088520",
           "caption": "Top 5 Websites I Designed in 2026 #webdesign #websites #webdesigner #websites #blowthisup",
           "date": "2026-12-26",
-          "views": 301,
-          "likes": 35,
-          "comments": 1,
-          "shares": 2,
+          "views": 532,
+          "likes": 45,
+          "comments": 3,
+          "shares": 6,
           "type": "video",
-          "ratio": 0.07
+          "ratio": 0.12
         },
         {
           "url": "https://www.tiktok.com/@marcelodesignx/video/7723040906173025543",
           "caption": "POV: You bring your sketch to life as a video game. ✍️🎮 Powered by Opus 5.6 x @higgsfield.ai #HiggsfieldCreator #GameDesign #AI",
           "date": "2026-12-25",
-          "views": 606,
-          "likes": 29,
+          "views": 863,
+          "likes": 32,
           "comments": 5,
-          "shares": 0,
+          "shares": 2,
           "type": "video",
-          "ratio": 0.14
+          "ratio": 0.2
         },
         {
           "url": "https://www.tiktok.com/@marcelodesignx/video/7722297989355851026",
           "caption": "It took a lot of time to master UI/UX 🔥, but it was worth it. #webdesign #websites #webdesigner #uiux",
           "date": "2026-12-23",
-          "views": 47400,
-          "likes": 7999,
+          "views": 50800,
+          "likes": 8751,
           "comments": 25,
-          "shares": 181,
+          "shares": 197,
           "type": "video",
-          "ratio": 11.22
+          "ratio": 11.56
         },
         {
           "url": "https://www.tiktok.com/@marcelodesignx/video/7721844579242249490",
           "caption": "Projects I designed this summer #webdesign #webdesigner #uiux #uidesigner",
           "date": "2026-12-21",
-          "views": 4636,
-          "likes": 204,
+          "views": 4836,
+          "likes": 208,
           "comments": 8,
-          "shares": 13,
+          "shares": 14,
           "type": "video",
           "ratio": 1.1
         },
@@ -95,21 +60,21 @@
           "url": "https://www.tiktok.com/@marcelodesignx/video/7721580477257190663",
           "caption": "Wait for it 🔥 #webdesign #websites #webdesigner #blowthisup #uiux",
           "date": "2026-12-21",
-          "views": 12700,
-          "likes": 1070,
-          "comments": 12,
-          "shares": 60,
+          "views": 13500,
+          "likes": 1185,
+          "comments": 13,
+          "shares": 66,
           "type": "video",
-          "ratio": 3.01
+          "ratio": 3.07
         },
         {
           "url": "https://www.tiktok.com/@marcelodesignx/video/7721187764254870791",
           "caption": "Wait for it 🫪 #webdesign #websites #webdesigner #blowthisup #uiux",
           "date": "2026-12-20",
-          "views": 3810,
-          "likes": 231,
+          "views": 3953,
+          "likes": 237,
           "comments": 7,
-          "shares": 16,
+          "shares": 17,
           "type": "video",
           "ratio": 0.9
         },
@@ -117,8 +82,8 @@
           "url": "https://www.tiktok.com/@marcelodesignx/video/7720360103324486930",
           "caption": "Comment “Astra” to get the link. 6,500+ assets inside. 50% OFF every yearly plan. ✅ Website templates ✅ UI components ✅ 3D assets ✅ Textures & tools ✅ Figma + code Every screen you need, already designed. Join 1,600+ pa…",
           "date": "2026-12-17",
-          "views": 2461,
-          "likes": 126,
+          "views": 2562,
+          "likes": 128,
           "comments": 21,
           "shares": 11,
           "type": "video",
@@ -128,10 +93,10 @@
           "url": "https://www.tiktok.com/@marcelodesignx/video/7720075170827783442",
           "caption": "I built this interactive website with Astra 6.3 + @higgsfield.ai 🤯 I connected Higgsfield MCP to generate the images and used Astra 6.3 to build the website. The result: an interactive site ready to explore in about 10 …",
           "date": "2026-12-17",
-          "views": 2210,
-          "likes": 122,
-          "comments": 27,
-          "shares": 16,
+          "views": 2306,
+          "likes": 128,
+          "comments": 26,
+          "shares": 18,
           "type": "video",
           "ratio": 0.52
         },
@@ -139,23 +104,23 @@
           "url": "https://www.tiktok.com/@marcelodesignx/video/7719679221181795591",
           "caption": "AI or human? 💀 #Websites #Claude #webdesign #websites #webdesigner",
           "date": "2026-12-15",
-          "views": 11100,
-          "likes": 658,
+          "views": 11400,
+          "likes": 681,
           "comments": 23,
-          "shares": 33,
+          "shares": 35,
           "type": "video",
-          "ratio": 2.63
+          "ratio": 2.59
         },
         {
           "url": "https://www.tiktok.com/@marcelodesignx/video/7719261468390116626",
           "caption": "Color theory! Save this trick for your next project! #colortheory #webdesign #websites #webdesigner #figma",
           "date": "2026-12-14",
-          "views": 23700,
-          "likes": 1503,
-          "comments": 12,
-          "shares": 126,
+          "views": 24200,
+          "likes": 1536,
+          "comments": 13,
+          "shares": 131,
           "type": "video",
-          "ratio": 5.61
+          "ratio": 5.51
         }
       ]
     },
@@ -164,118 +129,118 @@
       "handle": "daramint",
       "metric": "views",
       "status": "ok",
-      "fetched_at": "2026-12-26T11:37:34Z",
-      "median": 2799.0,
+      "fetched_at": "2026-12-27T11:44:11Z",
+      "median": 2944.5,
       "posts": [
         {
           "url": "https://www.tiktok.com/@daramint/video/7722893936909389095",
           "caption": "#uxui #uxdesigner #2026wrapped #2026recap #designer",
           "date": "2026-12-24",
-          "views": 678,
-          "likes": 45,
+          "views": 830,
+          "likes": 56,
           "comments": 11,
-          "shares": 2,
+          "shares": 3,
           "type": "video",
-          "ratio": 0.24
+          "ratio": 0.28
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7721586188573855009",
           "caption": "How to get a job in 2027 (UX Design edition) 💼 📌 #jobhunt #uxdesign #uxui #careeradvice #careertok",
           "date": "2026-12-21",
-          "views": 2731,
-          "likes": 310,
+          "views": 2921,
+          "likes": 324,
           "comments": 1,
-          "shares": 18,
+          "shares": 20,
           "type": "video",
-          "ratio": 0.98
+          "ratio": 0.99
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7720313569832635681",
           "caption": "WFH items to add to your Christmas Wishlist 🎅🎄 @MUSSO EU @IKEA @dossy.kr @WCONCEPT @MOKiN-Official @Google #wfh #christmaswishlist #giftguide #workfromhome #giftideas",
           "date": "2026-12-17",
-          "views": 2867,
-          "likes": 189,
+          "views": 2968,
+          "likes": 191,
           "comments": 1,
           "shares": 6,
           "type": "video",
-          "ratio": 1.02
+          "ratio": 1.01
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7718830304286280999",
           "caption": "Free AI courses for designers — i did two of Anthropic’s AI fluency courses as a UX designer, and here’s my review on them. 💬 @Claude #uxdesigner #ai #designcourses #learndesign #designresources",
           "date": "2026-12-13",
-          "views": 3367,
-          "likes": 288,
+          "views": 3515,
+          "likes": 302,
           "comments": 9,
-          "shares": 19,
+          "shares": 20,
           "type": "video",
-          "ratio": 1.2
+          "ratio": 1.19
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7717654828305927463",
           "caption": "3 UX skills to learn before 2027 — figma alone isn’t enough anymore 👀 #uxui #uxdesign #learndesign #ai #designtips",
           "date": "2026-12-10",
-          "views": 5371,
-          "likes": 609,
-          "comments": 11,
-          "shares": 28,
+          "views": 5540,
+          "likes": 634,
+          "comments": 10,
+          "shares": 30,
           "type": "video",
-          "ratio": 1.92
+          "ratio": 1.88
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7716671081175600423",
           "caption": "#uxui #uxdesign #webdesign #designtips #learndesign",
           "date": "2026-12-07",
-          "views": 3337,
-          "likes": 244,
+          "views": 3406,
+          "likes": 249,
           "comments": 6,
-          "shares": 10,
+          "shares": 13,
           "type": "video",
-          "ratio": 1.19
+          "ratio": 1.16
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7715446711434415393",
           "caption": "What I Designed to in November 🎧💻 This month was a mix of upbeat and chill songs! @Christian Kuria @Valley @hongjoin 🍁 @Fly By Midnight @WIM🦩 #workplaylist #songrecommendation #rnbsongs #chillplaylist #designer",
           "date": "2026-12-04",
-          "views": 1190,
+          "views": 1203,
           "likes": 129,
           "comments": 7,
           "shares": 7,
           "type": "video",
-          "ratio": 0.43
+          "ratio": 0.41
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7714067650745355559",
           "caption": "Which paid design tools are worth your money? 💻💸 @figma @mobbin @Claude @Interaction Design Foundation @Kittl @Framer #uxui #uxdesigner #designresources #designtools #ai",
           "date": "2026-11-30",
-          "views": 3563,
-          "likes": 383,
+          "views": 3615,
+          "likes": 389,
           "comments": 5,
           "shares": 16,
           "type": "video",
-          "ratio": 1.27
+          "ratio": 1.23
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7712559596220468513",
           "caption": "#uxui #designresources #webdesign #fontpairings #fonts",
           "date": "2026-11-26",
-          "views": 1276,
+          "views": 1290,
           "likes": 108,
           "comments": 2,
           "shares": 4,
           "type": "video",
-          "ratio": 0.46
+          "ratio": 0.44
         },
         {
           "url": "https://www.tiktok.com/@daramint/video/7711398882999143713",
           "caption": "What to remove from your resume as a UX/UI Designer 📄❌ #uxui #uxdesigner #cvtips #jobhunt #careeradvice",
           "date": "2026-11-23",
-          "views": 2167,
+          "views": 2171,
           "likes": 213,
           "comments": 4,
           "shares": 6,
           "type": "video",
-          "ratio": 0.77
+          "ratio": 0.74
         }
       ]
     },
@@ -284,25 +249,25 @@
       "handle": "hana_siya5",
       "metric": "views",
       "status": "ok",
-      "fetched_at": "2026-12-26T11:37:39Z",
-      "median": 3284.0,
+      "fetched_at": "2026-12-27T11:44:17Z",
+      "median": 3308.0,
       "posts": [
         {
           "url": "https://www.tiktok.com/@hana_siya5/video/7713184787812338962",
           "caption": "#UIDesign #DesignTools #GraphicDesignDZ #AlgeriaTikTok #FYP",
           "date": "2026-11-28",
-          "views": 2690,
-          "likes": 104,
+          "views": 2732,
+          "likes": 107,
           "comments": 4,
           "shares": 18,
           "type": "video",
-          "ratio": 0.82
+          "ratio": 0.83
         },
         {
           "url": "https://www.tiktok.com/@hana_siya5/video/7711067840358485255",
           "caption": "#ai #UIUXDesign #skills #fypシ #DesignResources",
           "date": "2026-11-22",
-          "views": 845,
+          "views": 851,
           "likes": 52,
           "comments": 1,
           "shares": 8,
@@ -313,29 +278,29 @@
           "url": "https://www.tiktok.com/@hana_siya5/video/7710711581264432402",
           "caption": "#github#UIUXDesign #skills #fypシ #DesignResources",
           "date": "2026-11-21",
-          "views": 25900,
-          "likes": 1932,
+          "views": 26300,
+          "likes": 1952,
           "comments": 5,
-          "shares": 254,
+          "shares": 260,
           "type": "video",
-          "ratio": 7.89
+          "ratio": 7.95
         },
         {
           "url": "https://www.tiktok.com/@hana_siya5/video/7710667012653092114",
           "caption": "#fyp#UIUXDesign #algeria #tips #uiuxdesigner",
           "date": "2026-11-21",
-          "views": 3878,
+          "views": 3884,
           "likes": 211,
           "comments": 5,
           "shares": 39,
           "type": "video",
-          "ratio": 1.18
+          "ratio": 1.17
         },
         {
           "url": "https://www.tiktok.com/@hana_siya5/video/7708446096695037192",
           "caption": "#figma#productdesign#advice #fyp #UIUXDesign",
           "date": "2026-11-15",
-          "views": 897,
+          "views": 901,
           "likes": 54,
           "comments": 2,
           "shares": 10,
@@ -346,7 +311,7 @@
           "url": "https://www.tiktok.com/@hana_siya5/video/7694702487588195591",
           "caption": "Use Stitch to speed up prototyping during hackathons, not as a replacement for thoughtful design. Treat AI-generated UI as a starting point, then refine it with your own creativity and UX thinking. #UIUXDesign #GoogleSt…",
           "date": "2026-10-09",
-          "views": 1214,
+          "views": 1217,
           "likes": 72,
           "comments": 4,
           "shares": 20,
@@ -362,13 +327,13 @@
           "comments": 4,
           "shares": 138,
           "type": "video",
-          "ratio": 3.29
+          "ratio": 3.26
         },
         {
           "url": "https://www.tiktok.com/@hana_siya5/video/7691787550456892690",
           "caption": "#Figma #explore #fyp #aitools #design",
           "date": "2026-10-01",
-          "views": 2630,
+          "views": 2635,
           "likes": 147,
           "comments": 2,
           "shares": 31,
@@ -379,23 +344,23 @@
           "url": "https://www.tiktok.com/@hana_siya5/video/7690656669797190930",
           "caption": "Figma is evolving from a design tool into an entire creative workspace @figma #Figma2026 #explore #UIDesign #UXDesign #aitrend",
           "date": "2026-09-28",
-          "views": 7989,
+          "views": 8002,
           "likes": 474,
           "comments": 5,
           "shares": 75,
           "type": "video",
-          "ratio": 2.43
+          "ratio": 2.42
         },
         {
           "url": "https://www.tiktok.com/@hana_siya5/video/7690268264492010770",
           "caption": "Great UX starts with understanding people, not just designing screens. Learn how to use empathy to create experiences that actually connect with users. #UXDesign #DesignThinking #EmpathyInDesign #UXTips#🇩🇿",
           "date": "2026-09-27",
-          "views": 4693,
+          "views": 4695,
           "likes": 243,
           "comments": 6,
           "shares": 36,
           "type": "video",
-          "ratio": 1.43
+          "ratio": 1.42
         }
       ]
     },
@@ -404,15 +369,15 @@
       "handle": "bri_bossy",
       "metric": "views",
       "status": "ok",
-      "fetched_at": "2026-12-26T11:37:45Z",
-      "median": 7930.5,
+      "fetched_at": "2026-12-27T11:44:23Z",
+      "median": 7970.0,
       "posts": [
         {
           "url": "https://www.tiktok.com/@bri_bossy/video/7715819033764826401",
           "caption": "Les pires phrases qu’on m’ait dites en école d’informatique 💀",
           "date": "2026-12-05",
-          "views": 6044,
-          "likes": 856,
+          "views": 6079,
+          "likes": 861,
           "comments": 19,
           "shares": 17,
           "type": "video",
@@ -422,21 +387,21 @@
           "url": "https://www.tiktok.com/@bri_bossy/video/7714369356142038311",
           "caption": "On crée une marque de makeup connecté ensemble ? 🤭♥️",
           "date": "2026-12-01",
-          "views": 54600,
-          "likes": 14000,
-          "comments": 136,
-          "shares": 704,
+          "views": 55700,
+          "likes": 14400,
+          "comments": 138,
+          "shares": 717,
           "type": "video",
-          "ratio": 6.88
+          "ratio": 6.99
         },
         {
           "url": "https://www.tiktok.com/@bri_bossy/video/7712567417603427617",
           "caption": "Voici les petites magouilles que tu retrouvera souvent dans les apps mobile 😣",
           "date": "2026-11-26",
-          "views": 7461,
-          "likes": 891,
+          "views": 7501,
+          "likes": 898,
           "comments": 5,
-          "shares": 18,
+          "shares": 19,
           "type": "video",
           "ratio": 0.94
         },
@@ -444,10 +409,10 @@
           "url": "https://www.tiktok.com/@bri_bossy/video/7711759281409789223",
           "caption": "Ton app pèse combien une fois sur l’app store ? Tu as déjà fait attention à ça ? 🤔",
           "date": "2026-11-24",
-          "views": 4829,
-          "likes": 644,
+          "views": 4856,
+          "likes": 649,
           "comments": 13,
-          "shares": 9,
+          "shares": 10,
           "type": "video",
           "ratio": 0.61
         },
@@ -455,8 +420,8 @@
           "url": "https://www.tiktok.com/@bri_bossy/video/7711042963593350433",
           "caption": "Le lien en bio pour vous inscrire sur la liste :) @Lovelynailz • BOBIGNY PARIS 🍓",
           "date": "2026-11-22",
-          "views": 14600,
-          "likes": 2852,
+          "views": 14700,
+          "likes": 2869,
           "comments": 88,
           "shares": 400,
           "type": "video",
@@ -466,29 +431,29 @@
           "url": "https://www.tiktok.com/@bri_bossy/video/7709544609864617248",
           "caption": "Comment j’ai appris à ne plus avoir peur de paraître bête 🫪",
           "date": "2026-11-18",
-          "views": 2818,
-          "likes": 384,
+          "views": 2827,
+          "likes": 386,
           "comments": 4,
           "shares": 4,
           "type": "video",
-          "ratio": 0.36
+          "ratio": 0.35
         },
         {
           "url": "https://www.tiktok.com/@bri_bossy/video/7709117723388808480",
           "caption": "On s’équipe bien pour éviter les bug en prod 🫡",
           "date": "2026-11-17",
-          "views": 33400,
-          "likes": 4811,
+          "views": 33800,
+          "likes": 4873,
           "comments": 48,
-          "shares": 490,
+          "shares": 493,
           "type": "video",
-          "ratio": 4.21
+          "ratio": 4.24
         },
         {
           "url": "https://www.tiktok.com/@bri_bossy/video/7708818418635377952",
           "caption": "Comment je décompresse avec 10h/jours devant les écrans 🫡",
           "date": "2026-11-16",
-          "views": 2312,
+          "views": 2315,
           "likes": 268,
           "comments": 9,
           "shares": 3,
@@ -500,18 +465,18 @@
           "caption": "À chaque fois que j’explique le pourquoi j’ai choisis l’informatique en tant que créative personne ne comprend vraiment 🤔",
           "date": "2026-11-06",
           "views": 17900,
-          "likes": 2914,
+          "likes": 2915,
           "comments": 64,
           "shares": 83,
           "type": "video",
-          "ratio": 2.26
+          "ratio": 2.25
         },
         {
           "url": "https://www.tiktok.com/@bri_bossy/video/7702150068677184800",
           "caption": "Avant de lancer ton app, revois ton design !!",
           "date": "2026-10-29",
-          "views": 8400,
-          "likes": 1319,
+          "views": 8439,
+          "likes": 1324,
           "comments": 27,
           "shares": 61,
           "type": "video",
@@ -524,37 +489,48 @@
       "handle": "innermudd",
       "metric": "views",
       "status": "ok",
-      "fetched_at": "2026-12-26T11:37:51Z",
-      "median": 2156.5,
+      "fetched_at": "2026-12-27T11:44:29Z",
+      "median": 2220.5,
       "posts": [
+        {
+          "url": "https://www.tiktok.com/@innermudd/video/7723675067841842438",
+          "caption": "YouTube on Apple CarPlay? 👀 Your iPhone can even work as a trackpad to control it. Follow for more cool iPhone apps! #iPhoneApps #AppleCarPlay #iPhoneTips #Telecar #TechApps",
+          "date": "2026-12-26",
+          "views": 856,
+          "likes": 34,
+          "comments": 0,
+          "shares": 1,
+          "type": "video",
+          "ratio": 0.39
+        },
         {
           "url": "https://www.tiktok.com/@innermudd/video/7722629673926053121",
           "caption": "Comment “Apps” and I'll send you all three links! 3 Mac apps that completely change how your Mac looks and feels. Which one are you installing first? 👀 #MacApps #Macos #Macbook #Productivity #Apps",
           "date": "2026-12-23",
-          "views": 708,
-          "likes": 47,
+          "views": 810,
+          "likes": 53,
           "comments": 1,
           "shares": 4,
           "type": "video",
-          "ratio": 0.33
+          "ratio": 0.36
         },
         {
           "url": "https://www.tiktok.com/@innermudd/video/7721799769126964486",
           "caption": "Think Focus Mode is just for silencing notifications? You’re missing out 👀 You can actually create completely different iPhone setups with just one tap. From a distraction-free Dump Phone to an all-dark setup. Save this…",
           "date": "2026-12-21",
-          "views": 1694,
-          "likes": 57,
+          "views": 1996,
+          "likes": 64,
           "comments": 2,
           "shares": 1,
           "type": "video",
-          "ratio": 0.79
+          "ratio": 0.9
         },
         {
           "url": "https://www.tiktok.com/@innermudd/video/7721431132268465460",
           "caption": "Turn any sound into your iPhone ringtone! 🎵📱 Comment “Sound” and I’ll send you the link! #iPhoneTips #iPhoneApps #Ringtones #iPhone #Notaringtones",
           "date": "2026-12-20",
-          "views": 596,
-          "likes": 17,
+          "views": 621,
+          "likes": 18,
           "comments": 0,
           "shares": 0,
           "type": "video",
@@ -564,29 +540,29 @@
           "url": "https://www.tiktok.com/@innermudd/video/7720359155688590593",
           "caption": "Your MacBook trackpad can do way more than you think. Here are more gestures you should try! 💻 Comment “BAR” and I’ll send you the link to Brink. #MacBookTips #Trackpad #MacTips #Macbook #MacOS",
           "date": "2026-12-17",
-          "views": 5645,
-          "likes": 394,
-          "comments": 37,
-          "shares": 41,
+          "views": 6126,
+          "likes": 417,
+          "comments": 38,
+          "shares": 45,
           "type": "video",
-          "ratio": 2.62
+          "ratio": 2.76
         },
         {
           "url": "https://www.tiktok.com/@innermudd/video/7719563814550818100",
           "caption": "Screenshots on Mac, made so much easier. No more dragging files or searching through folders. Just screenshot and paste anywhere. Comment “SNAP” and I’ll send you the link via DM! #MacApps #MacBookTips #MacSetup #Macboo…",
           "date": "2026-12-15",
-          "views": 2970,
-          "likes": 96,
+          "views": 3144,
+          "likes": 101,
           "comments": 17,
           "shares": 2,
           "type": "video",
-          "ratio": 1.38
+          "ratio": 1.42
         },
         {
           "url": "https://www.tiktok.com/@innermudd/video/7719209892980051252",
           "caption": "Turn any sound into your iPhone ringtone! 🎵📱 Comment “Sound” and I’ll send you the link! #iPhoneTips #iPhoneApps #Ringtones #Ios #iPhone",
           "date": "2026-12-14",
-          "views": 619,
+          "views": 634,
           "likes": 15,
           "comments": 0,
           "shares": 0,
@@ -597,18 +573,18 @@
           "url": "https://www.tiktok.com/@innermudd/video/7718455728230501633",
           "caption": "Comment “Dual” and I'll send you the link! DualMac, you can check what's running on your Mac, approve permissions, and even start new tasks without going back to your desk. Everything still runs on your Mac, while you c…",
           "date": "2026-12-12",
-          "views": 5192,
+          "views": 5230,
           "likes": 101,
           "comments": 1,
           "shares": 3,
           "type": "video",
-          "ratio": 2.41
+          "ratio": 2.36
         },
         {
           "url": "https://www.tiktok.com/@innermudd/video/7716992107474373894",
           "caption": "Two apps that can make your iPhone even better. Which one are you trying first? 👀 #iPhoneApps #iPhoneTips #iOSApps #iPhoneSetup #iPhone",
           "date": "2026-12-08",
-          "views": 2382,
+          "views": 2445,
           "likes": 71,
           "comments": 1,
           "shares": 9,
@@ -619,23 +595,12 @@
           "url": "https://www.tiktok.com/@innermudd/video/7716714828634656008",
           "caption": "Less is more. 📱 #iPhone #iPhoneSetup #MinimalSetup #Minimalist #productivity",
           "date": "2026-12-07",
-          "views": 4177,
+          "views": 4315,
           "likes": 99,
           "comments": 3,
           "shares": 3,
           "type": "video",
           "ratio": 1.94
-        },
-        {
-          "url": "https://www.tiktok.com/@innermudd/video/7716276968982842631",
-          "caption": "Your MacBook can be more than just a laptop. Here’s how I use Notion to organize all my projects, tasks, and schedules in one place. Want the template? Comment “NOTION” and I’ll send it to your DMs. You can also find it…",
-          "date": "2026-12-06",
-          "views": 1931,
-          "likes": 72,
-          "comments": 1,
-          "shares": 0,
-          "type": "video",
-          "ratio": 0.9
         }
       ]
     },
@@ -644,118 +609,118 @@
       "handle": "tabeadesign",
       "metric": "views",
       "status": "ok",
-      "fetched_at": "2026-12-26T11:37:57Z",
-      "median": 1372.0,
+      "fetched_at": "2026-12-27T11:44:36Z",
+      "median": 1441.0,
       "posts": [
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7720187245684296982",
           "caption": "Come on solo work date with me ⭐️ #designer #graphicdesigner #soloworkdate #solodate",
           "date": "2026-12-17",
-          "views": 506,
-          "likes": 64,
+          "views": 523,
+          "likes": 66,
           "comments": 0,
           "shares": 0,
           "type": "video",
-          "ratio": 0.37
+          "ratio": 0.36
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7717675714824195350",
           "caption": "pov: you can't find the perfect imagery for a design project… so you make it yourself 🤏🏻 so I'm designing a mascara brand right now and you know that thing where you have the exact image in your head but can't find it a…",
           "date": "2026-12-10",
-          "views": 941,
-          "likes": 61,
+          "views": 955,
+          "likes": 62,
           "comments": 2,
           "shares": 1,
           "type": "video",
-          "ratio": 0.69
+          "ratio": 0.66
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7714621250622147843",
           "caption": "design a social agency brand with me ⭐️ a bts of the design process for one of my client projects.. so obsessed with how it turned out what do you think?? 🩵 #branding #branddesign #designprocess #designer #creative",
           "date": "2026-12-02",
-          "views": 1338,
-          "likes": 110,
+          "views": 1355,
+          "likes": 113,
           "comments": 1,
           "shares": 2,
           "type": "video",
-          "ratio": 0.98
+          "ratio": 0.94
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7713992173099830550",
           "caption": "this feature just saved me hours of work 🤏🏻🤏🏻🤏🏻 I just designed a website in @figma and got client feedback… so instead of making all the changes manually, I tried something new 👀 I connected my Google Drive to the Figm…",
           "date": "2026-11-30",
-          "views": 1406,
-          "likes": 136,
+          "views": 1527,
+          "likes": 144,
           "comments": 2,
           "shares": 6,
           "type": "video",
-          "ratio": 1.02
+          "ratio": 1.06
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7712439429633150231",
           "caption": "Oh how I love being a woman in tech 🩵 #designer #creative #womanintech #webdesign #vibecoding",
           "date": "2026-11-26",
-          "views": 529,
+          "views": 534,
           "likes": 38,
           "comments": 1,
           "shares": 0,
           "type": "video",
-          "ratio": 0.39
+          "ratio": 0.37
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7711691975103089942",
           "caption": "step by step process on how I design brands 🩵💌 Creating brand worlds is literally my fave thing in the world and I am sharing with you how a typical process of it looks like Would you like to see more of the process?? ⭐…",
           "date": "2026-11-24",
-          "views": 3166,
-          "likes": 264,
-          "comments": 4,
+          "views": 3262,
+          "likes": 271,
+          "comments": 5,
           "shares": 14,
           "type": "video",
-          "ratio": 2.31
+          "ratio": 2.26
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7711354451998575894",
           "caption": "2027 I hope you’re ready cause I’ll make you my best one yet 🩵🤏🏻 tbh this year has probably been the hardest year I’ve had in a really long time so I am SO looking forward to starting a new year and a new chapter 🥹 #cre…",
           "date": "2026-11-23",
-          "views": 1336,
+          "views": 1347,
           "likes": 115,
           "comments": 4,
           "shares": 2,
           "type": "video",
-          "ratio": 0.97
+          "ratio": 0.93
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7709445647916600608",
           "caption": "I feel like I haven’t shown off my new website enough so here we go 🥹🤏🏻 truly so obsessed with how my website turned out and I love how it feels!! made in @readymag 🩵 #webdesign #websitedesign #webdesigner #creative",
           "date": "2026-11-18",
-          "views": 7802,
-          "likes": 824,
+          "views": 7937,
+          "likes": 839,
           "comments": 19,
           "shares": 46,
           "type": "video",
-          "ratio": 5.69
+          "ratio": 5.51
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7708744947704302870",
           "caption": "some of my fave brands I’ve designed in the past year 🩵 which one is your fave?? all created in @adobeillustrator #branding #branddesign #branddesigner #creative #designer",
           "date": "2026-11-16",
-          "views": 1626,
+          "views": 1634,
           "likes": 161,
           "comments": 5,
           "shares": 6,
           "type": "video",
-          "ratio": 1.19
+          "ratio": 1.13
         },
         {
           "url": "https://www.tiktok.com/@tabeadesign/video/7703555636994247958",
           "caption": "design a pilates brand with me ⭐️ a bts of the design process for one of my client projects.. so obsessed with how it turned out what do you think?? 💗 #branding #branddesign #pilatesbrand #designprocess #designer",
           "date": "2026-11-02",
-          "views": 3934,
-          "likes": 482,
+          "views": 3962,
+          "likes": 483,
           "comments": 4,
           "shares": 15,
           "type": "video",
-          "ratio": 2.87
+          "ratio": 2.75
         }
       ]
     },
@@ -764,118 +729,118 @@
       "handle": "itsdesignely",
       "metric": "views",
       "status": "ok",
-      "fetched_at": "2026-12-26T11:38:02Z",
-      "median": 888.5,
+      "fetched_at": "2026-12-27T11:44:42Z",
+      "median": 901.0,
       "posts": [
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7722500736277384487",
           "caption": "Nothing beats personalised wrapping paper 🎁 I can’t wait to see if my dog recognises herself Comment GIFT and I’ll send you my workflow #uidesigner #wrappingpaper #figmaweavecreator @Figma Weave",
           "date": "2026-12-23",
-          "views": 304,
+          "views": 318,
           "likes": 4,
           "comments": 2,
           "shares": 1,
           "type": "video",
-          "ratio": 0.34
+          "ratio": 0.35
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7722198583490940182",
           "caption": "I think we sometimes forget how much fun it is to be absolutely terrible at something. 😂 I spent four hours soldering a Christmas tree, put the wrong resistors in the wrong places, and ended up with something that barel…",
           "date": "2026-12-22",
-          "views": 1110,
-          "likes": 48,
+          "views": 1144,
+          "likes": 49,
           "comments": 0,
           "shares": 0,
           "type": "video",
-          "ratio": 1.25
+          "ratio": 1.27
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7722128360624704790",
           "caption": "My first attempt at making an electronic Christmas tree ended in disaster because I soldered the wrong resistors in the wrong places, and there was absolutely no way I was desoldering them all 😂 So I made a Christmas ba…",
           "date": "2026-12-22",
-          "views": 483,
+          "views": 501,
           "likes": 18,
           "comments": 0,
           "shares": 0,
           "type": "video",
-          "ratio": 0.54
+          "ratio": 0.56
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7721508991817338134",
           "caption": "This is my flow state, and I’m not going to automate it Is it faster? No Do I enjoy every second of it? Absolutely And the best part? It’s entirely mine 🤘 #uidesign #gameui #figmadesign",
           "date": "2026-12-20",
-          "views": 1813,
+          "views": 1876,
           "likes": 123,
           "comments": 6,
           "shares": 3,
           "type": "video",
-          "ratio": 2.04
+          "ratio": 2.08
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7720969192492600598",
           "caption": "Little Disney princess 🪄 #creativecoding #doctorstrange",
           "date": "2026-12-19",
-          "views": 891,
+          "views": 914,
           "likes": 18,
           "comments": 2,
           "shares": 0,
           "type": "video",
-          "ratio": 1.0
+          "ratio": 1.01
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7720709233443884310",
           "caption": "I build a better way to escape meetings 🪄",
           "date": "2026-12-18",
-          "views": 713,
+          "views": 728,
           "likes": 13,
           "comments": 1,
           "shares": 2,
           "type": "video",
-          "ratio": 0.8
+          "ratio": 0.81
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7720614445231148310",
           "caption": "And if that wasn’t enough, I also enjoy overthinking video game interfaces, repainting my walls every other month and going fishing 😂 You don’t have to make sense to anyone but yourself 💛 #uidesigner #electronics",
           "date": "2026-12-18",
-          "views": 977,
-          "likes": 67,
+          "views": 1008,
+          "likes": 68,
           "comments": 1,
           "shares": 0,
           "type": "video",
-          "ratio": 1.1
+          "ratio": 1.12
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7720287678729653526",
           "caption": "Now I just need 3D printer to test my idea, everything else it’s ready 😅 Comment “Grip” for my workflow #figma #uidesigner #figmaweave @Figma Weave",
           "date": "2026-12-17",
-          "views": 774,
-          "likes": 52,
+          "views": 790,
+          "likes": 53,
           "comments": 7,
           "shares": 2,
           "type": "video",
-          "ratio": 0.87
+          "ratio": 0.88
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7720267346526424342",
           "caption": "Sorry guys, something came up🌀 #doomsday #doctorstrange",
           "date": "2026-12-17",
-          "views": 4397,
+          "views": 4419,
           "likes": 96,
           "comments": 0,
           "shares": 13,
           "type": "video",
-          "ratio": 4.95
+          "ratio": 4.9
         },
         {
           "url": "https://www.tiktok.com/@itsdesignely/video/7719861449467759894",
           "caption": "A little career existential crisis on a Wednesday morning 😂 I genuinely love what I do, but I'd be lying if I said the future of our industry doesn't scare me a little. Anyone else having these thoughts, or is it just m…",
           "date": "2026-12-16",
-          "views": 886,
+          "views": 888,
           "likes": 56,
           "comments": 4,
           "shares": 0,
           "type": "video",
-          "ratio": 1.0
+          "ratio": 0.99
         }
       ]
     },
