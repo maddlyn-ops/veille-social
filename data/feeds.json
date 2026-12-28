@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:44:49Z",
+  "generated_at": "2026-12-28T14:22:38Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,125 +284,131 @@
       "status": "ok",
       "items": [
         {
-          "title": "2026 AI User Testing Tools Review",
-          "url": "https://medium.com/design-bootcamp/2026-ai-user-testing-tools-review-f1405a107ceb",
-          "date": "2026-12-26",
-          "author": "siqi liu",
+          "title": "Anthropic’s next moat could be that app you vibe-coded",
+          "url": "https://medium.com/design-bootcamp/anthropics-next-moat-could-be-that-app-you-vibe-coded-8c10ec7f59de",
+          "date": "2026-12-28",
+          "author": "Vaibhav Kalway",
           "tags": [
-            "ai-agent",
-            "user-testing",
-            "ux-research",
-            "synthetic-users",
-            "ai-applications"
+            "vibe-coding",
+            "product-strategy",
+            "artificial-intelligence",
+            "chatgpt",
+            "anthropic-claude"
           ]
         },
         {
-          "title": "The quiet cost of placeholder assets in design reviews",
-          "url": "https://medium.com/design-bootcamp/the-quiet-cost-of-placeholder-assets-in-design-reviews-8ad2f5e122f1",
-          "date": "2026-12-26",
-          "author": "Muzammil Shah",
-          "tags": []
-        },
-        {
-          "title": "How I animated a sleepy little bird from Japan in Rive",
-          "url": "https://medium.com/design-bootcamp/how-i-animated-a-sleepy-little-bird-from-japan-in-rive-4dfa6eda8d4a",
-          "date": "2026-12-26",
-          "author": "Sho | Product Designer",
+          "title": "A Better Medium Claps",
+          "url": "https://medium.com/design-bootcamp/a-better-medium-claps-8dd6205d2535",
+          "date": "2026-12-28",
+          "author": "Widianto",
           "tags": [
             "product-design",
-            "animation",
-            "japan",
-            "artificial-intelligence",
-            "ui-design"
-          ]
-        },
-        {
-          "title": "Does the Way We See the World Shape What We Design?",
-          "url": "https://medium.com/design-bootcamp/does-the-way-we-see-the-world-shape-what-we-design-692d0a5919d1",
-          "date": "2026-12-26",
-          "author": "Haidar Qanbar",
-          "tags": [
-            "creativity",
+            "medium",
             "design-thinking",
-            "design-philosophy",
-            "ux-design",
-            "product-design"
+            "ui-ux-design",
+            "ux-design"
           ]
         },
         {
-          "title": "I logged out of Netflix. The link in my email didn’t notice.",
-          "url": "https://medium.com/design-bootcamp/i-logged-out-of-netflix-the-link-in-my-email-didnt-notice-c5cf0826a02f",
-          "date": "2026-12-26",
-          "author": "Harleen Sharma",
-          "tags": [
-            "email-marketing",
-            "user-experience",
-            "ux-design",
-            "netflix",
-            "product-design"
-          ]
-        },
-        {
-          "title": "These Headphones Can Hear Words You Never Actually Say",
-          "url": "https://medium.com/design-bootcamp/these-headphones-can-hear-words-you-never-actually-say-456f35eb6c85",
-          "date": "2026-12-26",
-          "author": "Muhammad Usama Qaisar",
-          "tags": [
-            "technology",
-            "artificial-intelligence",
-            "tacit",
-            "headphones",
-            "ai"
-          ]
-        },
-        {
-          "title": "Beyond Words: The craft of being understood in the age of AI",
-          "url": "https://medium.com/design-bootcamp/beyond-words-the-craft-of-being-understood-in-the-age-of-ai-9effd9a9865f",
-          "date": "2026-12-26",
-          "author": "Marcelle van Beusekom",
-          "tags": [
-            "ux",
-            "artificial-intelligence",
-            "design-leadership",
-            "product-management",
-            "design"
-          ]
-        },
-        {
-          "title": "Designing for the day you go off plan",
-          "url": "https://medium.com/design-bootcamp/designing-for-the-day-you-go-off-plan-a2bdcf3e00a5",
-          "date": "2026-12-26",
-          "author": "Elynn",
-          "tags": [
-            "product-design",
-            "meal-planning",
-            "healthy-habits",
-            "ux",
-            "habit-building"
-          ]
-        },
-        {
-          "title": "Your AI remembers the wrong things. Give memory a delete button",
-          "url": "https://medium.com/design-bootcamp/your-ai-remembers-the-wrong-things-give-memory-a-delete-button-f873a320f0b6",
-          "date": "2026-12-25",
-          "author": "Vinay Acharya",
-          "tags": [
-            "technology",
-            "software-development",
-            "artificial-intelligence",
-            "product-management",
-            "leadership"
-          ]
-        },
-        {
-          "title": "I or O: why is a simple switch still confusing?",
-          "url": "https://medium.com/design-bootcamp/i-or-o-why-is-a-simple-switch-still-confusing-19b68aae249d",
-          "date": "2026-12-25",
+          "title": "Where does my damage come from? Redesigning Path of Building as a player",
+          "url": "https://medium.com/design-bootcamp/where-does-my-damage-come-from-redesigning-path-of-building-as-a-player-a3b6d46b9721",
+          "date": "2026-12-28",
           "author": "Shivam Pandya",
           "tags": [
             "ux-design",
+            "gaming",
+            "case-study",
+            "product-design"
+          ]
+        },
+        {
+          "title": "The Four Pillars of UX Research Rigor",
+          "url": "https://medium.com/design-bootcamp/the-four-pillars-of-ux-research-rigor-58db2365087a",
+          "date": "2026-12-28",
+          "author": "Oxana Loseva",
+          "tags": [
+            "research-methods",
+            "product-strategy",
+            "product-management",
+            "ux-research",
+            "user-experience"
+          ]
+        },
+        {
+          "title": "The holiday ritual your chatbot will never understand",
+          "url": "https://medium.com/design-bootcamp/the-holiday-ritual-your-chatbot-will-never-understand-acf447b754e8",
+          "date": "2026-12-28",
+          "author": "Mehtab Badwal",
+          "tags": [
+            "psychology",
+            "ai",
+            "ux-design",
+            "design",
+            "product-design"
+          ]
+        },
+        {
+          "title": "I’m betting on 5 AI trends for 2027: The first is my agent learning to shut up",
+          "url": "https://medium.com/design-bootcamp/im-betting-on-5-ai-trends-for-2027-the-first-is-my-agent-learning-to-shut-up-1006358242cf",
+          "date": "2026-12-28",
+          "author": "Abhirupa Mitra",
+          "tags": [
+            "software-development",
+            "artificial-intelligence",
+            "data-science",
+            "ai",
+            "programming"
+          ]
+        },
+        {
+          "title": "Teardown: What Happens When You Pull a Layer Out of a Flat Image",
+          "url": "https://medium.com/design-bootcamp/teardown-what-happens-when-you-pull-a-layer-out-of-a-flat-image-ba83755d8724",
+          "date": "2026-12-28",
+          "author": "Fanny",
+          "tags": [
+            "artificial-intelligence",
+            "google",
             "product-design",
-            "usability"
+            "design",
+            "ux"
+          ]
+        },
+        {
+          "title": "AI Chatbots Passed the First Medical Question at 96%. Then Patients Pushed Back.",
+          "url": "https://medium.com/design-bootcamp/ai-chatbots-passed-the-first-medical-question-at-96-then-patients-pushed-back-079df9874346",
+          "date": "2026-12-28",
+          "author": "Amajuoyi Udochukwu Deborah",
+          "tags": [
+            "artificial-intelligence",
+            "product-design",
+            "product-management",
+            "ai-safety",
+            "ux-design"
+          ]
+        },
+        {
+          "title": "Everyone is building something, and no one is using anything.",
+          "url": "https://medium.com/design-bootcamp/everyone-is-building-something-and-no-one-is-using-anything-meditation-2-10145a285008",
+          "date": "2026-12-27",
+          "author": "Dàniel Dalia",
+          "tags": [
+            "apps",
+            "ux-design",
+            "generative-ai-tools",
+            "marketing"
+          ]
+        },
+        {
+          "title": "Why shipping every feature on your roadmap still leaves metrics flat",
+          "url": "https://medium.com/design-bootcamp/why-shipping-every-feature-on-your-roadmap-still-leaves-metrics-flat-f086d2f39adb",
+          "date": "2026-12-27",
+          "author": "R Surenkhachatryan",
+          "tags": [
+            "ux",
+            "product-management",
+            "career-advice",
+            "agile",
+            "product-strategy"
           ]
         }
       ]
@@ -492,6 +498,13 @@
       "status": "ok",
       "items": [
         {
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "date": "2026-12-28",
+          "author": "Claire Vo",
+          "tags": []
+        },
+        {
           "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
           "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
           "date": "2026-12-23",
@@ -552,13 +565,6 @@
           "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
           "date": "2026-12-13",
           "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
-          "date": "2026-12-12",
-          "author": "Kiyani",
           "tags": []
         }
       ]
