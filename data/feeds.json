@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:22:38Z",
+  "generated_at": "2026-12-29T13:28:18Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,131 +284,127 @@
       "status": "ok",
       "items": [
         {
-          "title": "Anthropic’s next moat could be that app you vibe-coded",
-          "url": "https://medium.com/design-bootcamp/anthropics-next-moat-could-be-that-app-you-vibe-coded-8c10ec7f59de",
-          "date": "2026-12-28",
-          "author": "Vaibhav Kalway",
+          "title": "Why Local Communities Don’t Scale Like Software",
+          "url": "https://medium.com/design-bootcamp/why-local-communities-dont-scale-like-software-04262cdda0e7",
+          "date": "2026-12-29",
+          "author": "Chay Palavalasa",
           "tags": [
-            "vibe-coding",
-            "product-strategy",
-            "artificial-intelligence",
-            "chatgpt",
-            "anthropic-claude"
-          ]
-        },
-        {
-          "title": "A Better Medium Claps",
-          "url": "https://medium.com/design-bootcamp/a-better-medium-claps-8dd6205d2535",
-          "date": "2026-12-28",
-          "author": "Widianto",
-          "tags": [
-            "product-design",
-            "medium",
-            "design-thinking",
-            "ui-ux-design",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Where does my damage come from? Redesigning Path of Building as a player",
-          "url": "https://medium.com/design-bootcamp/where-does-my-damage-come-from-redesigning-path-of-building-as-a-player-a3b6d46b9721",
-          "date": "2026-12-28",
-          "author": "Shivam Pandya",
-          "tags": [
-            "ux-design",
-            "gaming",
-            "case-study",
-            "product-design"
-          ]
-        },
-        {
-          "title": "The Four Pillars of UX Research Rigor",
-          "url": "https://medium.com/design-bootcamp/the-four-pillars-of-ux-research-rigor-58db2365087a",
-          "date": "2026-12-28",
-          "author": "Oxana Loseva",
-          "tags": [
-            "research-methods",
-            "product-strategy",
             "product-management",
-            "ux-research",
-            "user-experience"
+            "community",
+            "entrepreneurship",
+            "startup",
+            "technology"
           ]
         },
         {
-          "title": "The holiday ritual your chatbot will never understand",
-          "url": "https://medium.com/design-bootcamp/the-holiday-ritual-your-chatbot-will-never-understand-acf447b754e8",
-          "date": "2026-12-28",
-          "author": "Mehtab Badwal",
+          "title": "Let Claude Duet Build It. Don’t Let It Decide What.",
+          "url": "https://medium.com/design-bootcamp/let-claude-duet-build-it-dont-let-it-decide-what-6e1a13f5d431",
+          "date": "2026-12-29",
+          "author": "Rishi Sharma",
           "tags": [
-            "psychology",
-            "ai",
-            "ux-design",
-            "design",
-            "product-design"
+            "claude",
+            "product-development",
+            "product-management",
+            "ai-agent",
+            "artificial-intelligence"
           ]
         },
         {
-          "title": "I’m betting on 5 AI trends for 2027: The first is my agent learning to shut up",
-          "url": "https://medium.com/design-bootcamp/im-betting-on-5-ai-trends-for-2027-the-first-is-my-agent-learning-to-shut-up-1006358242cf",
-          "date": "2026-12-28",
-          "author": "Abhirupa Mitra",
+          "title": "Your users do not need another AI button. They need AI in the flow",
+          "url": "https://medium.com/design-bootcamp/your-users-do-not-need-another-ai-button-they-need-ai-in-the-flow-4cf8f21545bf",
+          "date": "2026-12-29",
+          "author": "Vinay Acharya",
           "tags": [
+            "technology",
             "software-development",
+            "leadership",
             "artificial-intelligence",
-            "data-science",
-            "ai",
-            "programming"
+            "product-management"
           ]
         },
         {
-          "title": "Teardown: What Happens When You Pull a Layer Out of a Flat Image",
-          "url": "https://medium.com/design-bootcamp/teardown-what-happens-when-you-pull-a-layer-out-of-a-flat-image-ba83755d8724",
-          "date": "2026-12-28",
+          "title": "Make It by Hand",
+          "url": "https://medium.com/design-bootcamp/make-it-by-hand-574a84e8b658",
+          "date": "2026-12-29",
+          "author": "Julian Scaff",
+          "tags": [
+            "design",
+            "ux",
+            "ai",
+            "ui-ux-design",
+            "ui"
+          ]
+        },
+        {
+          "title": "What is Product Strategy?",
+          "url": "https://medium.com/design-bootcamp/what-is-product-strategy-af38c5a24559",
+          "date": "2026-12-29",
+          "author": "Deepak Deolalikar (B2B SAAS PM)",
+          "tags": []
+        },
+        {
+          "title": "Designed for Connection: What GTA VI Teaches Product Designers",
+          "url": "https://medium.com/design-bootcamp/designed-for-connection-what-gta-vi-teaches-product-designers-d48948e9534c",
+          "date": "2026-12-29",
           "author": "Fanny",
           "tags": [
-            "artificial-intelligence",
-            "google",
+            "game-design",
             "product-design",
-            "design",
-            "ux"
-          ]
-        },
-        {
-          "title": "AI Chatbots Passed the First Medical Question at 96%. Then Patients Pushed Back.",
-          "url": "https://medium.com/design-bootcamp/ai-chatbots-passed-the-first-medical-question-at-96-then-patients-pushed-back-079df9874346",
-          "date": "2026-12-28",
-          "author": "Amajuoyi Udochukwu Deborah",
-          "tags": [
-            "artificial-intelligence",
-            "product-design",
-            "product-management",
-            "ai-safety",
-            "ux-design"
-          ]
-        },
-        {
-          "title": "Everyone is building something, and no one is using anything.",
-          "url": "https://medium.com/design-bootcamp/everyone-is-building-something-and-no-one-is-using-anything-meditation-2-10145a285008",
-          "date": "2026-12-27",
-          "author": "Dàniel Dalia",
-          "tags": [
-            "apps",
+            "gaming",
             "ux-design",
-            "generative-ai-tools",
-            "marketing"
+            "product-management"
           ]
         },
         {
-          "title": "Why shipping every feature on your roadmap still leaves metrics flat",
-          "url": "https://medium.com/design-bootcamp/why-shipping-every-feature-on-your-roadmap-still-leaves-metrics-flat-f086d2f39adb",
-          "date": "2026-12-27",
-          "author": "R Surenkhachatryan",
+          "title": "Speed Without Testing Is Still a UX Failure: AI Just Made It Faster to Fail",
+          "url": "https://medium.com/design-bootcamp/speed-without-testing-is-still-a-ux-failure-ai-just-made-it-faster-to-fail-70e4110e30ff",
+          "date": "2026-12-29",
+          "author": "Robert \"Joey\" Werkmeister",
+          "tags": [
+            "ui",
+            "design",
+            "ux",
+            "software-development",
+            "ai"
+          ]
+        },
+        {
+          "title": "Designing for Trust Is Now the Whole Job: Especially in Healthcare",
+          "url": "https://medium.com/design-bootcamp/designing-for-trust-is-now-the-whole-job-especially-in-healthcare-3e26fcca4d88",
+          "date": "2026-12-29",
+          "author": "Robert \"Joey\" Werkmeister",
+          "tags": [
+            "software-development",
+            "design",
+            "ux",
+            "ai",
+            "ui"
+          ]
+        },
+        {
+          "title": "An AI threw the game for a child. I do that too.",
+          "url": "https://medium.com/design-bootcamp/an-ai-threw-the-game-for-a-child-i-do-that-too-06aac5c3eac4",
+          "date": "2026-12-29",
+          "author": "Gaya Kim",
           "tags": [
             "ux",
-            "product-management",
-            "career-advice",
-            "agile",
-            "product-strategy"
+            "edtech",
+            "education",
+            "future-of-work",
+            "ai"
+          ]
+        },
+        {
+          "title": "Meta built a virtual world, then an app to help us leave it",
+          "url": "https://medium.com/design-bootcamp/meta-built-a-virtual-world-then-an-app-to-help-us-leave-it-7288dec914b6",
+          "date": "2026-12-29",
+          "author": "Andrea Arcoraci",
+          "tags": [
+            "interaction-design",
+            "social-media",
+            "metaverse",
+            "ux",
+            "irl"
           ]
         }
       ]
@@ -498,6 +494,13 @@
       "status": "ok",
       "items": [
         {
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "date": "2026-12-28",
+          "author": "Lenny Rachitsky",
+          "tags": []
+        },
+        {
           "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
           "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
           "date": "2026-12-28",
@@ -557,13 +560,6 @@
           "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
           "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
           "date": "2026-12-14",
-          "author": "Lenny Rachitsky",
-          "tags": []
-        },
-        {
-          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
-          "date": "2026-12-13",
           "author": "Lenny Rachitsky",
           "tags": []
         }
