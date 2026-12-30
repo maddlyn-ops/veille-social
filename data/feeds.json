@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:28:18Z",
+  "generated_at": "2026-12-30T12:47:46Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,6 +284,102 @@
       "status": "ok",
       "items": [
         {
+          "title": "AI was right about my brand color. I still said no",
+          "url": "https://medium.com/design-bootcamp/ai-was-right-about-my-brand-color-i-still-said-no-879be1b95cbc",
+          "date": "2026-12-30",
+          "author": "Sho | Product Designer",
+          "tags": [
+            "accessibility",
+            "ui-design",
+            "artificial-intelligence",
+            "design-systems",
+            "branding"
+          ]
+        },
+        {
+          "title": "Beware of System Thinkers in 2029",
+          "url": "https://medium.com/design-bootcamp/beware-of-system-thinkers-in-2029-e33e4794ce41",
+          "date": "2026-12-30",
+          "author": "Kriss Patel",
+          "tags": [
+            "systems-thinking",
+            "ai",
+            "future-of-work"
+          ]
+        },
+        {
+          "title": "I Kept Getting Asked Which Claude Skills I Actually Use. So I Built a Vault.",
+          "url": "https://medium.com/design-bootcamp/i-kept-getting-asked-which-claude-skills-i-actually-use-so-i-built-a-vault-bbecd1cb3c1d",
+          "date": "2026-12-30",
+          "author": "Anuj Agarwal",
+          "tags": [
+            "llm",
+            "claude",
+            "genai",
+            "gpt-4"
+          ]
+        },
+        {
+          "title": "Pocket Brain : I built a USB stick for my AI memory",
+          "url": "https://medium.com/design-bootcamp/pocket-brain-i-built-a-usb-stick-for-my-ai-memory-4c7592c167ab",
+          "date": "2026-12-30",
+          "author": "Anuj Agarwal",
+          "tags": [
+            "llm",
+            "genai"
+          ]
+        },
+        {
+          "title": "Product management — the payment worked, the product didn’t",
+          "url": "https://medium.com/design-bootcamp/product-management-the-payment-worked-the-product-didnt-03ccae725584",
+          "date": "2026-12-30",
+          "author": "Galang Aulia",
+          "tags": [
+            "product-strategy",
+            "business",
+            "product-management"
+          ]
+        },
+        {
+          "title": "I redesigned NASA’s Voyager website in 24 hours with Claude Opus 5.6",
+          "url": "https://medium.com/design-bootcamp/i-redesigned-nasas-voyager-website-in-24-hours-with-claude-opus-5-6-9051e9f9e650",
+          "date": "2026-12-29",
+          "author": "Ksen Panchenko",
+          "tags": [
+            "ux-design",
+            "product-design",
+            "claude",
+            "artificial-intelligence",
+            "web-design"
+          ]
+        },
+        {
+          "title": "Amazon’s star rating isn’t an average. It’s a bet on who bothered to review.",
+          "url": "https://medium.com/design-bootcamp/amazons-star-rating-isn-t-an-average-it-s-a-bet-on-who-bothered-to-review-5c28a6718905",
+          "date": "2026-12-29",
+          "author": "Koyote Wrakoon",
+          "tags": [
+            "data-science",
+            "design",
+            "business",
+            "technology",
+            "psychology"
+          ]
+        },
+        {
+          "title": "We Finished the PRD Before We Talked to Users",
+          "url": "https://medium.com/design-bootcamp/we-finished-the-prd-before-we-talked-to-users-dfda17748acf",
+          "date": "2026-12-29",
+          "author": "Debashis Nayak",
+          "tags": [
+            "startup-lessons",
+            "productivity",
+            "product-management",
+            "startup",
+            "entrepreneurship"
+          ]
+        },
+        {
           "title": "Why Local Communities Don’t Scale Like Software",
           "url": "https://medium.com/design-bootcamp/why-local-communities-dont-scale-like-software-04262cdda0e7",
           "date": "2026-12-29",
@@ -307,104 +403,6 @@
             "product-management",
             "ai-agent",
             "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Your users do not need another AI button. They need AI in the flow",
-          "url": "https://medium.com/design-bootcamp/your-users-do-not-need-another-ai-button-they-need-ai-in-the-flow-4cf8f21545bf",
-          "date": "2026-12-29",
-          "author": "Vinay Acharya",
-          "tags": [
-            "technology",
-            "software-development",
-            "leadership",
-            "artificial-intelligence",
-            "product-management"
-          ]
-        },
-        {
-          "title": "Make It by Hand",
-          "url": "https://medium.com/design-bootcamp/make-it-by-hand-574a84e8b658",
-          "date": "2026-12-29",
-          "author": "Julian Scaff",
-          "tags": [
-            "design",
-            "ux",
-            "ai",
-            "ui-ux-design",
-            "ui"
-          ]
-        },
-        {
-          "title": "What is Product Strategy?",
-          "url": "https://medium.com/design-bootcamp/what-is-product-strategy-af38c5a24559",
-          "date": "2026-12-29",
-          "author": "Deepak Deolalikar (B2B SAAS PM)",
-          "tags": []
-        },
-        {
-          "title": "Designed for Connection: What GTA VI Teaches Product Designers",
-          "url": "https://medium.com/design-bootcamp/designed-for-connection-what-gta-vi-teaches-product-designers-d48948e9534c",
-          "date": "2026-12-29",
-          "author": "Fanny",
-          "tags": [
-            "game-design",
-            "product-design",
-            "gaming",
-            "ux-design",
-            "product-management"
-          ]
-        },
-        {
-          "title": "Speed Without Testing Is Still a UX Failure: AI Just Made It Faster to Fail",
-          "url": "https://medium.com/design-bootcamp/speed-without-testing-is-still-a-ux-failure-ai-just-made-it-faster-to-fail-70e4110e30ff",
-          "date": "2026-12-29",
-          "author": "Robert \"Joey\" Werkmeister",
-          "tags": [
-            "ui",
-            "design",
-            "ux",
-            "software-development",
-            "ai"
-          ]
-        },
-        {
-          "title": "Designing for Trust Is Now the Whole Job: Especially in Healthcare",
-          "url": "https://medium.com/design-bootcamp/designing-for-trust-is-now-the-whole-job-especially-in-healthcare-3e26fcca4d88",
-          "date": "2026-12-29",
-          "author": "Robert \"Joey\" Werkmeister",
-          "tags": [
-            "software-development",
-            "design",
-            "ux",
-            "ai",
-            "ui"
-          ]
-        },
-        {
-          "title": "An AI threw the game for a child. I do that too.",
-          "url": "https://medium.com/design-bootcamp/an-ai-threw-the-game-for-a-child-i-do-that-too-06aac5c3eac4",
-          "date": "2026-12-29",
-          "author": "Gaya Kim",
-          "tags": [
-            "ux",
-            "edtech",
-            "education",
-            "future-of-work",
-            "ai"
-          ]
-        },
-        {
-          "title": "Meta built a virtual world, then an app to help us leave it",
-          "url": "https://medium.com/design-bootcamp/meta-built-a-virtual-world-then-an-app-to-help-us-leave-it-7288dec914b6",
-          "date": "2026-12-29",
-          "author": "Andrea Arcoraci",
-          "tags": [
-            "interaction-design",
-            "social-media",
-            "metaverse",
-            "ux",
-            "irl"
           ]
         }
       ]
