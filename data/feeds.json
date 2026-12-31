@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:47:46Z",
+  "generated_at": "2026-12-31T13:00:44Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,125 +284,131 @@
       "status": "ok",
       "items": [
         {
-          "title": "AI was right about my brand color. I still said no",
-          "url": "https://medium.com/design-bootcamp/ai-was-right-about-my-brand-color-i-still-said-no-879be1b95cbc",
-          "date": "2026-12-30",
-          "author": "Sho | Product Designer",
+          "title": "Is Figma dead? If it dies, it dies.",
+          "url": "https://medium.com/design-bootcamp/is-figma-dead-if-it-dies-it-dies-5d89d41d7b2e",
+          "date": "2026-12-31",
+          "author": "Harini Rajeshwara Rao",
           "tags": [
-            "accessibility",
-            "ui-design",
-            "artificial-intelligence",
-            "design-systems",
-            "branding"
+            "openai",
+            "ux",
+            "ux-design",
+            "claude-code",
+            "figma"
           ]
         },
         {
-          "title": "Beware of System Thinkers in 2029",
-          "url": "https://medium.com/design-bootcamp/beware-of-system-thinkers-in-2029-e33e4794ce41",
-          "date": "2026-12-30",
-          "author": "Kriss Patel",
+          "title": "Design for the Client You Have, Not the One You Want",
+          "url": "https://medium.com/design-bootcamp/design-for-the-client-you-have-not-the-one-you-want-bf362e0a3e62",
+          "date": "2026-12-31",
+          "author": "Brett Yancy Collins",
           "tags": [
-            "systems-thinking",
-            "ai",
-            "future-of-work"
+            "design",
+            "ep",
+            "ux"
           ]
         },
         {
-          "title": "I Kept Getting Asked Which Claude Skills I Actually Use. So I Built a Vault.",
-          "url": "https://medium.com/design-bootcamp/i-kept-getting-asked-which-claude-skills-i-actually-use-so-i-built-a-vault-bbecd1cb3c1d",
-          "date": "2026-12-30",
-          "author": "Anuj Agarwal",
-          "tags": [
-            "llm",
-            "claude",
-            "genai",
-            "gpt-4"
-          ]
-        },
-        {
-          "title": "Pocket Brain : I built a USB stick for my AI memory",
-          "url": "https://medium.com/design-bootcamp/pocket-brain-i-built-a-usb-stick-for-my-ai-memory-4c7592c167ab",
-          "date": "2026-12-30",
-          "author": "Anuj Agarwal",
-          "tags": [
-            "llm",
-            "genai"
-          ]
-        },
-        {
-          "title": "Product management — the payment worked, the product didn’t",
-          "url": "https://medium.com/design-bootcamp/product-management-the-payment-worked-the-product-didnt-03ccae725584",
-          "date": "2026-12-30",
-          "author": "Galang Aulia",
-          "tags": [
-            "product-strategy",
-            "business",
-            "product-management"
-          ]
-        },
-        {
-          "title": "I redesigned NASA’s Voyager website in 24 hours with Claude Opus 5.6",
-          "url": "https://medium.com/design-bootcamp/i-redesigned-nasas-voyager-website-in-24-hours-with-claude-opus-5-6-9051e9f9e650",
-          "date": "2026-12-29",
-          "author": "Ksen Panchenko",
+          "title": "Your next user might be an AI: 8 innovations designers should know in 2027",
+          "url": "https://medium.com/design-bootcamp/your-next-user-might-be-an-ai-8-innovations-designers-should-know-in-2027-d8685bb13c26",
+          "date": "2026-12-31",
+          "author": "Shubham Chauhan",
           "tags": [
             "ux-design",
             "product-design",
-            "claude",
             "artificial-intelligence",
-            "web-design"
+            "web-design",
+            "design-systems"
           ]
         },
         {
-          "title": "Amazon’s star rating isn’t an average. It’s a bet on who bothered to review.",
-          "url": "https://medium.com/design-bootcamp/amazons-star-rating-isn-t-an-average-it-s-a-bet-on-who-bothered-to-review-5c28a6718905",
-          "date": "2026-12-29",
-          "author": "Koyote Wrakoon",
+          "title": "Just make it fun",
+          "url": "https://medium.com/design-bootcamp/just-make-it-fun-cd248fd3c791",
+          "date": "2026-12-31",
+          "author": "Jake Fernandes",
           "tags": [
-            "data-science",
-            "design",
-            "business",
+            "product-design",
+            "ux",
+            "gaming",
+            "ai",
+            "ep"
+          ]
+        },
+        {
+          "title": "Your AI handoff makes users start over. That is the real failure",
+          "url": "https://medium.com/design-bootcamp/your-ai-handoff-makes-users-start-over-that-is-the-real-failure-f385d8c5bd79",
+          "date": "2026-12-31",
+          "author": "Vinay Acharya",
+          "tags": [
+            "software-development",
+            "leadership",
             "technology",
+            "product-management",
+            "artificial-intelligence"
+          ]
+        },
+        {
+          "title": "Prototypes Don’t Ship Products. Partnerships Do.",
+          "url": "https://medium.com/design-bootcamp/prototypes-dont-ship-products-partnerships-do-011dfe816118",
+          "date": "2026-12-31",
+          "author": "Aayush Malik",
+          "tags": [
+            "product-management",
+            "leadership",
+            "leadership-skills",
+            "ai",
+            "jobs"
+          ]
+        },
+        {
+          "title": "In 2027, Every Designer Will Have Their Own Jarvis",
+          "url": "https://medium.com/design-bootcamp/in-2027-every-designer-will-have-their-own-jarvis-66a0889dc994",
+          "date": "2026-12-31",
+          "author": "Ravi Kumar",
+          "tags": [
+            "ai-design",
+            "agentic-ai",
+            "ai-agent",
+            "ux-design",
+            "product-design"
+          ]
+        },
+        {
+          "title": "What poets already know about conversation pacing",
+          "url": "https://medium.com/design-bootcamp/what-poets-already-know-about-conversation-pacing-1753e2460705",
+          "date": "2026-12-31",
+          "author": "Mehtab Badwal",
+          "tags": [
+            "ux-design",
+            "ai",
+            "design",
+            "product-design",
             "psychology"
           ]
         },
         {
-          "title": "We Finished the PRD Before We Talked to Users",
-          "url": "https://medium.com/design-bootcamp/we-finished-the-prd-before-we-talked-to-users-dfda17748acf",
-          "date": "2026-12-29",
-          "author": "Debashis Nayak",
+          "title": "Spatial UI and 3D interfaces for the web in 2027: beyond the gimmick",
+          "url": "https://medium.com/design-bootcamp/spatial-ui-and-3d-interfaces-for-the-web-in-2027-beyond-the-gimmick-bfe84aacf9f2",
+          "date": "2026-12-31",
+          "author": "Aryan Garg",
           "tags": [
-            "startup-lessons",
-            "productivity",
-            "product-management",
-            "startup",
-            "entrepreneurship"
+            "ux",
+            "ux-design",
+            "design",
+            "bootcamp",
+            "ui"
           ]
         },
         {
-          "title": "Why Local Communities Don’t Scale Like Software",
-          "url": "https://medium.com/design-bootcamp/why-local-communities-dont-scale-like-software-04262cdda0e7",
-          "date": "2026-12-29",
-          "author": "Chay Palavalasa",
+          "title": "The permission to begin",
+          "url": "https://medium.com/design-bootcamp/the-permission-to-begin-97033ee53e1a",
+          "date": "2026-12-31",
+          "author": "Gemma Rubio Rodrigo",
           "tags": [
-            "product-management",
-            "community",
-            "entrepreneurship",
-            "startup",
-            "technology"
-          ]
-        },
-        {
-          "title": "Let Claude Duet Build It. Don’t Let It Decide What.",
-          "url": "https://medium.com/design-bootcamp/let-claude-duet-build-it-dont-let-it-decide-what-6e1a13f5d431",
-          "date": "2026-12-29",
-          "author": "Rishi Sharma",
-          "tags": [
-            "claude",
-            "product-development",
-            "product-management",
-            "ai-agent",
-            "artificial-intelligence"
+            "leadership",
+            "communication",
+            "business",
+            "business-strategy",
+            "communications-strategy"
           ]
         }
       ]
