@@ -238,6 +238,18 @@
           "runs": 1
         }
       }
+    },
+    "2027-01": {
+      "instagram": 0,
+      "hashtags": 0,
+      "runs": 1,
+      "days": {
+        "2027-01-01": {
+          "instagram": 0,
+          "hashtags": 0,
+          "runs": 1
+        }
+      }
     }
   }
 }

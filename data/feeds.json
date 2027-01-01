@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:00:44Z",
+  "generated_at": "2027-01-01T13:35:29Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -7,6 +7,19 @@
       "url": "https://medium.com/feed/@dollyborade07",
       "status": "ok",
       "items": [
+        {
+          "title": "2027 UI/UX Career Roadmap: If I Started UX Now!",
+          "url": "https://medium.com/@dollyborade07/2027-ui-ux-career-roadmap-if-i-started-ux-now-8a9f0df48ede",
+          "date": "2026-12-31",
+          "author": "Dolly Borade Solanki",
+          "tags": [
+            "ai",
+            "ux-design",
+            "ui-ux",
+            "ui-ux-design",
+            "ux"
+          ]
+        },
         {
           "title": "I Gave Claude 10 Bad UX Interfaces: Could It Identify the Same Problems as a UX Designer?",
           "url": "https://medium.com/@dollyborade07/i-gave-claude-10-bad-ux-interfaces-could-it-identify-the-same-problems-as-a-ux-designer-acd88540ce4f",
@@ -122,19 +135,6 @@
             "ux-design",
             "ui-ux-design",
             "ux"
-          ]
-        },
-        {
-          "title": "The UX Hiring Reality Check 2027: From Portfolio Views to Interview Calls",
-          "url": "https://medium.com/@dollyborade07/the-ux-hiring-reality-check-2027-from-portfolio-views-to-interview-calls-21dbbbdaa69a",
-          "date": "2026-10-22",
-          "author": "Dolly Borade Solanki",
-          "tags": [
-            "ux-hiring",
-            "ui-ux-design",
-            "ux-design",
-            "ux",
-            "ui-ux"
           ]
         }
       ]
@@ -284,6 +284,99 @@
       "status": "ok",
       "items": [
         {
+          "title": "Designing for a world we share with robots",
+          "url": "https://medium.com/design-bootcamp/designing-for-a-world-we-share-with-robots-3c84b672d486",
+          "date": "2027-01-01",
+          "author": "Min Xiong",
+          "tags": [
+            "artificial-intelligence",
+            "user-experience",
+            "ep",
+            "robotics",
+            "human-centered-design"
+          ]
+        },
+        {
+          "title": "Closing the Tab on 2026: From “AI Slop” to the Year Trust Becomes Our Biggest UX Metric",
+          "url": "https://medium.com/design-bootcamp/closing-the-tab-on-2026-from-ai-slop-to-the-year-trust-becomes-our-biggest-ux-metric-bf2da9009961",
+          "date": "2027-01-01",
+          "author": "Hetvi Desai",
+          "tags": [
+            "ai",
+            "ux-research"
+          ]
+        },
+        {
+          "title": "2026 — A New Chapter, A Longer Arc",
+          "url": "https://medium.com/design-bootcamp/2026-a-new-chapter-a-longer-arc-1c5091ea43ad",
+          "date": "2027-01-01",
+          "author": "Youjin Nam",
+          "tags": [
+            "artificial-intelligence",
+            "careers",
+            "industrial-design",
+            "life",
+            "personal-essay"
+          ]
+        },
+        {
+          "title": "The undo button ends where the workflow spreads",
+          "url": "https://medium.com/design-bootcamp/the-undo-button-ends-where-the-workflow-spreads-376bc1fc8698",
+          "date": "2026-12-31",
+          "author": "Rohit Raghuvansh",
+          "tags": []
+        },
+        {
+          "title": "10 Small UI Details That Make an App Feel Better.",
+          "url": "https://medium.com/design-bootcamp/10-small-ui-details-that-make-an-app-feel-better-5855cd2cd112",
+          "date": "2026-12-31",
+          "author": "Sivakajan Sivaparan",
+          "tags": [
+            "ux-design",
+            "design",
+            "ui-design",
+            "design-thinking",
+            "ux"
+          ]
+        },
+        {
+          "title": "Fake timers and broken checkouts: how brands lose customers without noticing",
+          "url": "https://medium.com/design-bootcamp/fake-timers-and-broken-checkouts-how-brands-lose-customers-without-noticing-a318abd30eac",
+          "date": "2026-12-31",
+          "author": "Shivam Pandya",
+          "tags": [
+            "ux-design",
+            "product-design",
+            "dark-patterns",
+            "ecommerce"
+          ]
+        },
+        {
+          "title": "AI has given me the freedom to slow down",
+          "url": "https://medium.com/design-bootcamp/ai-has-given-me-the-freedom-to-slow-down-205d966d0713",
+          "date": "2026-12-31",
+          "author": "Brett Yancy Collins",
+          "tags": [
+            "creativity",
+            "artificial-intelligence",
+            "design",
+            "future-of-work"
+          ]
+        },
+        {
+          "title": "Finding the Frontier Again",
+          "url": "https://medium.com/design-bootcamp/finding-the-frontier-again-98f138491256",
+          "date": "2026-12-31",
+          "author": "Alaina Talboy, PhD",
+          "tags": [
+            "internet",
+            "technology",
+            "artificial-intelligence",
+            "digital-transformation",
+            "humanity"
+          ]
+        },
+        {
           "title": "Is Figma dead? If it dies, it dies.",
           "url": "https://medium.com/design-bootcamp/is-figma-dead-if-it-dies-it-dies-5d89d41d7b2e",
           "date": "2026-12-31",
@@ -305,110 +398,6 @@
             "design",
             "ep",
             "ux"
-          ]
-        },
-        {
-          "title": "Your next user might be an AI: 8 innovations designers should know in 2027",
-          "url": "https://medium.com/design-bootcamp/your-next-user-might-be-an-ai-8-innovations-designers-should-know-in-2027-d8685bb13c26",
-          "date": "2026-12-31",
-          "author": "Shubham Chauhan",
-          "tags": [
-            "ux-design",
-            "product-design",
-            "artificial-intelligence",
-            "web-design",
-            "design-systems"
-          ]
-        },
-        {
-          "title": "Just make it fun",
-          "url": "https://medium.com/design-bootcamp/just-make-it-fun-cd248fd3c791",
-          "date": "2026-12-31",
-          "author": "Jake Fernandes",
-          "tags": [
-            "product-design",
-            "ux",
-            "gaming",
-            "ai",
-            "ep"
-          ]
-        },
-        {
-          "title": "Your AI handoff makes users start over. That is the real failure",
-          "url": "https://medium.com/design-bootcamp/your-ai-handoff-makes-users-start-over-that-is-the-real-failure-f385d8c5bd79",
-          "date": "2026-12-31",
-          "author": "Vinay Acharya",
-          "tags": [
-            "software-development",
-            "leadership",
-            "technology",
-            "product-management",
-            "artificial-intelligence"
-          ]
-        },
-        {
-          "title": "Prototypes Don’t Ship Products. Partnerships Do.",
-          "url": "https://medium.com/design-bootcamp/prototypes-dont-ship-products-partnerships-do-011dfe816118",
-          "date": "2026-12-31",
-          "author": "Aayush Malik",
-          "tags": [
-            "product-management",
-            "leadership",
-            "leadership-skills",
-            "ai",
-            "jobs"
-          ]
-        },
-        {
-          "title": "In 2027, Every Designer Will Have Their Own Jarvis",
-          "url": "https://medium.com/design-bootcamp/in-2027-every-designer-will-have-their-own-jarvis-66a0889dc994",
-          "date": "2026-12-31",
-          "author": "Ravi Kumar",
-          "tags": [
-            "ai-design",
-            "agentic-ai",
-            "ai-agent",
-            "ux-design",
-            "product-design"
-          ]
-        },
-        {
-          "title": "What poets already know about conversation pacing",
-          "url": "https://medium.com/design-bootcamp/what-poets-already-know-about-conversation-pacing-1753e2460705",
-          "date": "2026-12-31",
-          "author": "Mehtab Badwal",
-          "tags": [
-            "ux-design",
-            "ai",
-            "design",
-            "product-design",
-            "psychology"
-          ]
-        },
-        {
-          "title": "Spatial UI and 3D interfaces for the web in 2027: beyond the gimmick",
-          "url": "https://medium.com/design-bootcamp/spatial-ui-and-3d-interfaces-for-the-web-in-2027-beyond-the-gimmick-bfe84aacf9f2",
-          "date": "2026-12-31",
-          "author": "Aryan Garg",
-          "tags": [
-            "ux",
-            "ux-design",
-            "design",
-            "bootcamp",
-            "ui"
-          ]
-        },
-        {
-          "title": "The permission to begin",
-          "url": "https://medium.com/design-bootcamp/the-permission-to-begin-97033ee53e1a",
-          "date": "2026-12-31",
-          "author": "Gemma Rubio Rodrigo",
-          "tags": [
-            "leadership",
-            "communication",
-            "business",
-            "business-strategy",
-            "communications-strategy"
           ]
         }
       ]
