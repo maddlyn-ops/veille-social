@@ -240,12 +240,17 @@
       }
     },
     "2027-01": {
-      "instagram": 0,
+      "instagram": 250,
       "hashtags": 0,
-      "runs": 1,
+      "runs": 2,
       "days": {
         "2027-01-01": {
           "instagram": 0,
+          "hashtags": 0,
+          "runs": 1
+        },
+        "2027-01-02": {
+          "instagram": 250,
           "hashtags": 0,
           "runs": 1
         }

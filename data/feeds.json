@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:35:29Z",
+  "generated_at": "2027-01-02T12:11:21Z",
   "feeds": [
     {
       "name": "Medium : Dolly Borade Solanki",
@@ -284,120 +284,133 @@
       "status": "ok",
       "items": [
         {
-          "title": "Designing for a world we share with robots",
-          "url": "https://medium.com/design-bootcamp/designing-for-a-world-we-share-with-robots-3c84b672d486",
+          "title": "AI Was Supposed to Give Designers Time Back. Where Did It Go?",
+          "url": "https://medium.com/design-bootcamp/ai-was-supposed-to-give-designers-time-back-where-did-it-go-189e6b23f080",
           "date": "2027-01-01",
-          "author": "Min Xiong",
+          "author": "MANI RAJA",
           "tags": [
-            "artificial-intelligence",
-            "user-experience",
-            "ep",
-            "robotics",
-            "human-centered-design"
-          ]
-        },
-        {
-          "title": "Closing the Tab on 2026: From “AI Slop” to the Year Trust Becomes Our Biggest UX Metric",
-          "url": "https://medium.com/design-bootcamp/closing-the-tab-on-2026-from-ai-slop-to-the-year-trust-becomes-our-biggest-ux-metric-bf2da9009961",
-          "date": "2027-01-01",
-          "author": "Hetvi Desai",
-          "tags": [
-            "ai",
-            "ux-research"
-          ]
-        },
-        {
-          "title": "2026 — A New Chapter, A Longer Arc",
-          "url": "https://medium.com/design-bootcamp/2026-a-new-chapter-a-longer-arc-1c5091ea43ad",
-          "date": "2027-01-01",
-          "author": "Youjin Nam",
-          "tags": [
-            "artificial-intelligence",
-            "careers",
-            "industrial-design",
-            "life",
-            "personal-essay"
-          ]
-        },
-        {
-          "title": "The undo button ends where the workflow spreads",
-          "url": "https://medium.com/design-bootcamp/the-undo-button-ends-where-the-workflow-spreads-376bc1fc8698",
-          "date": "2026-12-31",
-          "author": "Rohit Raghuvansh",
-          "tags": []
-        },
-        {
-          "title": "10 Small UI Details That Make an App Feel Better.",
-          "url": "https://medium.com/design-bootcamp/10-small-ui-details-that-make-an-app-feel-better-5855cd2cd112",
-          "date": "2026-12-31",
-          "author": "Sivakajan Sivaparan",
-          "tags": [
-            "ux-design",
-            "design",
-            "ui-design",
             "design-thinking",
-            "ux"
+            "ai",
+            "product-design",
+            "artificial-intelligence",
+            "ux-design"
           ]
         },
         {
-          "title": "Fake timers and broken checkouts: how brands lose customers without noticing",
-          "url": "https://medium.com/design-bootcamp/fake-timers-and-broken-checkouts-how-brands-lose-customers-without-noticing-a318abd30eac",
-          "date": "2026-12-31",
-          "author": "Shivam Pandya",
+          "title": "Put the Price Fourth: The Order a Five-Figure Watch Buyer Reads a Product Page In",
+          "url": "https://medium.com/design-bootcamp/put-the-price-fourth-the-order-a-five-figure-watch-buyer-reads-a-product-page-in-7cafa0a65463",
+          "date": "2027-01-01",
+          "author": "Said Yigit Camlica",
           "tags": [
             "ux-design",
             "product-design",
-            "dark-patterns",
+            "figma",
+            "ui-design",
             "ecommerce"
           ]
         },
         {
-          "title": "AI has given me the freedom to slow down",
-          "url": "https://medium.com/design-bootcamp/ai-has-given-me-the-freedom-to-slow-down-205d966d0713",
-          "date": "2026-12-31",
-          "author": "Brett Yancy Collins",
+          "title": "The Power of Behavioural Economics: How it Can Help Improve Decision-Making",
+          "url": "https://medium.com/design-bootcamp/the-power-of-behavioural-economics-how-it-can-help-improve-decision-making-2226e4e59bdd",
+          "date": "2027-01-01",
+          "author": "Judith Lopez",
           "tags": [
-            "creativity",
-            "artificial-intelligence",
-            "design",
-            "future-of-work"
-          ]
-        },
-        {
-          "title": "Finding the Frontier Again",
-          "url": "https://medium.com/design-bootcamp/finding-the-frontier-again-98f138491256",
-          "date": "2026-12-31",
-          "author": "Alaina Talboy, PhD",
-          "tags": [
-            "internet",
-            "technology",
-            "artificial-intelligence",
-            "digital-transformation",
-            "humanity"
-          ]
-        },
-        {
-          "title": "Is Figma dead? If it dies, it dies.",
-          "url": "https://medium.com/design-bootcamp/is-figma-dead-if-it-dies-it-dies-5d89d41d7b2e",
-          "date": "2026-12-31",
-          "author": "Harini Rajeshwara Rao",
-          "tags": [
-            "openai",
-            "ux",
+            "behavioral-economics",
             "ux-design",
-            "claude-code",
-            "figma"
+            "product-design",
+            "human-behavior",
+            "decision-making"
           ]
         },
         {
-          "title": "Design for the Client You Have, Not the One You Want",
-          "url": "https://medium.com/design-bootcamp/design-for-the-client-you-have-not-the-one-you-want-bf362e0a3e62",
-          "date": "2026-12-31",
-          "author": "Brett Yancy Collins",
+          "title": "20 Bosses later: what I learned about design leadership",
+          "url": "https://medium.com/design-bootcamp/20-bosses-later-what-i-learned-about-design-leadership-db8b6015046c",
+          "date": "2027-01-01",
+          "author": "Allison Biesboer",
+          "tags": [
+            "business",
+            "management",
+            "design",
+            "leadership",
+            "technology"
+          ]
+        },
+        {
+          "title": "A Good UX Portfolio Does Not Need a Big Budget",
+          "url": "https://medium.com/design-bootcamp/how-to-create-an-attractive-portfolio-for-on-a-budget-a726bfe00d71",
+          "date": "2027-01-01",
+          "author": "Judith Lopez",
+          "tags": [
+            "product-design",
+            "ux-design",
+            "portfolio",
+            "design-career",
+            "career-advice"
+          ]
+        },
+        {
+          "title": "Neuro-Inclusive UX: The Trend That Should Outlast All the Others",
+          "url": "https://medium.com/design-bootcamp/neuro-inclusive-ux-the-trend-that-should-outlast-all-the-others-ad1287507750",
+          "date": "2027-01-01",
+          "author": "Robert \"Joey\" Werkmeister",
+          "tags": [
+            "ai",
+            "design",
+            "software-development",
+            "ui",
+            "ux"
+          ]
+        },
+        {
+          "title": "AI Is Picking the Shortlist Before You Get to Demo",
+          "url": "https://medium.com/design-bootcamp/ai-is-picking-the-shortlist-before-you-get-to-demo-02b47ce6f86a",
+          "date": "2027-01-01",
+          "author": "Amajuoyi Udochukwu Deborah",
+          "tags": [
+            "artificial-intelligence",
+            "product-strategy",
+            "ai-agent",
+            "product-management",
+            "product-design"
+          ]
+        },
+        {
+          "title": "Designing for the exit: why good local software gets out of the way",
+          "url": "https://medium.com/design-bootcamp/designing-for-the-exit-why-good-local-software-gets-out-of-the-way-c92347665131",
+          "date": "2027-01-01",
+          "author": "Chay Palavalasa",
           "tags": [
             "design",
-            "ep",
-            "ux"
+            "user-experience",
+            "ux-design",
+            "ux",
+            "technology"
+          ]
+        },
+        {
+          "title": "Design Intervention: Where do ideas come from?",
+          "url": "https://medium.com/design-bootcamp/design-intervention-where-do-ideas-come-from-7f8040d6557b",
+          "date": "2027-01-01",
+          "author": "Roman Lihhavtsuk",
+          "tags": [
+            "corporate-culture",
+            "systems-thinking",
+            "graphic-design",
+            "creativity",
+            "design-workshop"
+          ]
+        },
+        {
+          "title": "What AI agents actually are (and how to design for them before your next project asks for one)",
+          "url": "https://medium.com/design-bootcamp/what-ai-agents-actually-are-and-how-to-design-for-them-before-your-next-project-asks-for-one-b599b47f2ac6",
+          "date": "2027-01-01",
+          "author": "Parthavi Patel",
+          "tags": [
+            "ai",
+            "ai-agent",
+            "ux",
+            "product-design",
+            "ui"
           ]
         }
       ]
